@@ -147,6 +147,15 @@ class NativeCoverageTests(unittest.TestCase):
         self.assertIn('ASCENDC_HOST_AICORE inline constexpr uint32_t AlignBytes', source)
         self.assertIn('#include "kernel_operator.h"', source)
 
+    def test_short_lived_host_does_not_reset_device(self):
+        source = (bench.ROOT / 'native/common/host_main.h').read_text()
+        self.assertNotIn('aclrtResetDevice(', source)
+        self.assertIn('aclrtSynchronizeStream(stream)', source)
+        self.assertIn('aclrtFree(buffer)', source)
+        self.assertIn('aclrtDestroyStream(stream)', source)
+        self.assertIn('aclFinalize()', source)
+        self.assertLess(source.index('aclrtDestroyStream(stream)'), source.index('aclFinalize()'))
+
     def test_vector_context_binds_gm_addresses_without_pointer_arrays(self):
         source = (bench.ROOT / 'native/common/vector_context.h').read_text()
         self.assertNotIn('GM_ADDR ins[', source)

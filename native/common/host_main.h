@@ -24,7 +24,7 @@ inline void RuntimeStage(const char *stage)
 
 struct BenchRuntime {
     int device;
-    bool initialized = false, selected = false;
+    bool initialized = false;
     aclrtStream stream = nullptr;
     void *buffers[6] = {};
     explicit BenchRuntime(int id) : device(id) {}
@@ -35,7 +35,6 @@ struct BenchRuntime {
         initialized = true;
         RuntimeStage("aclrtSetDevice");
         CheckAcl(aclrtSetDevice(device), "aclrtSetDevice");
-        selected = true;
         RuntimeStage("aclrtGetSocName");
         const char *soc = aclrtGetSocName();
         if (soc == nullptr) { throw std::runtime_error("aclrtGetSocName returned null"); }
@@ -54,7 +53,9 @@ struct BenchRuntime {
         if (stream) { (void)aclrtSynchronizeStream(stream); }
         for (auto buffer : buffers) { if (buffer) { (void)aclrtFree(buffer); } }
         if (stream) { (void)aclrtDestroyStream(stream); }
-        if (selected) { RuntimeStage("aclrtResetDevice"); (void)aclrtResetDevice(device); }
+        // Each invocation owns a short-lived process. Default device/context resources are
+        // reclaimed when it exits; avoid the costly explicit reset on 950.
+        RuntimeStage("device_cleanup_deferred_to_process_exit");
         if (initialized) { RuntimeStage("aclFinalize"); (void)aclFinalize(); }
     }
 };

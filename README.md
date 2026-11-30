@@ -66,7 +66,7 @@ python3 tools/run_device.py results/950-reduce --profile 950 --device 0 \
 预测文件的 target 使用 `profile:950` / `profile:910b` 声明标签，不伪称已探测的型号；实际型号另存为
 `device_identity.json` 和 manifest 的 observed_soc，同一批次所有有效测量必须来自相同实际 SoC。
 初始化/清理阶段会在 execution.log 中输出 ATT_STAGE；如果仍超时，可据此定位 aclInit、aclrtSetDevice
-或 reset/finalize。取消预探测并不保证设备驱动初始化本身不会阻塞。
+或 finalize。取消预探测并不保证设备驱动初始化本身不会阻塞。
 910B 配置 `dav-2201`，950 配置 `dav-3510`；新批次必须使用新目录。
 `build_status.json` 记录每个 API/dtype 的真实编译结果，失败不阻止其他 API 的编译。
 编译成功后才进入该 API 的执行。全部批次退出码：0=完整，2=有不支持项/缺失预测/未完成测量，1=环境或输入错误。
@@ -186,3 +186,12 @@ python3 tools/predict.py results/910b-reevaluated --profile 910b \
 `native/vendor/manifest.json` 保留独立扩展头的来源及哈希；`native/source_provenance.json` 保留官方 9.2.0
 接口证据；`models/provenance.json` 保留模型来源。只需本仓库和 CANN，原仓库和 asc-devkit checkout
 都不是运行依赖。许可证与派生代码声明见 `LICENSE` 和 `NOTICE.md`。
+
+## 子进程退出清理
+
+每次 native bench 都是独立短生命周期进程。结束时保留任务同步、显式 buffer/stream 释放和
+aclFinalize，不调用 aclrtResetDevice；默认 Device/Context 资源交由进程退出回收。
+日志标记为 `ATT_STAGE=device_cleanup_deferred_to_process_exit`。
+这避免逐次显式 reset，但驱动退出回收及 aclFinalize 仍可能等待；不能保证消除所有退出耗时。
+该方式仅针对本仓库的独立子进程，不应直接照搬到长期运行并重复切换设备的服务中。
+依据：[CANN aclrtResetDevice 接口说明](https://www.hiascend.com/doc_center/source/zh/CANNCommunityEdition/920beta1/API/runtimeapi/aclcppdevg_03_0040.html)。
