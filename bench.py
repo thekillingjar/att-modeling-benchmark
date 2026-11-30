@@ -9,6 +9,7 @@ import random
 import statistics
 import struct
 import sys
+from math import prod  # Compatibility for callers using `from bench import prod`.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent

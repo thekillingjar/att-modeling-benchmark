@@ -12,6 +12,13 @@ from tools.run_isinf import profile_value
 
 
 class SuiteTests(unittest.TestCase):
+    def test_prod_import_compatibility(self):
+        from bench import prod
+
+        self.assertIs(prod, math.prod)
+        self.assertEqual(prod([2, 3, 4]), 24)
+        self.assertEqual(prod([]), 1)
+
     def test_every_api_has_ten_distinct_configurations(self):
         catalog, all_cases = bench.read_cases()
         self.assertEqual(len(all_cases), len(catalog["inventory"]) * 10)
