@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from bench import ROOT, FIELDS, prepare, report, write_csv
 from environment import preflight
-from model import load_profile
+from model import load_profile, validate_soc
 from profiler import profile_value
 from prediction_io import populate_predictions
 from native_cases import prepare_case, types_for, scope_for, verify_outputs, measurement_note, repeated_stage_input, CUBE
@@ -26,7 +26,9 @@ def call(cmd, log, timeout=600):
         if isinstance(output, bytes):
             output = output.decode(errors="replace")
         log.write_text(output + "\nTIMEOUT\n")
-        raise RuntimeError(f"timeout; see {log}") from exc
+        stages = re.findall(r"ATT_STAGE=([^\r\n]+)", output)
+        stage = f"; last native stage={stages[-1]}" if stages else ""
+        raise RuntimeError(f"timeout after {timeout}s{stage}; see {log}") from exc
     log.write_text(p.stdout)
     if p.returncode:
         raise RuntimeError(f"exit {p.returncode}; see {log}")
@@ -55,13 +57,37 @@ def case_command(case, executable, device, input_folder, output_folder):
             f'RESULT,{case["instruction"]},EXECUTED', "att_api_kernel")
 
 
-def collect_once(case, executable, device, input_folder, folder, msprof):
+def observe_device(output, profile, device, run):
+    records = re.findall(r"^ATT_DEVICE,(\d+),([^\r\n]+)\s*$", output, re.M)
+    if len(records) != 1:
+        raise ValueError("missing unique native ATT_DEVICE identity record")
+    actual_device, soc = records[0]
+    soc = soc.strip()
+    if int(actual_device) != device:
+        raise ValueError("native device index differs from selected device")
+    validate_soc(load_profile(profile), soc)
+    path = run / "device_identity.json"
+    identity = dict(soc=soc, device=device, source="native_acl_runtime")
+    if path.exists():
+        if json.loads(path.read_text()) != identity:
+            raise ValueError("actual device identity changed within this run")
+    else:
+        path.write_text(json.dumps(identity, indent=2) + "\n")
+        manifest_path = run / "manifest.json"
+        manifest = json.loads(manifest_path.read_text())
+        manifest.update(observed_soc=soc, device_identity_status="observed_in_native_runtime")
+        manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+        (run / "device.txt").write_text(f"{soc}\ndevice={device}\nsource=native_acl_runtime\n")
+
+
+def collect_once(case, executable, device, input_folder, folder, msprof, profile, run):
     folder.mkdir(parents=True, exist_ok=True)
     command, expected, kernel = case_command(case, executable, device, input_folder, folder)
     invocation = [msprof, "--parse=on", "--aic-metrics=PipeUtilization", "--ai-core=on",
                   f"--output={folder}", "--application=" + shlex.join(command)]
     (folder / "command.json").write_text(json.dumps(invocation, indent=2) + "\n")
     output = call(invocation, folder / "execution.log")
+    observe_device(output, profile, device, run)
     if re.search(r"^" + re.escape(expected) + r"\s*$", output, re.M) is None:
         raise ValueError("missing exact RESULT execution record")
     checks = verify_outputs(case, input_folder, folder)
@@ -83,7 +109,7 @@ def main(argv=None):
     if args.device < 0:
         raise ValueError("device must be nonnegative")
     config = load_profile(args.profile)
-    environment = None if args.prepare_only else preflight(args.profile, args.device)
+    environment = None if args.prepare_only else preflight(args.profile, args.device, build_only=args.build_only)
     prepare(args.run, args.instructions, args.profile)
     run = args.run.resolve()
     cases = json.loads((run / "cases.json").read_text())
@@ -152,9 +178,9 @@ def main(argv=None):
             try:
                 if repeated:
                     control, control_path = collect_once(case, executables[kind], args.device, input_folder,
-                                                         folder / "control", meta["tools"]["msprof"])
+                                                         folder / "control", meta["tools"]["msprof"], args.profile, run)
                     sample, sample_path = collect_once(case, executables[kind], args.device, repeated,
-                                                       folder / "sample", meta["tools"]["msprof"])
+                                                       folder / "sample", meta["tools"]["msprof"], args.profile, run)
                     value = (sample - control) / 8
                     if value <= 0:
                         raise ValueError("nonpositive paired stage difference; timing noise or unsupported counters")
@@ -164,7 +190,7 @@ def main(argv=None):
                         sample_profile=str(sample_path.relative_to(run))), indent=2) + "\n")
                 else:
                     value, evidence = collect_once(case, executables[kind], args.device, input_folder,
-                                                    folder, meta["tools"]["msprof"])
+                                                    folder, meta["tools"]["msprof"], args.profile, run)
                 row.update(value=value, status="ok", evidence=str(evidence.relative_to(run)))
             except (ValueError, KeyError, RuntimeError, OSError) as exc:
                 row.update(status="failed", value="")

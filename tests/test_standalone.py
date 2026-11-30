@@ -18,7 +18,7 @@ import model
 from environment import preflight
 from profiler import profile_value
 from tools.compare_devices import compare
-from tools.run_device import main as run_device, case_command, materialize_case
+from tools.run_device import main as run_device, case_command, materialize_case, observe_device, call
 
 
 class PlatformTests(unittest.TestCase):
@@ -37,18 +37,17 @@ class PlatformTests(unittest.TestCase):
                 home = Path(tmp).resolve()
                 if version:
                     (home / "version.info").write_text("Version=" + version)
-                probe = subprocess.CompletedProcess([], 0,
-                    'ATT_DEVICE={"soc":"Ascend910B3","library":"libascendcl.so"}\n', "")
                 paths = {"msprof": str(home / "bin/msprof"), "cmake": "/usr/bin/cmake"}
                 with patch.dict(os.environ, {"ASCEND_HOME_PATH": str(home)}), \
                      patch("environment.platform.system", return_value="Linux"), \
                      patch("environment.platform.platform", return_value="Linux-test"), \
                      patch("environment.shutil.which", side_effect=paths.get) as which, \
-                     patch("environment.subprocess.run", return_value=probe) as run:
+                     patch("subprocess.run", side_effect=AssertionError("preflight must not spawn a device probe")) as run:
                     result = preflight("910b", 0)
                 self.assertEqual([c.args[0] for c in which.call_args_list], ["msprof", "cmake"])
-                run.assert_called_once()
-                self.assertIn("probe_device.py", run.call_args.args[0][1])
+                run.assert_not_called()
+                self.assertEqual(result["target"], "profile:910b")
+                self.assertEqual(result["device_identity_status"], "not_observed")
                 self.assertIsNone(result["cann_version"])
                 self.assertFalse(result["cann_version_checked"])
                 self.assertNotIn("cann_version_evidence", result)
@@ -58,6 +57,44 @@ class PlatformTests(unittest.TestCase):
         with patch("environment.platform.system", return_value="Darwin"):
             with self.assertRaisesRegex(RuntimeError, "Linux"):
                 preflight("950", 0)
+
+    def test_build_preflight_requires_no_profiler_or_device_process(self):
+        with patch.dict(os.environ, {"ASCEND_HOME_PATH": "/test/cann"}), \
+             patch("environment.platform.system", return_value="Linux"), \
+             patch("environment.platform.platform", return_value="Linux-test"), \
+             patch("environment.shutil.which", side_effect=lambda name: "/bin/cmake" if name == "cmake" else None) as which, \
+             patch("subprocess.run") as run:
+            result = preflight("950", 0, build_only=True)
+        which.assert_called_once_with("cmake")
+        run.assert_not_called()
+        self.assertEqual(result["tools"], {"cmake": str(Path("/bin/cmake").resolve())})
+
+    def test_native_identity_is_recorded_without_rewriting_predictions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "run"
+            bench.prepare(root, ["Add"], profile="950")
+            before = (root / "predictions.csv").read_bytes()
+            observe_device("ATT_DEVICE,0,Ascend950PR_9579\n", "950", 0, root)
+            observe_device("ATT_DEVICE,0,Ascend950PR_9579\n", "950", 0, root)
+            self.assertEqual((root / "predictions.csv").read_bytes(), before)
+            self.assertEqual(json.loads((root / "manifest.json").read_text())["observed_soc"], "Ascend950PR_9579")
+            with self.assertRaisesRegex(ValueError, "changed"):
+                observe_device("ATT_DEVICE,0,Ascend950DT_9579\n", "950", 0, root)
+
+    def test_native_identity_must_match_profile_and_device(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for output in ("", "ATT_DEVICE,1,Ascend950PR_9579\n", "ATT_DEVICE,0,Ascend910B3\n"):
+                with self.subTest(output=output), self.assertRaises(ValueError):
+                    observe_device(output, "950", 0, Path(tmp))
+
+    def test_native_timeout_records_last_stage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            log = Path(tmp) / "execution.log"
+            error = subprocess.TimeoutExpired(["bench"], 600, output=b"ATT_STAGE=aclInit\nATT_STAGE=aclrtSetDevice\n")
+            with patch("tools.run_device.subprocess.run", side_effect=error), \
+                 self.assertRaisesRegex(RuntimeError, "last native stage=aclrtSetDevice"):
+                call(["bench"], log)
+            self.assertIn("ATT_STAGE=aclrtSetDevice", log.read_text())
 
 
 class ModelTests(unittest.TestCase):
@@ -197,7 +234,7 @@ class WorkflowTests(unittest.TestCase):
                 args = __import__("shlex").split(command[-1].split("=", 1)[1])
                 source, destination = Path(args[1]), Path(args[2])
                 shutil.copy2(source / "golden_0.bin", destination / "output_0.bin")
-                return "RESULT,Add,EXECUTED\n"
+                return "ATT_DEVICE,2,Ascend910B3\nRESULT,Add,EXECUTED\n"
             with patch("tools.run_device.preflight", return_value=env), \
                  patch("tools.run_device.compile_bench", return_value=Path("/test/bench")), \
                  patch("tools.run_device.call", side_effect=fake_call), \

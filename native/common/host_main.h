@@ -12,6 +12,12 @@ inline void CheckAcl(aclError result, const char *op)
     if (result != ACL_SUCCESS) { throw std::runtime_error(std::string(op) + ": " + std::to_string(result)); }
 }
 
+inline void RuntimeStage(const char *stage)
+{
+    std::fprintf(stderr, "ATT_STAGE=%s\n", stage);
+    std::fflush(stderr);
+}
+
 struct BenchRuntime {
     int device;
     bool initialized = false, selected = false;
@@ -20,19 +26,32 @@ struct BenchRuntime {
     explicit BenchRuntime(int id) : device(id) {}
     void Init()
     {
+        RuntimeStage("aclInit");
         CheckAcl(aclInit(nullptr), "aclInit");
         initialized = true;
+        RuntimeStage("aclrtSetDevice");
         CheckAcl(aclrtSetDevice(device), "aclrtSetDevice");
         selected = true;
+        RuntimeStage("aclrtGetSocName");
+        const char *soc = aclrtGetSocName();
+        if (soc == nullptr) { throw std::runtime_error("aclrtGetSocName returned null"); }
+        const std::string name(soc);
+        if (name.compare(0, std::strlen(BENCH_SOC_PREFIX), BENCH_SOC_PREFIX) != 0) {
+            throw std::runtime_error("SoC does not match compiled target: " + name);
+        }
+        std::printf("ATT_DEVICE,%d,%s\n", device, soc);
+        std::fflush(stdout);
+        RuntimeStage("aclrtCreateStream");
         CheckAcl(aclrtCreateStream(&stream), "aclrtCreateStream");
+        RuntimeStage("runtime_ready");
     }
     ~BenchRuntime()
     {
         if (stream) { (void)aclrtSynchronizeStream(stream); }
         for (auto buffer : buffers) { if (buffer) { (void)aclrtFree(buffer); } }
         if (stream) { (void)aclrtDestroyStream(stream); }
-        if (selected) { (void)aclrtResetDevice(device); }
-        if (initialized) { (void)aclFinalize(); }
+        if (selected) { RuntimeStage("aclrtResetDevice"); (void)aclrtResetDevice(device); }
+        if (initialized) { RuntimeStage("aclFinalize"); (void)aclFinalize(); }
     }
 };
 
@@ -90,6 +109,7 @@ int main(int argc, char **argv)
             static_cast<GM_ADDR>(runtime.buffers[0]), static_cast<GM_ADDR>(runtime.buffers[1]),
             static_cast<GM_ADDR>(runtime.buffers[2]), static_cast<GM_ADDR>(runtime.buffers[3]),
             static_cast<GM_ADDR>(runtime.buffers[4]), static_cast<GM_ADDR>(runtime.buffers[5]), request);
+        RuntimeStage("kernel_synchronize");
         CheckAcl(aclrtSynchronizeStream(runtime.stream), "kernel synchronize");
         for (uint32_t i = 0; i < 3; ++i) {
             uint32_t size = request.outputBytes[i];
@@ -101,6 +121,7 @@ int main(int argc, char **argv)
             if (!file) { throw std::runtime_error("write output failed"); }
         }
         std::printf("RESULT,%s,EXECUTED\n", BENCH_API_NAME);
+        std::fflush(stdout);
         return 0; // Python independently verifies every output before accepting profiling.
     } catch (const std::exception &e) {
         std::fprintf(stderr, "ERROR: %s\n", e.what());

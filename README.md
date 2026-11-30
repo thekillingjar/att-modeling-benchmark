@@ -53,7 +53,12 @@ python3 tools/run_device.py results/950-reduce --profile 950 --device 0 \
 ```
 
 不检查 CANN 版本，也不查找或调用 `npu-smi`。9.2.0 是代码的目标版本，不会被记录为已探测的实际版本。
-仍检查实际 `aclrtGetSocName()`，`--device` 同时传给设备探测和执行程序。
+默认不启动独立 Python/ctypes 设备探测，`--build-only` 不初始化 ACL，也不需要 msprof。
+实测时由原生 host 在 aclrtSetDevice 后调用 aclrtGetSocName 并校验编译目标；`--device` 传给该原生程序。
+预测文件的 target 使用 `profile:950` / `profile:910b` 声明标签，不伪称已探测的型号；实际型号另存为
+`device_identity.json` 和 manifest 的 observed_soc，同一批次所有有效测量必须来自相同实际 SoC。
+初始化/清理阶段会在 execution.log 中输出 ATT_STAGE；如果仍超时，可据此定位 aclInit、aclrtSetDevice
+或 reset/finalize。取消预探测并不保证设备驱动初始化本身不会阻塞。
 910B 配置 `dav-2201`，950 配置 `dav-3510`；新批次必须使用新目录。
 `build_status.json` 记录每个 API/dtype 的真实编译结果，失败不阻止其他 API 的编译。
 编译成功后才进入该 API 的执行。全部批次退出码：0=完整，2=有不支持项/缺失预测/未完成测量，1=环境或输入错误。

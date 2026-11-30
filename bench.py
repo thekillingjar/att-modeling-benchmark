@@ -242,7 +242,8 @@ def report(run):
     audit = {name: hashlib.sha256((run / name).read_bytes()).hexdigest()
              for name in ("cases.json", "manifest.json", "predictions.csv", "measurements.csv")}
     (run / "report.json").write_text(json.dumps(dict(summary=summary, points=points, input_sha256=audit,
-        profile=manifest.get("profile"), cann_version=manifest.get("cann_version")), indent=2) + "\n")
+        profile=manifest.get("profile"), cann_version=manifest.get("cann_version"),
+        observed_soc=manifest.get("observed_soc"), device_identity_status=manifest.get("device_identity_status")), indent=2) + "\n")
     write_csv(run / "summary.csv", summary, list(summary[0]))
     write_csv(run / "points.csv", points, list(points[0]))
     lines = ["# ATT 预测误差报告", "", "每个样例取 5 次有效实测的中位数，再计算逐指令 MAE/MSE。",
