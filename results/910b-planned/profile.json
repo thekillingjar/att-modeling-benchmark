@@ -1,0 +1,11 @@
+{
+  "name": "910b",
+  "architecture": "dav-2201",
+  "soc_pattern": "^Ascend910B[0-9A-Za-z_]*$",
+  "cann_version": "9.2.0",
+  "model_file": "910b.json",
+  "model_family": "v1",
+  "native_apis": ["Abs", "Add", "Sub", "Mul", "Exp", "Sqrt", "Relu", "Neg"],
+  "native_isinf": false,
+  "hardware_validation": "pending"
+}

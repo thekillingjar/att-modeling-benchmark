@@ -25,9 +25,7 @@ add_executable(isinf_perf_bench
 )
 
 target_link_libraries(isinf_perf_bench PRIVATE
-    tiling_api
-    register
-    platform
+    ascendcl
     m
     dl
 )

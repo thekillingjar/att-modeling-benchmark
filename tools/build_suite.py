@@ -1,25 +1,10 @@
 #!/usr/bin/env python3
-"""Freeze explicit ATT evaluator registrations and 50 input configurations per API."""
+"""Regenerate 50 input configurations per API from the local frozen catalog."""
 import argparse
-import hashlib
 import json
-import re
-import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def classify(name):
-    if name.startswith("Move") or name in {"Load", "Store", "Nddma", "Ub2ub"}:
-        return "memory"
-    if name.startswith(("Reduce", "ArgMax")) or name in {"Max", "Min", "Sum", "Mean", "Prod", "Any", "All"}:
-        return "reduce"
-    if name in {"Broadcast", "Transpose", "Gather", "RemovePad"}:
-        return "layout"
-    if name in {"MatMul", "DropOut", "FlashSoftmax"}:
-        return "special"
-    return "elementwise"
 
 
 def tensor(shape, dtype, pattern="bounded_positive"):
@@ -112,54 +97,9 @@ def cases_for(item):
 
 
 def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("source", type=Path)
-    args = p.parse_args()
-    source = args.source.resolve()
-    const = (source / "autofuse/att/base/att_const_values.h").read_text()
-    constants = dict(re.findall(r'\b(k\w+)\s*=\s*"([^\"]+)"', const))
-    files = {
-        "v35": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
-        "v1": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
-        "common": "autofuse/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp",
-    }
-    inventory, seen = [], set()
-    for version, path in files.items():
-        content = (source / path).read_text()
-        for m in re.finditer(r'REGISTER_EVAL_FUNC(?:_TAG)?\((k\w+),\s*(?:V2,\s*)?([\w:]+)\)', content):
-            key, function = m.groups()
-            name = key[1:]
-            if version == "common" and name not in {"MatMul", "DropOut"}:
-                continue
-            if name in seen:
-                continue
-            seen.add(name)
-            inventory.append(dict(instruction=name, ascir_name=constants.get(key, name), model_version=version,
-                                  category=classify(name), evaluator=function, source=path,
-                                  line=content[:m.start()].count("\n") + 1,
-                                  model_kind="explicit_evaluator", cases=50,
-                                  adapter="isinf" if name == "IsInf" else "not_implemented"))
-    # v35 deliberately reuses these v1 evaluators (no V2-tagged registration).
-    for item in inventory:
-        if item["instruction"] in {"Gather", "Ub2ub"}:
-            item["model_version"] = "v35"
-            item["model_kind"] = "reused_v1_evaluator"
-    # Select is an ASCIR alias of Where, with the same evaluator.
-    where = next(x for x in inventory if x["instruction"] == "Where")
-    inventory = [x for x in inventory if x["instruction"] != "Select"]
-    inventory.append(dict(where, instruction="Select", ascir_name="Select", model_kind="alias_of_Where"))
-    inventory.sort(key=lambda x: (x["model_version"], x["instruction"]))
-    paths = list(files.values()) + [
-        "autofuse/v35/att/api_perf_register/ascendc_regbase_perf.cpp",
-        "autofuse/v35/att/api_perf_register/perf_param_v2.cpp",
-        "autofuse/v35/att/api_perf_register/perf_param_v2.h",
-        "autofuse/att/gen_model_info/api_perf_register/soc_perf_config_data.cpp",
-    ]
-    manifest = dict(source_commit=subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip(),
-                    source_dirty=bool(subprocess.check_output(["git", "-C", str(source), "status", "--porcelain"], text=True)),
-                    source_files={path: hashlib.sha256((source / path).read_bytes()).hexdigest() for path in paths},
-                    inventory=inventory, scope="Explicit v35 evaluators, earlier listed v1/common evaluators and Select alias; generic UnitVector excluded.")
-    (ROOT / "catalog.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
+    p = argparse.ArgumentParser(description="Regenerate cases from this repository's frozen catalog; no upstream dependency")
+    p.parse_args()
+    inventory = json.loads((ROOT / "catalog.json").read_text())["inventory"]
     (ROOT / "cases").mkdir(exist_ok=True)
     for item in inventory:
         (ROOT / "cases" / f'{item["instruction"]}.json').write_text(

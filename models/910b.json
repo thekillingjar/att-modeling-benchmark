@@ -1,0 +1,118 @@
+{
+  "kind": "linear",
+  "unit": null,
+  "unit_status": "not_documented_in_frozen_source",
+  "pipe": "AIV_VEC",
+  "pipe_head": 37.37,
+  "formula": "k * count + b (node only); pipe_head is recorded separately, not silently added",
+  "apis": {
+    "Abs": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0077,
+          "b": 20.0153
+        },
+        "float32tofloat32": {
+          "k": 0.0147,
+          "b": 20.0592
+        }
+      }
+    },
+    "Add": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0103,
+          "b": 22.2173
+        },
+        "float32tofloat32": {
+          "k": 0.0206,
+          "b": 23.2225
+        }
+      }
+    },
+    "Sub": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0107,
+          "b": 22.1226
+        },
+        "float32tofloat32": {
+          "k": 0.0213,
+          "b": 22.1254
+        }
+      }
+    },
+    "Mul": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.011,
+          "b": 23.1243
+        },
+        "float32tofloat32": {
+          "k": 0.0206,
+          "b": 23.2291
+        }
+      }
+    },
+    "Exp": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0311,
+          "b": 28.0144
+        },
+        "float32tofloat32": {
+          "k": 0.0307,
+          "b": 28.0376
+        }
+      }
+    },
+    "Sqrt": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0312,
+          "b": 29.0056
+        },
+        "float32tofloat32": {
+          "k": 0.0313,
+          "b": 28.9961
+        }
+      }
+    },
+    "Relu": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0077,
+          "b": 20.0173
+        },
+        "float32tofloat32": {
+          "k": 0.0154,
+          "b": 20.0189
+        }
+      }
+    },
+    "Neg": {
+      "model_type": "SimpleLinear",
+      "model_params": {
+        "float16tofloat16": {
+          "k": 0.0071,
+          "b": 23.1006
+        },
+        "float32tofloat32": {
+          "k": 0.0142,
+          "b": 23.0966
+        },
+        "int32toint32": {
+          "k": 0.018,
+          "b": 20.7457
+        }
+      }
+    }
+  }
+}

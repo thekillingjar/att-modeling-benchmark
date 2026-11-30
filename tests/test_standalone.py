@@ -1,0 +1,188 @@
+import contextlib
+import csv
+import hashlib
+import io
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import bench
+import model
+from environment import cann_version, preflight
+from profiler import profile_value
+from tools.compare_devices import compare
+from tools.run_device import main as run_device, case_command, materialize_case
+
+
+class PlatformTests(unittest.TestCase):
+    def test_no_cross_generation_soc_aliases(self):
+        model.validate_soc(model.load_profile("910b"), "Ascend910B3")
+        model.validate_soc(model.load_profile("950"), "Ascend950PR_9579")
+        for target in ("Ascend910", "Ascend910_9362", "Ascend950PR_9579"):
+            with self.assertRaises(ValueError):
+                model.validate_soc(model.load_profile("910b"), target)
+        with self.assertRaises(ValueError):
+            model.validate_soc(model.load_profile("950"), "Ascend910B3")
+
+    def test_cann_exact_release(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            f = root / "version.info"
+            for version in ("9.1.0", "9.2.0-beta.1", "9.2.1", "9.2.0.1"):
+                f.write_text(f"Version={version}\n")
+                with self.assertRaises(ValueError):
+                    cann_version(root)
+            f.write_text("Version=9.2.0\n")
+            self.assertEqual(cann_version(root)[0]["version"], "9.2.0")
+            (root / "ascend_toolkit_install.info").write_text("version=9.1.0\n")
+            with self.assertRaises(ValueError):
+                cann_version(root)
+
+    def test_missing_version_does_not_default(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaisesRegex(ValueError, "cannot verify"):
+                cann_version(Path(tmp))
+
+    def test_mac_preflight_never_touches_device(self):
+        with patch("environment.platform.system", return_value="Darwin"):
+            with self.assertRaisesRegex(RuntimeError, "Linux"):
+                preflight("950", 0)
+
+
+class ModelTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        _, cls.cases = bench.read_cases()
+
+    def case(self, name, count, dtype):
+        return next(c for c in self.cases if c["instruction"] == name and c["params"]["count"] == count
+                    and c["inputs"][0]["dtype"] == dtype)
+
+    def test_frozen_formula_reference_values(self):
+        for name, count, dtype, expected in [
+            ("Add", 1, "float32", 25), ("Abs", 8192, "float16", 86),
+            ("Exp", 128, "float16", 46), ("Sqrt", 65, "float32", 42),
+            ("Neg", 64, "float32", 26), ("IsInf", 129, "float16", 58),
+            ("IsInf", 1024, "float32", 160)]:
+            with self.subTest(name=name):
+                result = model.predict(self.case(name, count, dtype), "950")
+                self.assertEqual(result["value"], expected)
+                self.assertEqual(result["unit"], "cycles")
+
+    def test_910b_never_uses_v35_or_guesses_unit(self):
+        result = model.predict(self.case("Add", 64, "float32"), "910b")
+        self.assertEqual(result["reason"], "v1_physical_unit_unconfirmed")
+        self.assertIsNone(result["value"])
+        self.assertAlmostEqual(result["raw_value"], 0.0206 * 64 + 23.2225, places=4)
+        self.assertEqual(model.predict(self.case("IsInf", 64, "float32"), "910b")["reason"], "model_not_ported")
+
+    def test_bundle_tampering_detected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(bench.ROOT / "models", root / "models")
+            (root / "models/950.json").write_text("{}")
+            with patch.object(model, "ROOT", root):
+                with self.assertRaisesRegex(ValueError, "checksum mismatch"):
+                    model.verify_bundle()
+
+    def test_unsupported_shapes_rejected(self):
+        case = dict(self.case("Add", 64, "float32"))
+        case["params"] = dict(case["params"], call_count=2)
+        with self.assertRaises(ValueError):
+            model.predict(case, "950")
+
+
+class WorkflowTests(unittest.TestCase):
+    def test_identical_inputs_across_devices_and_comparison(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("910b", "950"):
+                bench.prepare(root / name, ["Add"], profile=name)
+                manifest = json.loads((root / name / "manifest.json").read_text())
+                self.assertEqual(manifest["cann_version"], "9.2.0")
+                self.assertTrue((root / name / "models" / (name + ".json")).is_file())
+            rows = compare(root / "910b", root / "950", root / "comparison.csv")
+            self.assertEqual(rows[0]["910b_expected"], 50)
+            self.assertEqual(rows[0]["950_expected"], 50)
+            self.assertIsNone(rows[0]["910b_mae"])
+            self.assertIsNone(rows[0]["950_mae"])
+
+    def test_compare_rejects_different_inputs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bench.prepare(root / "a", ["Add"], profile="910b")
+            bench.prepare(root / "b", ["Abs"], profile="950")
+            with self.assertRaisesRegex(ValueError, "identical input"):
+                compare(root / "a", root / "b", root / "comparison.csv")
+
+    def test_prediction_freeze_enforced(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            run = Path(tmp) / "run"
+            bench.prepare(run, ["Add"], profile="950")
+            meta = json.loads((run / "manifest.json").read_text())
+            meta["predictions_sha256_before_measurement"] = hashlib.sha256((run / "predictions.csv").read_bytes()).hexdigest()
+            (run / "manifest.json").write_text(json.dumps(meta))
+            with (run / "predictions.csv").open("a") as f:
+                f.write("\n")
+            with self.assertRaisesRegex(ValueError, "predictions changed"):
+                bench.report(run)
+
+    def test_device_and_binary_input_are_forwarded(self):
+        _, cases = bench.read_cases()
+        case = next(c for c in cases if c["instruction"] == "IsInf")
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = materialize_case(case, Path(tmp))
+            command, expected, kernel = case_command(case, Path("/bin/bench"), 3, folder)
+            self.assertEqual(command[-2:], ["3", str(folder)])
+            self.assertTrue((folder / "input_0.bin").is_file())
+            self.assertEqual(kernel, "isinf_perf_kernel")
+
+    def test_clean_copy_runs_without_upstream_or_cann(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "standalone"
+            shutil.copytree(bench.ROOT, root, ignore=shutil.ignore_patterns(
+                ".git", "inputs", "results", "__pycache__", "build*", "profiling"))
+            # build_suite.py is excluded by build* above; copy explicitly for this independence test.
+            shutil.copy2(bench.ROOT / "tools/build_suite.py", root / "tools/build_suite.py")
+            env = dict(os.environ)
+            for key in ("ASCEND_HOME_PATH", "PYTHONPATH"):
+                env.pop(key, None)
+            commands = [[sys.executable, "tools/build_suite.py"],
+                        [sys.executable, "tools/run_device.py", "run", "--profile", "910b",
+                         "--instructions", "Add", "--prepare-only"]]
+            for cmd in commands:
+                proc = subprocess.run(cmd, cwd=root, env=env, capture_output=True, text=True, timeout=30)
+                self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            self.assertEqual(len(json.loads((root / "run/cases.json").read_text())), 50)
+
+    def test_910b_collects_without_fabricating_comparable_predictions(self):
+        # Mock hardware only within a temporary unit test; never archive fake profiling as real evidence.
+        with tempfile.TemporaryDirectory() as tmp:
+            run = Path(tmp) / "run"
+            env = dict(target="Ascend910B3", device=2, profile="910b", cann_version="9.2.0",
+                       tools={"msprof": "/test/msprof"}, device_info="synthetic-test-only")
+            def fake_call(command, log, timeout=600):
+                log.write_text("unit-test only")
+                args = __import__("shlex").split(command[-1].split("=", 1)[1])
+                return f"VERIFY,PASS,{args[1]},{args[2]},{args[3]}\n"
+            with patch("tools.run_device.preflight", return_value=env), \
+                 patch("tools.run_device.compile_bench", return_value=Path("/test/bench")), \
+                 patch("tools.run_device.call", side_effect=fake_call), \
+                 patch("tools.run_device.profile_value", return_value=(100, run.resolve() / "unit-test-evidence")), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                code = run_device([str(run), "--profile", "910b", "--device", "2", "--instructions", "Add"])
+            self.assertEqual(code, 2)
+            summary = json.loads((run / "report.json").read_text())["summary"][0]
+            self.assertEqual(summary["measured_valid"], 50)
+            self.assertEqual(summary["valid"], 0)
+            self.assertIsNone(summary["mae"])
+
+
+if __name__ == "__main__":
+    unittest.main()

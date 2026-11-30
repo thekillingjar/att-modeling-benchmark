@@ -40,19 +40,36 @@ def digest_cases(cases):
     return hashlib.sha256(json.dumps(cases, sort_keys=True).encode()).hexdigest()
 
 
-def prepare(output, instructions=None):
+def prepare(output, instructions=None, profile=None):
     catalog, cases = read_cases()
     if instructions:
         names = set(instructions)
         if names - {c["instruction"] for c in cases}:
             raise ValueError("unknown instruction")
         cases = [c for c in cases if c["instruction"] in names]
+    metadata = {}
+    if profile:
+        from model import load_profile, bundle_hash, support_matrix
+        config = load_profile(profile)
+        metadata = dict(profile=profile, architecture=config["architecture"], cann_version=config["cann_version"],
+                        model_family=config["model_family"], model_bundle_sha256=bundle_hash())
+        # IDs identify the device profile, not the upstream version that first registered an API.
+        cases = [dict(c, case_id=profile + "." + c["case_id"].split(".", 1)[1],
+                      model_version=config["model_family"]) for c in cases]
     output.mkdir(parents=True, exist_ok=False)
+    if profile:
+        selected = {c["instruction"] for c in cases}
+        matrix = [r for r in support_matrix(catalog, profile) if r["instruction"] in selected]
+        write_csv(output / "support.csv", matrix, list(matrix[0]))
+        # Bundle a copy: transported run artifacts do not depend on the original checkout.
+        import shutil
+        shutil.copytree(ROOT / "models", output / "models")
+        shutil.copy2(ROOT / "profiles" / (profile + ".json"), output / "profile.json")
     (output / "cases.json").write_text(json.dumps(cases, indent=2) + "\n")
     (output / "manifest.json").write_text(json.dumps(dict(
         source_commit=catalog["source_commit"], source_files=catalog["source_files"],
         cases_sha256=digest_cases(cases), runs_per_case=5,
-        note="Predictions must be frozen before measuring; no fitting on evaluation cases."), indent=2) + "\n")
+        note="Predictions must be frozen before measuring; no fitting on evaluation cases.", **metadata), indent=2) + "\n")
     rows = [dict(case_id=c["case_id"], status="pending", value="", unit="cycles", scope="",
                  target="", source_commit=catalog["source_commit"], evidence="", repetition="") for c in cases]
     write_csv(output / "predictions.csv", rows, FIELDS)
@@ -103,7 +120,7 @@ def materialize(output, instructions=None):
     return len(cases)
 
 
-def load_values(path, cases, commit, measured):
+def load_values(path, cases, commit, measured, expected_target=None):
     known = {c["case_id"] for c in cases}
     values, seen = {}, set()
     with path.open(newline="") as f:
@@ -134,6 +151,8 @@ def load_values(path, cases, commit, measured):
                 raise ValueError(f"{cid}: unit must be cycles or us")
             if any(not row[k].strip() for k in ("scope", "target", "evidence")):
                 raise ValueError(f"{cid}: scope, full target and evidence required")
+            if expected_target and row["target"] != expected_target:
+                raise ValueError(f"{cid}: target differs from run manifest")
             if row["source_commit"] != commit:
                 raise ValueError(f"{cid}: source revision mismatch")
             values.setdefault(cid, []).append((v, row))
@@ -153,17 +172,31 @@ def report(run):
     manifest = json.loads((run / "manifest.json").read_text())
     if digest_cases(cases) != manifest["cases_sha256"]:
         raise ValueError("case content changed after prepare")
-    pred = load_values(run / "predictions.csv", cases, manifest["source_commit"], False)
-    measured = load_values(run / "measurements.csv", cases, manifest["source_commit"], True)
+    if "predictions_sha256_before_measurement" in manifest:
+        actual = hashlib.sha256((run / "predictions.csv").read_bytes()).hexdigest()
+        if actual != manifest["predictions_sha256_before_measurement"]:
+            raise ValueError("predictions changed after measurement started")
+    pred = load_values(run / "predictions.csv", cases, manifest["source_commit"], False, manifest.get("target"))
+    measured = load_values(run / "measurements.csv", cases, manifest["source_commit"], True, manifest.get("target"))
     groups, points = {}, []
     for c in cases:
         cid, name = c["case_id"], c["instruction"]
         g = groups.setdefault(name, dict(instruction=name, expected=0, valid=0, missing=0,
+                                        measured_valid=0, prediction_valid=0,
                                         errors=[], unit=None, scope=None, target=None))
         g["expected"] += 1
         pv, mv = pred.get(cid, []), measured.get(cid, [])
         point = dict(case_id=cid, instruction=name, predicted=None, measured=None, error=None,
                      status="missing_prediction" if not pv else "incomplete_measurement")
+        if pv:
+            g["prediction_valid"] += 1
+            point["predicted"] = pv[0][0]
+        if len(mv) == manifest["runs_per_case"]:
+            reference = mv[0][1]
+            if any(any(row[k] != reference[k] for k in ("unit", "scope", "target")) for _, row in mv):
+                raise ValueError(f"{cid}: measurement repetitions have inconsistent metadata")
+            g["measured_valid"] += 1
+            point["measured"] = statistics.median(v for v, _ in mv)
         if pv and len(mv) == manifest["runs_per_case"]:
             reference = pv[0][1]
             for _, r in mv:
@@ -189,15 +222,16 @@ def report(run):
     # Preserve an audit of exactly which inputs produced this report.
     audit = {name: hashlib.sha256((run / name).read_bytes()).hexdigest()
              for name in ("cases.json", "manifest.json", "predictions.csv", "measurements.csv")}
-    (run / "report.json").write_text(json.dumps(dict(summary=summary, points=points, input_sha256=audit), indent=2) + "\n")
+    (run / "report.json").write_text(json.dumps(dict(summary=summary, points=points, input_sha256=audit,
+        profile=manifest.get("profile"), cann_version=manifest.get("cann_version")), indent=2) + "\n")
     write_csv(run / "summary.csv", summary, list(summary[0]))
     write_csv(run / "points.csv", points, list(points[0]))
     lines = ["# ATT 预测误差报告", "", "每个样例取 5 次有效实测的中位数，再计算逐指令 MAE/MSE。",
              "MAE 单位与输入相同；MSE 单位为输入单位的平方。空值不参与误差计算。", "",
-             "| 指令 | 有效/计划 | MAE | MSE | 单位 | 状态 |", "|---|---:|---:|---:|---|---|"]
+             "| 指令 | 可比较/已测/计划 | MAE | MSE | 单位 | 状态 |", "|---|---:|---:|---:|---|---|"]
     for g in summary:
         fmt = lambda v: "—" if v is None else f"{v:.6g}"
-        lines.append(f'| {g["instruction"]} | {g["valid"]}/{g["expected"]} | {fmt(g["mae"])} | {fmt(g["mse"])} | {g["unit"] or "—"} | {g["status"]} |')
+        lines.append(f'| {g["instruction"]} | {g["valid"]}/{g["measured_valid"]}/{g["expected"]} | {fmt(g["mae"])} | {fmt(g["mse"])} | {g["unit"] or "—"} | {g["status"]} |')
     (run / "report.md").write_text("\n".join(lines) + "\n")
     return summary
 
@@ -210,6 +244,8 @@ def main():
         p = sub.add_parser(cmd)
         p.add_argument("output", type=Path)
         p.add_argument("--instructions", nargs="+")
+        if cmd == "prepare":
+            p.add_argument("--profile", choices=["910b", "950"])
     p = sub.add_parser("report")
     p.add_argument("run", type=Path)
     args = parser.parse_args()
@@ -217,7 +253,7 @@ def main():
         catalog, cases = read_cases()
         print(f'{len(catalog["inventory"])} instructions, {len(cases)} cases; 50 each')
     elif args.command == "prepare":
-        prepare(args.output, args.instructions)
+        prepare(args.output, args.instructions, args.profile)
     elif args.command == "materialize":
         print(f"materialized {materialize(args.output, args.instructions)} cases")
     else:

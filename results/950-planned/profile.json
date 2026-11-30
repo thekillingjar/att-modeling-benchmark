@@ -1,0 +1,11 @@
+{
+  "name": "950",
+  "architecture": "dav-3510",
+  "soc_pattern": "^Ascend950[0-9A-Za-z_]*$",
+  "cann_version": "9.2.0",
+  "model_file": "950.json",
+  "model_family": "v35",
+  "native_apis": ["Abs", "Add", "Sub", "Mul", "Exp", "Sqrt", "Relu", "Neg", "IsInf"],
+  "native_isinf": true,
+  "hardware_validation": "pending"
+}

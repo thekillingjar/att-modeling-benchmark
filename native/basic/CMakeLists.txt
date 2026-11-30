@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+set(CMAKE_ASC_RUN_MODE "npu" CACHE STRING "Execution mode")
+set(CMAKE_ASC_ARCHITECTURES "dav-2201" CACHE STRING "Device architecture")
+find_package(ASC REQUIRED)
+project(att_basic_bench LANGUAGES ASC CXX)
+add_executable(att_basic_bench basic_bench.asc)
+target_link_libraries(att_basic_bench PRIVATE ascendcl m dl)
+set_target_properties(att_basic_bench PROPERTIES CXX_STANDARD 17)
