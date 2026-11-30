@@ -57,6 +57,7 @@ def predict(case, profile_name):
         return value
     except NotComparable as exc:
         return dict(status="unsupported",reason=exc.reason,value=None,raw_value=exc.raw_value,
+                    raw_scope="AIC_MTE2" if case["instruction"]=="MatMul" else scope_for(case["instruction"]),
                     source=exc.source,model_kind="comparability_exclusion")
 
 

@@ -187,11 +187,13 @@ def report(run):
         if actual != manifest[frozen_key]:
             raise ValueError("predictions changed after measurement started")
     kinds = {}
+    prediction_details = {}
     if "prediction_details_sha256" in manifest:
         details_path = run / "prediction_details.json"
         if hashlib.sha256(details_path.read_bytes()).hexdigest() != manifest["prediction_details_sha256"]:
             raise ValueError("prediction details changed after freezing")
         kinds = {r["case_id"]: r.get("model_kind", "unspecified") for r in json.loads(details_path.read_text())}
+        prediction_details = {r["case_id"]: r for r in json.loads(details_path.read_text())}
     pred = load_values(run / "predictions.csv", cases, manifest["source_commit"], False, manifest.get("target"))
     measured = load_values(run / "measurements.csv", cases, manifest["source_commit"], True, manifest.get("target"))
     groups, points = {}, []
@@ -204,6 +206,9 @@ def report(run):
         g["expected"] += 1
         pv, mv = pred.get(cid, []), measured.get(cid, [])
         point = dict(case_id=cid, instruction=name, predicted=None, measured=None, error=None,
+                     raw_predicted=prediction_details.get(cid, {}).get("raw_value"),
+                     raw_prediction_scope=prediction_details.get(cid, {}).get("raw_scope", prediction_details.get(cid, {}).get("scope", "")),
+                     prediction_reason=prediction_details.get(cid, {}).get("reason", ""),
                      prediction_kind=kinds.get(cid, "unspecified"),
                      status="missing_prediction" if not pv else "incomplete_measurement")
         if pv:

@@ -338,6 +338,15 @@ def broadcast_v2(case):
     if src==[1,1]:
         ops=[("kLoad",dt,1),("kUpdateMask",dt,math.ceil(a*b/vl)),("kStore",dt,math.ceil(a*b/vl))]
     elif src[1]==1:
+        if b>=vl/2 and b!=block:
+            repeats=math.ceil(b/vl)
+            ops=[("kLoad",dt,a),("kStore",dt,a*repeats)]
+            if b>vl and b%block==0:
+                ops.append(("kUpdateMask",dt,a*repeats))
+            else:
+                ops.append(("kPlaceholder",dt,1))
+            value,missing=micro(ops)
+            return result(value,source+"#AddRegularBranch",note="rank-2 last-axis regular broadcast")
         if b>=vl/2 or b==block:raise NotComparable("Broadcast_port_requires_current_last_axis_width_4",source)
         idx="kInt16" if WIDTH[dt]==2 else "kInt32";reg="kUInt16" if WIDTH[dt]==2 else "kUInt32"
         ops=[("kDuplicate",idx,1),("kPlaceholder",idx,1),("kDiv",idx,1),("kStore",idx,1)]
@@ -368,7 +377,15 @@ def common(case):
         last=case["inputs"][0]["shape"][-1]
         return result(n/f32(.89)*(f32(6.14)/(last+f32(-5.60))+f32(.06))+f32(44.39),V1_SOURCE+"#SoftmaxFlashV2")
     if name=="MatMul":
-        raise NotComparable("original_MatmulCompute_predicts_AIC_MTE2_not_measured_AIC_MAC",COMMON_SOURCE+"#MatmulCompute")
+        p=case["params"];m=p["m"]/16;k=p["k"]/16;w=p["n"]/16
+        fa=k*f32(1.2069)+f32(0.0000000014)
+        fb=w*f32(.9217)+f32(0.0000000026)
+        ra=w*f32(.9504)+f32(20.0944);rb=m*f32(.8999)+f32(.3985)
+        cycles=(m*k/f32(4.7087)+m*k/f32(62.2890)*ra)*fa+(k*w/f32(4.7087)+k*w/f32(62.2890)*rb)*fb
+        ratio=m*k/f32(37316800400.0)+w*k/f32(172892216000.0)+m*w/f32(87941155700.0)
+        ratio+=m*f32(.005784)+w*f32(.003456)+k*f32(.009211)
+        raise NotComparable("original_MatmulCompute_predicts_AIC_MTE2_not_measured_AIC_MAC",
+                            COMMON_SOURCE+"#MatmulCompute",cycles/ratio)
     if name.startswith("Move"):
         p=case["params"];m,k,w=p["m"],p["k"],p["n"]
         rows,cols,sz=(k,w,2) if name=="MoveL1ToL0b" else (m,w,4) if name.startswith("MoveL0c") else (m,k,2)

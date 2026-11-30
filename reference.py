@@ -58,7 +58,8 @@ def golden(case, payloads):
         result = [[a[i] for i in b]]
     elif name == "Broadcast":
         shape = case["inputs"][0]["shape"]
-        result = [a * 4 if shape[0] == 1 else [x for x in a for _ in range(4)]]
+        dst = case["output"]["shape"]
+        result = [a * dst[0] if shape[0] == 1 else [x for x in a for _ in range(dst[1])]]
     elif name == "Transpose":
         rows, cols = case["inputs"][0]["shape"]
         result = [[a[r * cols + c] for c in range(cols) for r in range(rows)]]

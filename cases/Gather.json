@@ -1,20 +1,20 @@
 [
   {
-    "case_id": "v35.Gather.001",
+    "case_id": "v35.Gather.large.001",
     "instruction": "Gather",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -22,7 +22,7 @@
     ],
     "output": {
       "shape": [
-        1
+        4096
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -30,37 +30,37 @@
     "outputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 4096,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 1
+      "index_limit": 4096
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.012",
+    "case_id": "v35.Gather.large.002",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -68,7 +68,7 @@
     ],
     "output": {
       "shape": [
-        127
+        5120
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -76,37 +76,37 @@
     "outputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 127,
+      "count": 5120,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 127
+      "index_limit": 5120
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.013",
+    "case_id": "v35.Gather.large.003",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261142,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -114,7 +114,7 @@
     ],
     "output": {
       "shape": [
-        128
+        6144
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -122,37 +122,37 @@
     "outputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 128,
+      "count": 6144,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 128
+      "index_limit": 6144
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.014",
+    "case_id": "v35.Gather.large.004",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261143,
+    "seed": 20261133,
     "inputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -160,7 +160,7 @@
     ],
     "output": {
       "shape": [
-        129
+        7168
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -168,37 +168,37 @@
     "outputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 129,
+      "count": 7168,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 129
+      "index_limit": 7168
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.022",
+    "case_id": "v35.Gather.large.005",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261151,
+    "seed": 20261134,
     "inputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -206,7 +206,7 @@
     ],
     "output": {
       "shape": [
-        1024
+        8192
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -214,37 +214,37 @@
     "outputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 8192,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 1024
+      "index_limit": 8192
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.026",
+    "case_id": "v35.Gather.large.006",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261155,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -252,7 +252,7 @@
     ],
     "output": {
       "shape": [
-        1
+        4096
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -260,37 +260,37 @@
     "outputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 4096,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 1
+      "index_limit": 4096
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.034",
+    "case_id": "v35.Gather.large.007",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261163,
+    "seed": 20261136,
     "inputs": [
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -298,7 +298,7 @@
     ],
     "output": {
       "shape": [
-        63
+        5120
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -306,37 +306,37 @@
     "outputs": [
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 63,
+      "count": 5120,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 63
+      "index_limit": 5120
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.035",
+    "case_id": "v35.Gather.large.008",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261164,
+    "seed": 20261137,
     "inputs": [
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -344,7 +344,7 @@
     ],
     "output": {
       "shape": [
-        64
+        6144
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -352,37 +352,37 @@
     "outputs": [
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 64,
+      "count": 6144,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 64
+      "index_limit": 6144
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.036",
+    "case_id": "v35.Gather.large.009",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261165,
+    "seed": 20261138,
     "inputs": [
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -390,7 +390,7 @@
     ],
     "output": {
       "shape": [
-        65
+        7168
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -398,37 +398,37 @@
     "outputs": [
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 65,
+      "count": 7168,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 65
+      "index_limit": 7168
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Gather.047",
+    "case_id": "v35.Gather.large.010",
     "instruction": "Gather",
     "model_version": "v35",
-    "seed": 20261176,
+    "seed": 20261139,
     "inputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "int32",
         "pattern": "indices"
@@ -436,7 +436,7 @@
     ],
     "output": {
       "shape": [
-        1024
+        8192
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -444,18 +444,18 @@
     "outputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 8192,
       "call_count": 1,
       "block_dim": 1,
       "axis": 0,
-      "index_limit": 1024
+      "index_limit": 8192
     },
     "validation": "hardware_validation_pending"
   }

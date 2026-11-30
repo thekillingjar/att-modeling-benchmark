@@ -63,7 +63,7 @@ for name in ['Max','Min','Sum','Mean','Prod','Any','All','ReduceMax','ReduceMin'
     operation = name if name.startswith('Reduce') else 'Reduce'+name
     # Official 9.2.0 AR reduction API, with explicit scratch and compact source layout.
     add(name, f'const uint32_t shape[2] = {{x.r.rows, x.r.cols}};\nAscendC::{operation}<T, Pattern::Reduce::AR>(x.Out<T>(), x.In<T>(), x.tmp, shape, false);', '#include "adv_api/reduce/reduce.h"')
-add('Broadcast', '''const uint32_t dst[2] = {x.r.axis == 0 ? 4U : x.r.count, x.r.axis == 0 ? x.r.count : 4U};
+add('Broadcast', '''const uint32_t dst[2] = {x.r.axis == 0 ? x.r.params[0] : x.r.count, x.r.axis == 0 ? x.r.count : x.r.params[0]};
 const uint32_t src[2] = {x.r.axis == 0 ? 1U : x.r.count, x.r.axis == 0 ? x.r.count : 1U};
 if (x.r.axis == 0) { AscendC::Broadcast<T,2,0>(x.Out<T>(), x.In<T>(), dst, src, x.tmp); }
 else { AscendC::Broadcast<T,2,1>(x.Out<T>(), x.In<T>(), dst, src, x.tmp); }''', '#include "adv_api/pad/broadcast.h"')

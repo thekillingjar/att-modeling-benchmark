@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate ten representative configurations per API, preserving original case IDs."""
+"""Regenerate ten representative configurations per API, with a versioned large-input case identity."""
 import argparse
 import json
 from pathlib import Path
@@ -13,25 +13,24 @@ def tensor(shape, dtype, pattern="bounded_positive"):
 
 def cases_for(item):
     name = item["instruction"]
-    # 25 distinct sizes per dtype: tiny, register boundaries, tails, larger repeats.
-    sizes = [1, 7, 8, 15, 16, 31, 32, 33, 63, 64, 65, 127, 128,
-             129, 255, 256, 257, 511, 512, 513, 1023, 1024, 2048, 4096, 8192]
+    sizes = [4096, 5120, 6144, 7168, 8192]
+    matrix_pairs = [(64,64), (80,64), (96,64), (112,64), (128,64),
+                    (64,96), (80,96), (96,96), (112,96), (128,96)]
     binary = {"Add", "Sub", "Mul", "Div", "FloorDiv", "Pow", "Maximum", "Minimum", "Ge", "Eq", "Ne", "Gt", "Le", "Lt",
               "LogicalAnd", "LogicalOr", "BitwiseAnd"}
     comparisons = {"Ge", "Eq", "Ne", "Gt", "Le", "Lt"}
     result = []
-    for i in range(50):
-        dtype = "float16" if i < 25 else "float32"
-        n = sizes[i % 25]
-        if item["category"] in {"layout", "reduce", "special"} and n == 8192:
-            n = 4097
-        if name == "Transpose" and n > 2048:
-            # 910B Gather transpose holds input, output and uint32 offsets in UB simultaneously.
-            n = 2049 if n == 4096 else 2050
-        if i >= 25 and (name.startswith("Logical") or name in {"Any", "All", "ReduceAny", "ReduceAll"}):
-            n += 8192
-        if name == "ArgMaxMultiRPhase2":
-            n = [1,2,3,4,7,8,15,16,17,31,32,33,63,64,65,127,128,129,255,256,257,511,512,513,1024][i % 25]
+    for i in range(10):
+        dtype = "float16" if i < 5 else "float32"
+        n = sizes[i % 5]
+        rows = 64
+        width = [64,80,96,112,128][i % 5]
+        if (item["category"] in {"layout", "reduce"} and name != "Gather") or name == "Nddma":
+            n = width
+        if name in {"Any", "All", "ReduceAny", "ReduceAll"} and i >= 5:
+            n += 80
+        if name.startswith("Logical") and i >= 5:
+            n += 256
         params = dict(count=n, call_count=1, block_dim=1)
         inputs = [tensor([n], dtype)]
         output = tensor([n], dtype)
@@ -47,7 +46,7 @@ def cases_for(item):
                 t["pattern"] = "alternating_bool"
         if name == "BitwiseAnd":
             for t in inputs + [output]:
-                t["dtype"] = "int16" if i < 25 else "int32"
+                t["dtype"] = "int16" if i < 5 else "int32"
                 t["pattern"] = "small_integer"
         if name in {"Where", "Select"}:
             inputs = [tensor([n], "bool", "alternating_bool"), tensor([n], dtype),
@@ -61,7 +60,6 @@ def cases_for(item):
         if name == "LeakyRelu":
             params["alpha"] = 0.125
         if item["category"] == "reduce":
-            rows = 1 + i % 4
             inputs = [tensor([rows, n], dtype)]
             output = tensor([rows], "int32" if name.startswith("ArgMax") else dtype)
             params.update(axis=1, keepdims=False)
@@ -69,41 +67,42 @@ def cases_for(item):
                 inputs[0].update(dtype="bool", pattern="alternating_bool")
                 output["dtype"] = "bool"
         if name.startswith("ArgMax"):
-            dtype = "float32" if i < 25 else "int32"
+            dtype = "float32" if i < 5 else "int32"
             inputs = [tensor([rows, n], dtype, "argmax_ties")]
             output = tensor([rows], "int64")
             if name == "ArgMaxMultiRPhase2":
                 inputs.append(tensor([rows, n], "int64", "original_indices"))
         if name == "Broadcast":
-            shape = [1, n] if i % 2 else [n, 1]
+            shape = [1, n] if i < 5 else [n, 1]
             inputs = [tensor(shape, dtype)]
-            output = tensor([4, n] if i % 2 else [n, 4], dtype)
+            output = tensor([64, n] if i < 5 else [n, 64], dtype)
         if name == "Transpose":
-            inputs = [tensor([4, n], dtype)]
-            output = tensor([n, 4], dtype)
+            inputs = [tensor([rows, n], dtype)]
+            output = tensor([n, rows], dtype)
             params["perm"] = [1, 0]
         if name == "Gather":
             inputs = [tensor([n], dtype), tensor([n], "int32", "indices")]
             params.update(axis=0, index_limit=n)
         if name == "RemovePad":
             padded = ((n + 15) // 16) * 16 + 16
-            inputs = [tensor([4, padded], dtype)]
-            output = tensor([4, n], dtype)
+            inputs = [tensor([rows, padded], dtype)]
+            output = tensor([rows, n], dtype)
             params.update(valid_width=n, padded_width=padded)
         if name == "Nddma":
-            inputs = [tensor([4, n], dtype)]
-            output = tensor([4, n], dtype)
-            params.update(repeats=[4, n], gm_strides=[n + 16, 1], ub_strides=[n, 1])
+            inputs = [tensor([rows, n], dtype)]
+            output = tensor([rows, n], dtype)
+            params.update(repeats=[rows, n], gm_strides=[n + 16, 1], ub_strides=[n, 1])
         if name == "MatMul" or name.startswith("Move"):
-            m, k, width = 16 * (1 + i % 5), 16 * (1 + (i // 5) % 5), 16 * (1 + i // 25)
+            m, k = matrix_pairs[i]
+            width = 32
             inputs = [tensor([m, k], "float16"), tensor([k, width], "float16")]
             output = tensor([m, width], "float32")
             params.update(m=m, n=width, k=k, transpose_a=False, transpose_b=False)
         if name == "FlashSoftmax":
             # The flash API consumes a padded matrix and returns exp(x-max), not normalized probabilities.
-            n = 64 * (1 + i % 25)
-            inputs = [tensor([4, n], dtype)]
-            output = tensor([4, n], dtype)
+            rows, n = [(64,64),(80,64),(96,64),(112,64),(64,128)][i % 5]
+            inputs = [tensor([rows, n], dtype)]
+            output = tensor([rows, n], dtype)
             params.update(count=n, axis=1)
         if name == "DropOut":
             inputs.append(tensor([n], "bool", "alternating_bool"))
@@ -115,15 +114,12 @@ def cases_for(item):
         if name == "ArgMaxMultiRPhase1":
             outputs.append(tensor([rows], dtype))
         if name == "FlashSoftmax":
-            outputs.extend([tensor([4], "float32"), tensor([4], "float32")])
-        result.append(dict(case_id=f'{item["model_version"]}.{name}.{i + 1:03}', instruction=name,
+            outputs.extend([tensor([rows], "float32"), tensor([rows], "float32")])
+        result.append(dict(case_id=f'{item["model_version"]}.{name}.large.{i + 1:03}', instruction=name,
                            model_version=item["model_version"], seed=20261130 + i,
                            inputs=inputs, output=output, outputs=outputs, params=params,
                            validation="hardware_validation_pending"))
-    # Preserve original IDs/seeds so old measurements can be matched without relabelling inputs.
-    # fp16: 1/127/128/129/1024; fp32: 1/63/64/65/1024; specialized APIs retain their own parameters.
-    selected = [0, 11, 12, 13, 21, 25, 33, 34, 35, 46]
-    return [result[i] for i in selected]
+    return result
 
 
 def main():

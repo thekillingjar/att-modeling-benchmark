@@ -1,14 +1,14 @@
 [
   {
-    "case_id": "v35.Transpose.001",
+    "case_id": "v35.Transpose.large.001",
     "instruction": "Transpose",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          4,
-          1
+          64,
+          64
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
@@ -16,8 +16,8 @@
     ],
     "output": {
       "shape": [
-        1,
-        4
+        64,
+        64
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -25,15 +25,15 @@
     "outputs": [
       {
         "shape": [
-          1,
-          4
+          64,
+          64
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "perm": [
@@ -44,15 +44,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Transpose.012",
+    "case_id": "v35.Transpose.large.002",
     "instruction": "Transpose",
     "model_version": "v35",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          4,
-          127
+          64,
+          80
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
@@ -60,8 +60,8 @@
     ],
     "output": {
       "shape": [
-        127,
-        4
+        80,
+        64
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -69,15 +69,15 @@
     "outputs": [
       {
         "shape": [
-          127,
-          4
+          80,
+          64
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 127,
+      "count": 80,
       "call_count": 1,
       "block_dim": 1,
       "perm": [
@@ -88,14 +88,102 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Transpose.013",
+    "case_id": "v35.Transpose.large.003",
     "instruction": "Transpose",
     "model_version": "v35",
-    "seed": 20261142,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          4,
+          64,
+          96
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        96,
+        64
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          96,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 96,
+      "call_count": 1,
+      "block_dim": 1,
+      "perm": [
+        1,
+        0
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Transpose.large.004",
+    "instruction": "Transpose",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        112,
+        64
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          112,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 112,
+      "call_count": 1,
+      "block_dim": 1,
+      "perm": [
+        1,
+        0
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Transpose.large.005",
+    "instruction": "Transpose",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          64,
           128
         ],
         "dtype": "float16",
@@ -105,7 +193,7 @@
     "output": {
       "shape": [
         128,
-        4
+        64
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -114,7 +202,7 @@
       {
         "shape": [
           128,
-          4
+          64
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
@@ -132,190 +220,14 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Transpose.014",
+    "case_id": "v35.Transpose.large.006",
     "instruction": "Transpose",
     "model_version": "v35",
-    "seed": 20261143,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          4,
-          129
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        129,
-        4
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          129,
-          4
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 129,
-      "call_count": 1,
-      "block_dim": 1,
-      "perm": [
-        1,
-        0
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Transpose.022",
-    "instruction": "Transpose",
-    "model_version": "v35",
-    "seed": 20261151,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          1024
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        1024,
-        4
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          1024,
-          4
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1024,
-      "call_count": 1,
-      "block_dim": 1,
-      "perm": [
-        1,
-        0
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Transpose.026",
-    "instruction": "Transpose",
-    "model_version": "v35",
-    "seed": 20261155,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          1
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        1,
-        4
-      ],
-      "dtype": "float32",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          1,
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1,
-      "call_count": 1,
-      "block_dim": 1,
-      "perm": [
-        1,
-        0
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Transpose.034",
-    "instruction": "Transpose",
-    "model_version": "v35",
-    "seed": 20261163,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          63
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        63,
-        4
-      ],
-      "dtype": "float32",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          63,
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 63,
-      "call_count": 1,
-      "block_dim": 1,
-      "perm": [
-        1,
-        0
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Transpose.035",
-    "instruction": "Transpose",
-    "model_version": "v35",
-    "seed": 20261164,
-    "inputs": [
-      {
-        "shape": [
-          4,
+          64,
           64
         ],
         "dtype": "float32",
@@ -325,7 +237,7 @@
     "output": {
       "shape": [
         64,
-        4
+        64
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -334,7 +246,7 @@
       {
         "shape": [
           64,
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -352,15 +264,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Transpose.036",
+    "case_id": "v35.Transpose.large.007",
     "instruction": "Transpose",
     "model_version": "v35",
-    "seed": 20261165,
+    "seed": 20261136,
     "inputs": [
       {
         "shape": [
-          4,
-          65
+          64,
+          80
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -368,8 +280,8 @@
     ],
     "output": {
       "shape": [
-        65,
-        4
+        80,
+        64
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -377,15 +289,15 @@
     "outputs": [
       {
         "shape": [
-          65,
-          4
+          80,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 65,
+      "count": 80,
       "call_count": 1,
       "block_dim": 1,
       "perm": [
@@ -396,15 +308,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Transpose.047",
+    "case_id": "v35.Transpose.large.008",
     "instruction": "Transpose",
     "model_version": "v35",
-    "seed": 20261176,
+    "seed": 20261137,
     "inputs": [
       {
         "shape": [
-          4,
-          1024
+          64,
+          96
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -412,8 +324,8 @@
     ],
     "output": {
       "shape": [
-        1024,
-        4
+        96,
+        64
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -421,15 +333,103 @@
     "outputs": [
       {
         "shape": [
-          1024,
-          4
+          96,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 96,
+      "call_count": 1,
+      "block_dim": 1,
+      "perm": [
+        1,
+        0
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Transpose.large.009",
+    "instruction": "Transpose",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        112,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          112,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 112,
+      "call_count": 1,
+      "block_dim": 1,
+      "perm": [
+        1,
+        0
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Transpose.large.010",
+    "instruction": "Transpose",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        128,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          128,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 128,
       "call_count": 1,
       "block_dim": 1,
       "perm": [

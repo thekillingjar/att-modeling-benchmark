@@ -1,0 +1,799 @@
+{
+  "total": 750,
+  "comparable": 610,
+  "placeholder": 0,
+  "apis": [
+    {
+      "instruction": "DropOut",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp#DropoutCompute"
+      ]
+    },
+    {
+      "instruction": "MatMul",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_MatmulCompute_predicts_AIC_MTE2_not_measured_AIC_MAC": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp#MatmulCompute"
+      ]
+    },
+    {
+      "instruction": "ArgMax",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "no_ArgMax_V2_evaluator_registered_in_frozen_ATT": 10
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascir_api_perf_v2.cpp"
+      ]
+    },
+    {
+      "instruction": "ArgMaxMultiRPhase1",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "no_ArgMax_V2_evaluator_registered_in_frozen_ATT": 10
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascir_api_perf_v2.cpp"
+      ]
+    },
+    {
+      "instruction": "ArgMaxMultiRPhase2",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "no_ArgMax_V2_evaluator_registered_in_frozen_ATT": 10
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascir_api_perf_v2.cpp"
+      ]
+    },
+    {
+      "instruction": "FlashSoftmax",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#SoftmaxFlashV2"
+      ]
+    },
+    {
+      "instruction": "MoveGmToL1",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveGmToL1"
+      ]
+    },
+    {
+      "instruction": "MoveL0cToGm",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveL0cToGm"
+      ]
+    },
+    {
+      "instruction": "MoveL0cToL2",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveL0cToL2"
+      ]
+    },
+    {
+      "instruction": "MoveL1ToL0a",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveL1ToL0a"
+      ]
+    },
+    {
+      "instruction": "MoveL1ToL0b",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveL1ToL0b"
+      ]
+    },
+    {
+      "instruction": "MoveL2ToL1",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "original_copy_model_single_call_vs_paired_stage_difference_including_barriers": 10
+      },
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp#MoveL2ToL1"
+      ]
+    },
+    {
+      "instruction": "ZerosLike",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp#ZerosLike"
+      ]
+    },
+    {
+      "instruction": "Abs",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#AbsPerf"
+      ]
+    },
+    {
+      "instruction": "Add",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#AddPerf"
+      ]
+    },
+    {
+      "instruction": "All",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "Any",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "BitwiseAnd",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#BitwiseAndPerf"
+      ]
+    },
+    {
+      "instruction": "Broadcast",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/broadcast_last_axis_perf_v2.cpp#AddRegularBranch",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/broadcast_nlast_axis_perf_v2.cpp"
+      ]
+    },
+    {
+      "instruction": "Cast",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CastPerf"
+      ]
+    },
+    {
+      "instruction": "Ceil2Int",
+      "cases": 10,
+      "comparable": 0,
+      "placeholder": 0,
+      "reasons": {
+        "ATT_models_Ceil2IntExtend_saturating_cast_but_native_calls_basic_Cast": 10
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#AddFloatToInt32CastPerf"
+      ]
+    },
+    {
+      "instruction": "ClipByValue",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#ClipByValuePerf"
+      ]
+    },
+    {
+      "instruction": "Div",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#DivPerf"
+      ]
+    },
+    {
+      "instruction": "Eq",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "Erf",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#ErfPerf"
+      ]
+    },
+    {
+      "instruction": "Exp",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#ExpPerf"
+      ]
+    },
+    {
+      "instruction": "FloorDiv",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#FloorDivPerf"
+      ]
+    },
+    {
+      "instruction": "Gather",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp#Gather"
+      ]
+    },
+    {
+      "instruction": "Ge",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "Gelu",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#GeluPerf"
+      ]
+    },
+    {
+      "instruction": "Gt",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "IsFinite",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#IsFinitePerf"
+      ]
+    },
+    {
+      "instruction": "IsInf",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#IsInfPerf"
+      ]
+    },
+    {
+      "instruction": "Isnan",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#IsnanPerf"
+      ]
+    },
+    {
+      "instruction": "Le",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "LeakyRelu",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#LeakyReluPerf"
+      ]
+    },
+    {
+      "instruction": "Ln",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#LnPerf"
+      ]
+    },
+    {
+      "instruction": "Load",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "v2_table.json#LoadSingleCore"
+      ]
+    },
+    {
+      "instruction": "LogicalAnd",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#LogicalAndPerf"
+      ]
+    },
+    {
+      "instruction": "LogicalNot",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#LogicalNotPerf"
+      ]
+    },
+    {
+      "instruction": "LogicalOr",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#LogicalOrPerf"
+      ]
+    },
+    {
+      "instruction": "Lt",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "Max",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "Maximum",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#MaximumPerf"
+      ]
+    },
+    {
+      "instruction": "Mean",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "Min",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "Minimum",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#MinimumPerf"
+      ]
+    },
+    {
+      "instruction": "Mul",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#MulPerf"
+      ]
+    },
+    {
+      "instruction": "Nddma",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/nddma_model.cpp#BuildNddmaCoreCycles"
+      ]
+    },
+    {
+      "instruction": "Ne",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#CompareSpecificPerf"
+      ]
+    },
+    {
+      "instruction": "Neg",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#NegPerf"
+      ]
+    },
+    {
+      "instruction": "Pow",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#PowPerf"
+      ]
+    },
+    {
+      "instruction": "Prod",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "Reciprocal",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#ReciprocalPerf"
+      ]
+    },
+    {
+      "instruction": "ReduceAll",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "ReduceAny",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "ReduceMax",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "ReduceMean",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "ReduceMin",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost"
+      ]
+    },
+    {
+      "instruction": "ReduceProd",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "ReduceSum",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "Relu",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#ReluPerf"
+      ]
+    },
+    {
+      "instruction": "RemovePad",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#RemovePadPerf"
+      ]
+    },
+    {
+      "instruction": "Rsqrt",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#RsqrtPerf"
+      ]
+    },
+    {
+      "instruction": "Select",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#SelectPerf"
+      ]
+    },
+    {
+      "instruction": "Sigmoid",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#SigmoidPerf"
+      ]
+    },
+    {
+      "instruction": "Sign",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#SignPerf"
+      ]
+    },
+    {
+      "instruction": "Sqrt",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#SqrtPerf"
+      ]
+    },
+    {
+      "instruction": "Store",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "v2_table.json#Store"
+      ]
+    },
+    {
+      "instruction": "Sub",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#SubPerf"
+      ]
+    },
+    {
+      "instruction": "Sum",
+      "cases": 10,
+      "comparable": 5,
+      "placeholder": 0,
+      "reasons": {
+        "upstream_reduce_requires_fp32_but_native_API_runs_fp16": 5
+      },
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#BuildArReduceCost",
+        "models/source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp#ValidateReduceDtype"
+      ]
+    },
+    {
+      "instruction": "Tanh",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#TanhPerf"
+      ]
+    },
+    {
+      "instruction": "Transpose",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#TransposePerf"
+      ]
+    },
+    {
+      "instruction": "Ub2ub",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp#Ub2ub"
+      ]
+    },
+    {
+      "instruction": "Where",
+      "cases": 10,
+      "comparable": 10,
+      "placeholder": 0,
+      "reasons": {},
+      "sources": [
+        "models/source/v35/att/api_perf_register/ascendc_regbase_perf.cpp#WherePerf"
+      ]
+    }
+  ],
+  "evaluation_mode": "frozen_before_measurement"
+}

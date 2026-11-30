@@ -1,20 +1,20 @@
 [
   {
-    "case_id": "v35.LogicalAnd.001",
+    "case_id": "v35.LogicalAnd.large.001",
     "instruction": "LogicalAnd",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -22,7 +22,7 @@
     ],
     "output": {
       "shape": [
-        1
+        4096
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -30,35 +30,35 @@
     "outputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.012",
+    "case_id": "v35.LogicalAnd.large.002",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -66,7 +66,7 @@
     ],
     "output": {
       "shape": [
-        127
+        5120
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -74,35 +74,35 @@
     "outputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 127,
+      "count": 5120,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.013",
+    "case_id": "v35.LogicalAnd.large.003",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261142,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -110,7 +110,7 @@
     ],
     "output": {
       "shape": [
-        128
+        6144
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -118,35 +118,35 @@
     "outputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 128,
+      "count": 6144,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.014",
+    "case_id": "v35.LogicalAnd.large.004",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261143,
+    "seed": 20261133,
     "inputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -154,7 +154,7 @@
     ],
     "output": {
       "shape": [
-        129
+        7168
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -162,35 +162,35 @@
     "outputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 129,
+      "count": 7168,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.022",
+    "case_id": "v35.LogicalAnd.large.005",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261151,
+    "seed": 20261134,
     "inputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -198,7 +198,7 @@
     ],
     "output": {
       "shape": [
-        1024
+        8192
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -206,35 +206,35 @@
     "outputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.026",
+    "case_id": "v35.LogicalAnd.large.006",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261155,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          8193
+          4352
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          8193
+          4352
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -242,7 +242,7 @@
     ],
     "output": {
       "shape": [
-        8193
+        4352
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -250,35 +250,35 @@
     "outputs": [
       {
         "shape": [
-          8193
+          4352
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 8193,
+      "count": 4352,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.034",
+    "case_id": "v35.LogicalAnd.large.007",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261163,
+    "seed": 20261136,
     "inputs": [
       {
         "shape": [
-          8255
+          5376
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          8255
+          5376
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -286,7 +286,7 @@
     ],
     "output": {
       "shape": [
-        8255
+        5376
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -294,35 +294,35 @@
     "outputs": [
       {
         "shape": [
-          8255
+          5376
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 8255,
+      "count": 5376,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.035",
+    "case_id": "v35.LogicalAnd.large.008",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261164,
+    "seed": 20261137,
     "inputs": [
       {
         "shape": [
-          8256
+          6400
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          8256
+          6400
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -330,7 +330,7 @@
     ],
     "output": {
       "shape": [
-        8256
+        6400
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -338,35 +338,35 @@
     "outputs": [
       {
         "shape": [
-          8256
+          6400
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 8256,
+      "count": 6400,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.036",
+    "case_id": "v35.LogicalAnd.large.009",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261165,
+    "seed": 20261138,
     "inputs": [
       {
         "shape": [
-          8257
+          7424
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          8257
+          7424
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -374,7 +374,7 @@
     ],
     "output": {
       "shape": [
-        8257
+        7424
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -382,35 +382,35 @@
     "outputs": [
       {
         "shape": [
-          8257
+          7424
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 8257,
+      "count": 7424,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.LogicalAnd.047",
+    "case_id": "v35.LogicalAnd.large.010",
     "instruction": "LogicalAnd",
     "model_version": "v35",
-    "seed": 20261176,
+    "seed": 20261139,
     "inputs": [
       {
         "shape": [
-          9216
+          8448
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          9216
+          8448
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -418,7 +418,7 @@
     ],
     "output": {
       "shape": [
-        9216
+        8448
       ],
       "dtype": "bool",
       "pattern": "alternating_bool"
@@ -426,14 +426,14 @@
     "outputs": [
       {
         "shape": [
-          9216
+          8448
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       }
     ],
     "params": {
-      "count": 9216,
+      "count": 8448,
       "call_count": 1,
       "block_dim": 1
     },

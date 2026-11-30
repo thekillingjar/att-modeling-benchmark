@@ -70,7 +70,9 @@ def prepare_case(case, root, profile):
             data[row * p[0] * size:(row * p[0] + cols) * size] = logical[0][row * cols * size:(row + 1) * cols * size]
         physical[0] = bytes(data)
     if name == "RemovePad": p[0], p[1] = params["padded_width"], params["valid_width"]
-    if name == "Broadcast": axis = 0 if shape[0] == 1 else 1
+    if name == "Broadcast":
+        axis = 0 if shape[0] == 1 else 1
+        p[0] = case["output"]["shape"][axis]
     if name == "ClipByValue": scalar[:2] = [params["minimum"], params["maximum"]]
     if name == "LeakyRelu": scalar[0] = params["alpha"]
     if name == "DropOut":

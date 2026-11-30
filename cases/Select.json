@@ -1,27 +1,27 @@
 [
   {
-    "case_id": "v35.Select.001",
+    "case_id": "v35.Select.large.001",
     "instruction": "Select",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float16",
         "pattern": "bounded_positive_shifted"
@@ -29,7 +29,7 @@
     ],
     "output": {
       "shape": [
-        1
+        4096
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -37,42 +37,42 @@
     "outputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.012",
+    "case_id": "v35.Select.large.002",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "float16",
         "pattern": "bounded_positive_shifted"
@@ -80,7 +80,7 @@
     ],
     "output": {
       "shape": [
-        127
+        5120
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -88,42 +88,42 @@
     "outputs": [
       {
         "shape": [
-          127
+          5120
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 127,
+      "count": 5120,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.013",
+    "case_id": "v35.Select.large.003",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261142,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "float16",
         "pattern": "bounded_positive_shifted"
@@ -131,7 +131,7 @@
     ],
     "output": {
       "shape": [
-        128
+        6144
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -139,42 +139,42 @@
     "outputs": [
       {
         "shape": [
-          128
+          6144
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 128,
+      "count": 6144,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.014",
+    "case_id": "v35.Select.large.004",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261143,
+    "seed": 20261133,
     "inputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "float16",
         "pattern": "bounded_positive_shifted"
@@ -182,7 +182,7 @@
     ],
     "output": {
       "shape": [
-        129
+        7168
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -190,42 +190,42 @@
     "outputs": [
       {
         "shape": [
-          129
+          7168
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 129,
+      "count": 7168,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.022",
+    "case_id": "v35.Select.large.005",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261151,
+    "seed": 20261134,
     "inputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float16",
         "pattern": "bounded_positive_shifted"
@@ -233,7 +233,7 @@
     ],
     "output": {
       "shape": [
-        1024
+        8192
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
@@ -241,42 +241,42 @@
     "outputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.026",
+    "case_id": "v35.Select.large.006",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261155,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float32",
         "pattern": "bounded_positive_shifted"
@@ -284,7 +284,7 @@
     ],
     "output": {
       "shape": [
-        1
+        4096
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -292,42 +292,42 @@
     "outputs": [
       {
         "shape": [
-          1
+          4096
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.034",
+    "case_id": "v35.Select.large.007",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261163,
+    "seed": 20261136,
     "inputs": [
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "float32",
         "pattern": "bounded_positive_shifted"
@@ -335,7 +335,7 @@
     ],
     "output": {
       "shape": [
-        63
+        5120
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -343,42 +343,42 @@
     "outputs": [
       {
         "shape": [
-          63
+          5120
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 63,
+      "count": 5120,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.035",
+    "case_id": "v35.Select.large.008",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261164,
+    "seed": 20261137,
     "inputs": [
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "float32",
         "pattern": "bounded_positive_shifted"
@@ -386,7 +386,7 @@
     ],
     "output": {
       "shape": [
-        64
+        6144
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -394,42 +394,42 @@
     "outputs": [
       {
         "shape": [
-          64
+          6144
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 64,
+      "count": 6144,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.036",
+    "case_id": "v35.Select.large.009",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261165,
+    "seed": 20261138,
     "inputs": [
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "float32",
         "pattern": "bounded_positive_shifted"
@@ -437,7 +437,7 @@
     ],
     "output": {
       "shape": [
-        65
+        7168
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -445,42 +445,42 @@
     "outputs": [
       {
         "shape": [
-          65
+          7168
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 65,
+      "count": 7168,
       "call_count": 1,
       "block_dim": 1
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Select.047",
+    "case_id": "v35.Select.large.010",
     "instruction": "Select",
     "model_version": "v35",
-    "seed": 20261176,
+    "seed": 20261139,
     "inputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float32",
         "pattern": "bounded_positive_shifted"
@@ -488,7 +488,7 @@
     ],
     "output": {
       "shape": [
-        1024
+        8192
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -496,14 +496,14 @@
     "outputs": [
       {
         "shape": [
-          1024
+          8192
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },

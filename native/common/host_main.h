@@ -84,7 +84,7 @@ int main(int argc, char **argv)
         std::memcpy(&request, raw.data(), sizeof(request));
 #ifdef BENCH_CUBE
         const uint64_t m = request.m, n = request.n, k = request.k;
-        if (m == 0 || n == 0 || k == 0 || m > 80 || n > 32 || k > 80 ||
+        if (m == 0 || n == 0 || k == 0 || m > 128 || n > 32 || k > 128 ||
             m % 16 != 0 || n % 16 != 0 || k % 16 != 0 ||
             request.inputBytes[0] != m * k * 2 || request.inputBytes[1] != k * n * 2 ||
             request.outputBytes[0] != m * n * 4 || request.inputBytes[2] != 0 ||

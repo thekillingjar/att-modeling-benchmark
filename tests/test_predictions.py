@@ -1,3 +1,4 @@
+import copy
 import csv
 import hashlib
 import json
@@ -26,7 +27,34 @@ class PredictionCoverageTests(unittest.TestCase):
         self.assertEqual(len(self.cases),750)
         self.assertEqual(set(Counter(c['instruction'] for c in self.cases).values()),{10})
         ids=[c['case_id'].split('.')[-1] for c in self.cases if c['instruction']=='Add']
-        self.assertEqual(ids,['001','012','013','014','022','026','034','035','036','047'])
+        self.assertEqual(ids,[f'{i:03}' for i in range(1,11)])
+        self.assertTrue(all('.large.' in c['case_id'] for c in self.cases))
+
+    def test_matmul_requested_dimensions_and_onchip_capacities(self):
+        for c in self.cases:
+            if c['instruction']=='MatMul' or c['instruction'].startswith('Move'):
+                p=c['params'];m,n,k=p['m'],p['n'],p['k']
+                self.assertEqual(n,32)
+                self.assertGreaterEqual(m,64)
+                self.assertGreaterEqual(k,64)
+                self.assertLessEqual(m*k*2,32768)
+                self.assertLessEqual(k*n*2,32768)
+                self.assertLessEqual(m*n*4,32768)
+
+    def test_non_cube_inputs_are_in_requested_data_range(self):
+        for c in self.cases:
+            if c['instruction']=='Broadcast':
+                count=math.prod(c['output']['shape'])
+            else:count=math.prod(c['inputs'][0]['shape'])
+            self.assertGreaterEqual(count,4096,c['case_id'])
+
+    def test_matmul_exposes_raw_mte2_estimate_without_comparing_mac(self):
+        for c in self.cases:
+            if c['instruction']!='MatMul':continue
+            p=model.predict(c,'950')
+            self.assertGreater(p['raw_value'],0)
+            self.assertEqual(p['raw_scope'],'AIC_MTE2')
+            self.assertIsNone(p['value'])
 
     def test_tables_exactly_match_frozen_upstream_json(self):
         files={'v1':'att/gen_model_info/api_perf_register/v1/perf_param_v1.cpp',
@@ -73,11 +101,16 @@ class PredictionCoverageTests(unittest.TestCase):
     def test_v2_compare_has_calibrated_fixed_cost(self):
         # Includes two UpdateMask instructions (two cycles), not just compare/pack/select.
         for dtype,count,expected in [('float16',128,60),('float32',64,66)]:
-            case=next(c for c in self.cases if c['instruction']=='Eq' and c['inputs'][0]['dtype']==dtype and c['params']['count']==count)
+            case=copy.deepcopy(next(c for c in self.cases if c['instruction']=='Eq' and c['inputs'][0]['dtype']==dtype))
+            case['params']['count']=count
+            for spec in case['inputs']+[case['output']]:spec['shape']=[count]
             self.assertEqual(model.predict(case,'950')['value'],expected)
 
     def test_v2_reduce_single_element_uses_aligned_branch(self):
-        case=next(c for c in self.cases if c['instruction']=='ReduceMax' and c['params']['count']==1 and c['inputs'][0]['dtype']=='float16')
+        case=copy.deepcopy(next(c for c in self.cases if c['instruction']=='ReduceMax' and c['inputs'][0]['dtype']=='float16'))
+        case['params']['count']=1
+        case['inputs'][0]['shape']=[1,1]
+        case['output']['shape']=[1]
         # BuildReduceVfGroupCost: Load(20), ReduceMax(20+3+1), Store(20+5).
         self.assertEqual(model.predict(case,'950')['value'],69)
 

@@ -1,13 +1,13 @@
 [
   {
-    "case_id": "v1.FlashSoftmax.001",
+    "case_id": "v1.FlashSoftmax.large.001",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          4,
+          64,
           64
         ],
         "dtype": "float16",
@@ -16,7 +16,7 @@
     ],
     "output": {
       "shape": [
-        4,
+        64,
         64
       ],
       "dtype": "float16",
@@ -25,7 +25,7 @@
     "outputs": [
       {
         "shape": [
-          4,
+          64,
           64
         ],
         "dtype": "float16",
@@ -33,14 +33,14 @@
       },
       {
         "shape": [
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -55,267 +55,47 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v1.FlashSoftmax.012",
+    "case_id": "v1.FlashSoftmax.large.002",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          4,
-          768
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        768
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          768
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 768,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v1.FlashSoftmax.013",
-    "instruction": "FlashSoftmax",
-    "model_version": "v1",
-    "seed": 20261142,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          832
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        832
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          832
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 832,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v1.FlashSoftmax.014",
-    "instruction": "FlashSoftmax",
-    "model_version": "v1",
-    "seed": 20261143,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          896
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        896
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          896
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 896,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v1.FlashSoftmax.022",
-    "instruction": "FlashSoftmax",
-    "model_version": "v1",
-    "seed": 20261151,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          1408
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        1408
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          1408
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1408,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v1.FlashSoftmax.026",
-    "instruction": "FlashSoftmax",
-    "model_version": "v1",
-    "seed": 20261155,
-    "inputs": [
-      {
-        "shape": [
-          4,
+          80,
           64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
+        80,
         64
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
+          80,
           64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
+          80
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
+          80
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -330,54 +110,54 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v1.FlashSoftmax.034",
+    "case_id": "v1.FlashSoftmax.large.003",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
-    "seed": 20261163,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          4,
-          576
+          96,
+          64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
-        576
+        96,
+        64
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
-          576
+          96,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          96
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
+          96
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 576,
+      "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1
@@ -385,54 +165,54 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v1.FlashSoftmax.035",
+    "case_id": "v1.FlashSoftmax.large.004",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
-    "seed": 20261164,
+    "seed": 20261133,
     "inputs": [
       {
         "shape": [
-          4,
-          640
+          112,
+          64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
-        640
+        112,
+        64
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
-          640
+          112,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          112
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
+          112
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 640,
+      "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1
@@ -440,54 +220,54 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v1.FlashSoftmax.036",
+    "case_id": "v1.FlashSoftmax.large.005",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
-    "seed": 20261165,
+    "seed": 20261134,
     "inputs": [
       {
         "shape": [
-          4,
-          704
+          64,
+          128
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
-        704
+        64,
+        128
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
-          704
+          64,
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      },
-      {
-        "shape": [
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 704,
+      "count": 128,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1
@@ -495,15 +275,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v1.FlashSoftmax.047",
+    "case_id": "v1.FlashSoftmax.large.006",
     "instruction": "FlashSoftmax",
     "model_version": "v1",
-    "seed": 20261176,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          4,
-          1408
+          64,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -511,8 +291,8 @@
     ],
     "output": {
       "shape": [
-        4,
-        1408
+        64,
+        64
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -520,29 +300,249 @@
     "outputs": [
       {
         "shape": [
-          4,
-          1408
+          64,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          4
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1408,
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v1.FlashSoftmax.large.007",
+    "instruction": "FlashSoftmax",
+    "model_version": "v1",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          80,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        80,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v1.FlashSoftmax.large.008",
+    "instruction": "FlashSoftmax",
+    "model_version": "v1",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          96,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        96,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          96,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          96
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          96
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v1.FlashSoftmax.large.009",
+    "instruction": "FlashSoftmax",
+    "model_version": "v1",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          112,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        112,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          112,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v1.FlashSoftmax.large.010",
+    "instruction": "FlashSoftmax",
+    "model_version": "v1",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        128
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 128,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1

@@ -20,9 +20,17 @@
 | 独立预测器 | 覆盖全部 API 的公式或明确排除判定；910B 580/750，950 610/750 个可比较预测 |
 | 全部 75 个 API 的 MAE/MSE | 实测通过的可比较点自动计算；不匹配范围/缺少原始模型的点保留排除理由 |
 
-每个 API 的 10 例从原来的 50 例中选取，保留 case ID、seed 和参数；每例仍实测 5 次取中位数。
-典型 fp16 覆盖 1/127/128/129/1024，fp32 覆盖 1/63/64/65/1024；专用 API 沿用相应布局和类型。
-原有结果目录保持原样，不会把 50 例结果覆盖成 10 例。
+每个 API 保留 10 例，每例实测 5 次取中位数。当前使用带 `.large.` 标记的新 case ID，避免与旧的小尺寸结果混用。
+
+- MatMul 与 Cube 搬运：固定 `N=32`；`(M,K)` 为 `(64,64)、(80,64)、(96,64)、(112,64)、(128,64)、
+  `(64,96)、(80,96)、(96,96)、(112,96)、(128,96)`，输入 fp16、输出 fp32。
+- 逐元素/普通拷贝/Gather：每种 dtype 覆盖 4096、5120、6144、7168、8192 个元素；bool 逻辑第二组加 256 以保持样例不同。
+- 归约/转置/RemovePad/NDDMA：主体为 64 行 × 64/80/96/112/128 列；bool 归约第二组宽度增加 80。
+- Broadcast：输出同量级矩阵，输入保留广播维度 1；FlashSoftmax 使用 64×64 到 64×128 的对齐矩阵及中间行数。
+
+Cube 最大 A 为 24 KiB，B 为 6 KiB，C 为 16 KiB；没有通过放大到超出 L0 容量来假装支持大矩阵。
+所有输入的物理布局和 UB scratch 仍由离线准备检查；实际 ASC 编译/上板结果需要在设备验证。
+原有结果目录保持原样；旧结果的重新评估继续使用其自己的 case 快照。
 
 预测器是仓内原始参数表与公式的数值移植，不依赖 CANN 或 Graph-autofusion 库。
 **910B 的 580 点中有 160 点是原 ATT 明确注册的 kUnitVector 常数占位模型**，已在报告中单列；
@@ -90,7 +98,7 @@ python3 tools/run_device.py results/950-plan --profile 950 --prepare-only
 ```
 
 离线准备会生成真实二进制输入和 CPU golden，不生成伪造性能值。
-最新 10 例预测清单位于 `results/910b-predictions-10/` 和 `results/950-predictions-10/`；旧的 complete-source-plan 仍保留原来 50 例。
+最新大尺寸输入和预测清单位于 `results/910b-large-plan/` 和 `results/950-large-plan/`；历史目录保持原样。
 历史 `planned` 目录保留其原始 case 快照；新增输入契约以仓内 `cases/` 和新批次为准。
 
 ## 输入与校验契约
@@ -153,7 +161,11 @@ python3 tools/predict.py results/910b-predictions --profile 910b
 python3 tools/predict.py results/950-predictions --profile 950
 ```
 
-会生成 predictions.csv、prediction_details.json、prediction_summary.json、prediction_coverage.md。
+会生成 predictions.csv、raw_predictions.csv、prediction_details.json、prediction_summary.json、prediction_coverage.md。
+`predictions.csv` 仅保存可比较预测；`raw_predictions.csv` 还展示已能计算但计时范围不匹配的原始估值。
+MatMul 的原始 ATT 公式返回 MTE2 估值，会显示在 `raw_predicted`，而当前 kernel 的测量为 MAC，
+因此对应的 MAE/MSE 仍为空。扩大 M/N/K 不会消除这种范围不匹配；不能把原始 MTE2 预测直接当作 MAC 预测。
+`points.csv` 也包含 raw_predicted、raw_prediction_scope、prediction_reason，缺少 predicted 的原因可直接查看。
 离线预测的 target 为 offline:<profile>，不当作真实设备身份。
 run_device.py 也会在编译前打印预测数量，运行结束时分别打印可比较、已测、已预测数量。
 

@@ -15,13 +15,16 @@ def populate_predictions(run, profile, target, retrospective=False):
     meta=json.loads((run/"manifest.json").read_text())
     if meta["source_commit"] != verify_bundle()["source_commit"]:
         raise ValueError("run source revision differs from bundled prediction baseline")
-    rows=[];details=[];groups={}
+    rows=[];details=[];groups={}; raw_rows=[]
     for c in cases:
         p=predict(c,profile)
         rows.append(dict(case_id=c["case_id"],status=p["status"],value=p["value"] if p["value"] is not None else "",
                          unit="cycles",scope=scope_for(c["instruction"]),target=target,
                          source_commit=meta["source_commit"],evidence="prediction_details.json",repetition=""))
         details.append(dict(case_id=c["case_id"],measurement_note=measurement_note(c["instruction"],profile),**p))
+        raw_rows.append(dict(case_id=c["case_id"], raw_predicted=p.get("raw_value"),
+                             scope=p.get("raw_scope",p.get("scope","")),
+                             comparable=p["status"]=="ok",reason=p["reason"],source=p["source"]))
         g=groups.setdefault(c["instruction"],dict(instruction=c["instruction"],cases=0,comparable=0,
                                                 placeholder=0,reasons=Counter(),sources=set()))
         g["cases"]+=1;g["comparable"]+=p["status"]=="ok";g["placeholder"]+=p["model_kind"]=="upstream_placeholder"
@@ -31,6 +34,7 @@ def populate_predictions(run, profile, target, retrospective=False):
     for g in groups.values():
         summary.append(dict(g,reasons=dict(g["reasons"]),sources=sorted(g["sources"])))
     write_csv(run/"predictions.csv",rows,FIELDS)
+    write_csv(run/"raw_predictions.csv",raw_rows,list(raw_rows[0]))
     (run/"prediction_details.json").write_text(json.dumps(details,indent=2)+"\n")
     counts=dict(total=len(cases),comparable=sum(g["comparable"] for g in summary),
                 placeholder=sum(g["placeholder"] for g in summary),apis=summary,

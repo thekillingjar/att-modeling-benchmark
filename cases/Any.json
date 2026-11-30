@@ -1,14 +1,14 @@
 [
   {
-    "case_id": "v35.Any.001",
+    "case_id": "v35.Any.large.001",
     "instruction": "Any",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          1,
-          1
+          64,
+          64
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -16,7 +16,7 @@
     ],
     "output": {
       "shape": [
-        1
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -24,14 +24,14 @@
     "outputs": [
       {
         "shape": [
-          1
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1,
+      "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -40,15 +40,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.012",
+    "case_id": "v35.Any.large.002",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261141,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          4,
-          127
+          64,
+          80
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -56,7 +56,7 @@
     ],
     "output": {
       "shape": [
-        4
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -64,14 +64,14 @@
     "outputs": [
       {
         "shape": [
-          4
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 127,
+      "count": 80,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -80,14 +80,94 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.013",
+    "case_id": "v35.Any.large.003",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261142,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          1,
+          64,
+          96
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "bool",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 96,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Any.large.004",
+    "instruction": "Any",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "bool",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 112,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Any.large.005",
+    "instruction": "Any",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          64,
           128
         ],
         "dtype": "bool",
@@ -96,7 +176,7 @@
     ],
     "output": {
       "shape": [
-        1
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -104,7 +184,7 @@
     "outputs": [
       {
         "shape": [
-          1
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
@@ -120,15 +200,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.014",
+    "case_id": "v35.Any.large.006",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261143,
+    "seed": 20261135,
     "inputs": [
       {
         "shape": [
-          2,
-          129
+          64,
+          144
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -136,7 +216,7 @@
     ],
     "output": {
       "shape": [
-        2
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -144,14 +224,14 @@
     "outputs": [
       {
         "shape": [
-          2
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 129,
+      "count": 144,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -160,15 +240,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.022",
+    "case_id": "v35.Any.large.007",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261151,
+    "seed": 20261136,
     "inputs": [
       {
         "shape": [
-          2,
-          1024
+          64,
+          160
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -176,7 +256,7 @@
     ],
     "output": {
       "shape": [
-        2
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -184,14 +264,14 @@
     "outputs": [
       {
         "shape": [
-          2
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 160,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -200,15 +280,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.026",
+    "case_id": "v35.Any.large.008",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261155,
+    "seed": 20261137,
     "inputs": [
       {
         "shape": [
-          2,
-          8193
+          64,
+          176
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -216,7 +296,7 @@
     ],
     "output": {
       "shape": [
-        2
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -224,14 +304,14 @@
     "outputs": [
       {
         "shape": [
-          2
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 8193,
+      "count": 176,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -240,15 +320,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.034",
+    "case_id": "v35.Any.large.009",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261163,
+    "seed": 20261138,
     "inputs": [
       {
         "shape": [
-          2,
-          8255
+          64,
+          192
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -256,7 +336,7 @@
     ],
     "output": {
       "shape": [
-        2
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -264,14 +344,14 @@
     "outputs": [
       {
         "shape": [
-          2
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 8255,
+      "count": 192,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
@@ -280,15 +360,15 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Any.035",
+    "case_id": "v35.Any.large.010",
     "instruction": "Any",
     "model_version": "v35",
-    "seed": 20261164,
+    "seed": 20261139,
     "inputs": [
       {
         "shape": [
-          3,
-          8256
+          64,
+          208
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -296,7 +376,7 @@
     ],
     "output": {
       "shape": [
-        3
+        64
       ],
       "dtype": "bool",
       "pattern": "bounded_positive"
@@ -304,94 +384,14 @@
     "outputs": [
       {
         "shape": [
-          3
+          64
         ],
         "dtype": "bool",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 8256,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1,
-      "keepdims": false
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Any.036",
-    "instruction": "Any",
-    "model_version": "v35",
-    "seed": 20261165,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          8257
-        ],
-        "dtype": "bool",
-        "pattern": "alternating_bool"
-      }
-    ],
-    "output": {
-      "shape": [
-        4
-      ],
-      "dtype": "bool",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4
-        ],
-        "dtype": "bool",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 8257,
-      "call_count": 1,
-      "block_dim": 1,
-      "axis": 1,
-      "keepdims": false
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Any.047",
-    "instruction": "Any",
-    "model_version": "v35",
-    "seed": 20261176,
-    "inputs": [
-      {
-        "shape": [
-          3,
-          9216
-        ],
-        "dtype": "bool",
-        "pattern": "alternating_bool"
-      }
-    ],
-    "output": {
-      "shape": [
-        3
-      ],
-      "dtype": "bool",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          3
-        ],
-        "dtype": "bool",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 9216,
+      "count": 208,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,

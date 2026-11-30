@@ -1,398 +1,34 @@
 [
   {
-    "case_id": "v35.Nddma.001",
+    "case_id": "v35.Nddma.large.001",
     "instruction": "Nddma",
     "model_version": "v35",
     "seed": 20261130,
     "inputs": [
       {
         "shape": [
-          4,
-          1
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        1
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          1
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        1
-      ],
-      "gm_strides": [
-        17,
-        1
-      ],
-      "ub_strides": [
-        1,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.012",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261141,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          127
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        127
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          127
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 127,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        127
-      ],
-      "gm_strides": [
-        143,
-        1
-      ],
-      "ub_strides": [
-        127,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.013",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261142,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          128
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        128
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          128
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 128,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        128
-      ],
-      "gm_strides": [
-        144,
-        1
-      ],
-      "ub_strides": [
-        128,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.014",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261143,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          129
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        129
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          129
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 129,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        129
-      ],
-      "gm_strides": [
-        145,
-        1
-      ],
-      "ub_strides": [
-        129,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.022",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261151,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          1024
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        1024
-      ],
-      "dtype": "float16",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          1024
-        ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1024,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        1024
-      ],
-      "gm_strides": [
-        1040,
-        1
-      ],
-      "ub_strides": [
-        1024,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.026",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261155,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          1
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        1
-      ],
-      "dtype": "float32",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          1
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 1,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        1
-      ],
-      "gm_strides": [
-        17,
-        1
-      ],
-      "ub_strides": [
-        1,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.034",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261163,
-    "inputs": [
-      {
-        "shape": [
-          4,
-          63
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "output": {
-      "shape": [
-        4,
-        63
-      ],
-      "dtype": "float32",
-      "pattern": "bounded_positive"
-    },
-    "outputs": [
-      {
-        "shape": [
-          4,
-          63
-        ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
-      }
-    ],
-    "params": {
-      "count": 63,
-      "call_count": 1,
-      "block_dim": 1,
-      "repeats": [
-        4,
-        63
-      ],
-      "gm_strides": [
-        79,
-        1
-      ],
-      "ub_strides": [
-        63,
-        1
-      ]
-    },
-    "validation": "hardware_validation_pending"
-  },
-  {
-    "case_id": "v35.Nddma.035",
-    "instruction": "Nddma",
-    "model_version": "v35",
-    "seed": 20261164,
-    "inputs": [
-      {
-        "shape": [
-          4,
+          64,
           64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
+        64,
         64
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
+          64,
           64
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
@@ -401,7 +37,7 @@
       "call_count": 1,
       "block_dim": 1,
       "repeats": [
-        4,
+        64,
         64
       ],
       "gm_strides": [
@@ -416,67 +52,223 @@
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Nddma.036",
+    "case_id": "v35.Nddma.large.002",
     "instruction": "Nddma",
     "model_version": "v35",
-    "seed": 20261165,
+    "seed": 20261131,
     "inputs": [
       {
         "shape": [
-          4,
-          65
+          64,
+          80
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "output": {
       "shape": [
-        4,
-        65
+        64,
+        80
       ],
-      "dtype": "float32",
+      "dtype": "float16",
       "pattern": "bounded_positive"
     },
     "outputs": [
       {
         "shape": [
-          4,
-          65
+          64,
+          80
         ],
-        "dtype": "float32",
+        "dtype": "float16",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 65,
+      "count": 80,
       "call_count": 1,
       "block_dim": 1,
       "repeats": [
-        4,
-        65
+        64,
+        80
       ],
       "gm_strides": [
-        81,
+        96,
         1
       ],
       "ub_strides": [
-        65,
+        80,
         1
       ]
     },
     "validation": "hardware_validation_pending"
   },
   {
-    "case_id": "v35.Nddma.047",
+    "case_id": "v35.Nddma.large.003",
     "instruction": "Nddma",
     "model_version": "v35",
-    "seed": 20261176,
+    "seed": 20261132,
     "inputs": [
       {
         "shape": [
-          4,
-          1024
+          64,
+          96
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        96
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          96
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 96,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        96
+      ],
+      "gm_strides": [
+        112,
+        1
+      ],
+      "ub_strides": [
+        96,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.004",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        112
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 112,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        112
+      ],
+      "gm_strides": [
+        128,
+        1
+      ],
+      "ub_strides": [
+        112,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.005",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        128
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        128
+      ],
+      "gm_strides": [
+        144,
+        1
+      ],
+      "ub_strides": [
+        128,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.006",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
@@ -484,8 +276,8 @@
     ],
     "output": {
       "shape": [
-        4,
-        1024
+        64,
+        64
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
@@ -493,27 +285,235 @@
     "outputs": [
       {
         "shape": [
-          4,
-          1024
+          64,
+          64
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       }
     ],
     "params": {
-      "count": 1024,
+      "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "repeats": [
-        4,
-        1024
+        64,
+        64
       ],
       "gm_strides": [
-        1040,
+        80,
         1
       ],
       "ub_strides": [
-        1024,
+        64,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.007",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        80
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 80,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        80
+      ],
+      "gm_strides": [
+        96,
+        1
+      ],
+      "ub_strides": [
+        80,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.008",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          96
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        96
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          96
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 96,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        96
+      ],
+      "gm_strides": [
+        112,
+        1
+      ],
+      "ub_strides": [
+        96,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.009",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        112
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 112,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        112
+      ],
+      "gm_strides": [
+        128,
+        1
+      ],
+      "ub_strides": [
+        112,
+        1
+      ]
+    },
+    "validation": "hardware_validation_pending"
+  },
+  {
+    "case_id": "v35.Nddma.large.010",
+    "instruction": "Nddma",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64,
+        128
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "repeats": [
+        64,
+        128
+      ],
+      "gm_strides": [
+        144,
+        1
+      ],
+      "ub_strides": [
+        128,
         1
       ]
     },
