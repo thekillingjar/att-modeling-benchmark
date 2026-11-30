@@ -147,6 +147,14 @@ class NativeCoverageTests(unittest.TestCase):
         self.assertIn('ASCENDC_HOST_AICORE inline constexpr uint32_t AlignBytes', source)
         self.assertIn('#include "kernel_operator.h"', source)
 
+    def test_vector_context_binds_gm_addresses_without_pointer_arrays(self):
+        source = (bench.ROOT / 'native/common/vector_context.h').read_text()
+        self.assertNotIn('GM_ADDR ins[', source)
+        self.assertNotIn('outs[', source)
+        for index, (src, dst) in enumerate(zip('abc', 'xyz')):
+            self.assertIn(f'gin[{index}].SetGlobalBuffer({src}, AlignBytes(r.inputBytes[{index}]))', source)
+            self.assertIn(f'gout[{index}].SetGlobalBuffer({dst}, AlignBytes(r.outputBytes[{index}]))', source)
+
     def test_launch_uses_host_pointers_not_explicit_gm_casts(self):
         source = (bench.ROOT / 'native/common/host_main.h').read_text()
         self.assertNotIn('static_cast<GM_ADDR>', source)

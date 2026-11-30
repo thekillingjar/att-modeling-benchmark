@@ -22,11 +22,16 @@ public:
                                 const BenchRequest &request, bool copyInput = true)
     {
         r = request;
-        GM_ADDR ins[3] = {a, b, c}, outs[3] = {x, y, z};
+        // Bind GM addresses directly: an automatic array of GM_ADDR is not legal on all ASC targets.
+        if (r.inputBytes[0]) { gin[0].SetGlobalBuffer(a, AlignBytes(r.inputBytes[0])); }
+        if (r.inputBytes[1]) { gin[1].SetGlobalBuffer(b, AlignBytes(r.inputBytes[1])); }
+        if (r.inputBytes[2]) { gin[2].SetGlobalBuffer(c, AlignBytes(r.inputBytes[2])); }
+        if (r.outputBytes[0]) { gout[0].SetGlobalBuffer(x, AlignBytes(r.outputBytes[0])); }
+        if (r.outputBytes[1]) { gout[1].SetGlobalBuffer(y, AlignBytes(r.outputBytes[1])); }
+        if (r.outputBytes[2]) { gout[2].SetGlobalBuffer(z, AlignBytes(r.outputBytes[2])); }
         for (uint32_t i = 0; i < 3; ++i) {
             if (r.inputBytes[i]) {
                 uint32_t bytes = AlignBytes(r.inputBytes[i]);
-                gin[i].SetGlobalBuffer(ins[i], bytes);
                 if (copyInput) {
                     pipe.InitBuffer(iq[i], 1, bytes);
                     inputs[i] = iq[i].AllocTensor<uint8_t>();
@@ -38,7 +43,6 @@ public:
             }
             if (r.outputBytes[i]) {
                 uint32_t bytes = AlignBytes(r.outputBytes[i]);
-                gout[i].SetGlobalBuffer(outs[i], bytes);
                 pipe.InitBuffer(oq[i], 1, bytes);
                 outputs[i] = oq[i].AllocTensor<uint8_t>();
             }
