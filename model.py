@@ -70,7 +70,9 @@ def support_matrix(catalog, profile_name):
     profile = load_profile(profile_name)
     model = json.loads((ROOT / "models" / profile["model_file"]).read_text())
     return [dict(instruction=item["instruction"], profile=profile_name, cases=50,
+                 native_source=f'native/api/{item["instruction"]}.asc',
                  native_adapter=item["instruction"] in profile["native_apis"],
+                 exclusion=profile.get("unsupported_apis", {}).get(item["instruction"], ""),
                  predictor=item["instruction"] in model["apis"],
                  unit_verified=bool(model["unit"]) and item["instruction"] in model["apis"],
                  hardware_validation="pending") for item in catalog["inventory"]]

@@ -30,6 +30,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
@@ -40,7 +50,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.002",
@@ -73,6 +83,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
@@ -83,7 +103,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.003",
@@ -116,6 +136,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
@@ -126,7 +156,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.004",
@@ -159,6 +189,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
@@ -169,7 +209,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.005",
@@ -202,6 +242,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
@@ -212,7 +262,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.006",
@@ -245,6 +295,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
@@ -255,7 +315,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.007",
@@ -288,6 +348,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
@@ -298,7 +368,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.008",
@@ -331,6 +401,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
@@ -341,7 +421,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.009",
@@ -374,6 +454,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
@@ -384,7 +474,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.010",
@@ -417,6 +507,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
@@ -427,7 +527,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.011",
@@ -460,6 +560,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
@@ -470,7 +580,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.012",
@@ -503,6 +613,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
@@ -513,7 +633,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.013",
@@ -546,6 +666,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
@@ -556,7 +686,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.014",
@@ -589,6 +719,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
@@ -599,7 +739,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.015",
@@ -632,6 +772,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
@@ -642,7 +792,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.016",
@@ -675,6 +825,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
@@ -685,7 +845,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.017",
@@ -718,6 +878,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
@@ -728,7 +898,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.018",
@@ -761,6 +931,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
@@ -771,7 +951,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.019",
@@ -804,6 +984,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
@@ -814,7 +1004,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.020",
@@ -847,6 +1037,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
@@ -857,7 +1057,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.021",
@@ -890,6 +1090,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
@@ -900,7 +1110,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.022",
@@ -933,6 +1143,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
@@ -943,7 +1163,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.023",
@@ -976,6 +1196,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
@@ -986,7 +1216,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.024",
@@ -1019,6 +1249,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
@@ -1029,7 +1269,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.025",
@@ -1062,8 +1302,18 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "m": 80,
@@ -1072,7 +1322,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.026",
@@ -1105,6 +1355,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
@@ -1115,7 +1375,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.027",
@@ -1148,6 +1408,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
@@ -1158,7 +1428,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.028",
@@ -1191,6 +1461,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
@@ -1201,7 +1481,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.029",
@@ -1234,6 +1514,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
@@ -1244,7 +1534,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.030",
@@ -1277,6 +1567,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
@@ -1287,7 +1587,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.031",
@@ -1320,6 +1620,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
@@ -1330,7 +1640,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.032",
@@ -1363,6 +1673,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
@@ -1373,7 +1693,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.033",
@@ -1406,6 +1726,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
@@ -1416,7 +1746,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.034",
@@ -1449,6 +1779,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
@@ -1459,7 +1799,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.035",
@@ -1492,6 +1832,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
@@ -1502,7 +1852,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.036",
@@ -1535,6 +1885,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
@@ -1545,7 +1905,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.037",
@@ -1578,6 +1938,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
@@ -1588,7 +1958,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.038",
@@ -1621,6 +1991,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
@@ -1631,7 +2011,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.039",
@@ -1664,6 +2044,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
@@ -1674,7 +2064,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.040",
@@ -1707,6 +2097,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
@@ -1717,7 +2117,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.041",
@@ -1750,6 +2150,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
@@ -1760,7 +2170,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.042",
@@ -1793,6 +2203,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
@@ -1803,7 +2223,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.043",
@@ -1836,6 +2256,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
@@ -1846,7 +2276,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.044",
@@ -1879,6 +2309,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
@@ -1889,7 +2329,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.045",
@@ -1922,6 +2362,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
@@ -1932,7 +2382,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.046",
@@ -1965,6 +2415,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
@@ -1975,7 +2435,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.047",
@@ -2008,6 +2468,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
@@ -2018,7 +2488,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.048",
@@ -2051,6 +2521,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          48,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
@@ -2061,7 +2541,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.049",
@@ -2094,6 +2574,16 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
@@ -2104,7 +2594,7 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.MatMul.050",
@@ -2137,8 +2627,18 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          80,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "m": 80,
@@ -2147,6 +2647,6 @@
       "transpose_a": false,
       "transpose_b": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

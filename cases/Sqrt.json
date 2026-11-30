@@ -20,12 +20,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.002",
@@ -48,12 +57,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.003",
@@ -76,12 +94,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.004",
@@ -104,12 +131,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.005",
@@ -132,12 +168,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.006",
@@ -160,12 +205,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.007",
@@ -188,12 +242,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.008",
@@ -216,12 +279,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.009",
@@ -244,12 +316,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.010",
@@ -272,12 +353,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.011",
@@ -300,12 +390,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.012",
@@ -328,12 +427,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.013",
@@ -356,12 +464,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.014",
@@ -384,12 +501,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.015",
@@ -412,12 +538,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.016",
@@ -440,12 +575,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.017",
@@ -468,12 +612,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.018",
@@ -496,12 +649,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.019",
@@ -524,12 +686,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.020",
@@ -552,12 +723,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.021",
@@ -580,12 +760,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.022",
@@ -608,12 +797,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.023",
@@ -636,12 +834,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.024",
@@ -664,12 +871,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.025",
@@ -692,12 +908,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.026",
@@ -720,12 +945,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.027",
@@ -748,12 +982,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.028",
@@ -776,12 +1019,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.029",
@@ -804,12 +1056,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.030",
@@ -832,12 +1093,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.031",
@@ -860,12 +1130,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.032",
@@ -888,12 +1167,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.033",
@@ -916,12 +1204,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.034",
@@ -944,12 +1241,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.035",
@@ -972,12 +1278,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.036",
@@ -1000,12 +1315,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.037",
@@ -1028,12 +1352,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.038",
@@ -1056,12 +1389,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.039",
@@ -1084,12 +1426,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.040",
@@ -1112,12 +1463,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.041",
@@ -1140,12 +1500,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.042",
@@ -1168,12 +1537,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.043",
@@ -1196,12 +1574,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.044",
@@ -1224,12 +1611,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.045",
@@ -1252,12 +1648,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.046",
@@ -1280,12 +1685,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.047",
@@ -1308,12 +1722,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.048",
@@ -1336,12 +1759,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.049",
@@ -1364,12 +1796,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Sqrt.050",
@@ -1392,11 +1833,20 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

@@ -10,10 +10,11 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from bench import ROOT, FIELDS, input_bytes, prepare, report, write_csv
+from bench import ROOT, FIELDS, prepare, report, write_csv
 from environment import preflight
 from model import load_profile, predict
 from profiler import profile_value
+from native_cases import prepare_case, types_for, scope_for, verify_outputs, measurement_note, repeated_stage_input, CUBE
 
 
 def call(cmd, log, timeout=600):
@@ -31,42 +32,40 @@ def call(cmd, log, timeout=600):
     return p.stdout
 
 
-def compile_bench(kind, run, profile):
-    build = run / "build" / kind
-    call(["cmake", "-S", str(ROOT / "native" / kind), "-B", str(build),
+def compile_bench(key, run, profile):
+    name, input_type, output_type = key
+    build = run / "build" / (name + "_" + input_type + "_" + output_type)
+    label = build.name
+    call(["cmake", "-S", str(ROOT / "native"), "-B", str(build),
           "-DCMAKE_BUILD_TYPE=Release", "-DCMAKE_ASC_RUN_MODE=npu",
-          f'-DCMAKE_ASC_ARCHITECTURES={profile["architecture"]}'], run / f"configure_{kind}.log")
-    call(["cmake", "--build", str(build), "-j", "8"], run / f"build_{kind}.log")
-    return build / ("isinf_perf_bench" if kind == "isinf" else "att_basic_bench")
+          f'-DCMAKE_ASC_ARCHITECTURES={profile["architecture"]}',
+          f"-DBENCH_API={name}", f"-DBENCH_INPUT_TYPE={input_type}",
+          f"-DBENCH_OUTPUT_TYPE={output_type}"], run / f"configure_{label}.log")
+    call(["cmake", "--build", str(build), "-j", "8"], run / f"build_{label}.log")
+    return build / "att_api_bench"
 
 
-def materialize_case(case, run):
-    folder = run / "inputs" / case["case_id"]
-    folder.mkdir(parents=True)
-    files = []
-    for index, spec in enumerate(case["inputs"]):
-        payload = input_bytes(spec, case["seed"] + index, case["params"].get("index_limit"))
-        path = folder / f"input_{index}.bin"
-        path.write_bytes(payload)
-        files.append(dict(path=str(path.relative_to(run)), bytes=len(payload),
-                          sha256=hashlib.sha256(payload).hexdigest()))
-    (folder / "manifest.json").write_text(json.dumps(files, indent=2) + "\n")
-    return folder
+def materialize_case(case, run, profile="950"):
+    return prepare_case(case, run, profile)
 
 
-def case_command(case, executable, device, input_folder):
-    dtype = case["inputs"][0]["dtype"]
-    count = case["params"]["count"]
-    if case["instruction"] == "IsInf":
-        combo = "bool_float" if dtype == "float32" else "bool_half"
-        command = [str(executable), combo, str(count), "1", str(device), str(input_folder)]
-        expected = f"VERIFY,PASS,{combo},{count}"
-        kernel = "isinf_perf_kernel"
-    else:
-        command = [str(executable), case["instruction"], dtype, str(count), str(device), str(input_folder)]
-        expected = f'VERIFY,PASS,{case["instruction"]},{dtype},{count}'
-        kernel = "att_basic_kernel"
-    return command, expected, kernel
+def case_command(case, executable, device, input_folder, output_folder):
+    return ([str(executable), str(input_folder), str(output_folder), str(device)],
+            f'RESULT,{case["instruction"]},EXECUTED', "att_api_kernel")
+
+
+def collect_once(case, executable, device, input_folder, folder, msprof):
+    folder.mkdir(parents=True, exist_ok=True)
+    command, expected, kernel = case_command(case, executable, device, input_folder, folder)
+    invocation = [msprof, "--parse=on", "--aic-metrics=PipeUtilization", "--ai-core=on",
+                  f"--output={folder}", "--application=" + shlex.join(command)]
+    (folder / "command.json").write_text(json.dumps(invocation, indent=2) + "\n")
+    output = call(invocation, folder / "execution.log")
+    if re.search(r"^" + re.escape(expected) + r"\s*$", output, re.M) is None:
+        raise ValueError("missing exact RESULT execution record")
+    checks = verify_outputs(case, input_folder, folder)
+    (folder / "verification.json").write_text(json.dumps(checks, indent=2) + "\n")
+    return profile_value(folder, kernel, scope_for(case["instruction"]))
 
 
 def main(argv=None):
@@ -74,38 +73,46 @@ def main(argv=None):
     p.add_argument("run", type=Path, help="new results directory")
     p.add_argument("--profile", required=True, choices=["910b", "950"])
     p.add_argument("--device", type=int, default=0, help="logical ACL device index")
-    p.add_argument("--instructions", nargs="+", help="default: all 75; missing adapters are explicitly recorded")
+    p.add_argument("--instructions", nargs="+", help="default: all 75; architecture exclusions are explicitly recorded")
     p.add_argument("--prepare-only", action="store_true", help="prepare cases offline without CANN or hardware")
+    p.add_argument("--build-only", action="store_true", help="compile every selected API/dtype without profiling")
     args = p.parse_args(argv)
+    if args.prepare_only and args.build_only:
+        raise ValueError("--prepare-only and --build-only cannot be combined")
     if args.device < 0:
         raise ValueError("device must be nonnegative")
     config = load_profile(args.profile)
     environment = None if args.prepare_only else preflight(args.profile, args.device)
     prepare(args.run, args.instructions, args.profile)
     run = args.run.resolve()
-    if args.prepare_only:
-        report(run)
-        print(f"Prepared {args.profile} / CANN 9.2.0: {run}; no hardware measurements")
-        return 0
     cases = json.loads((run / "cases.json").read_text())
+    if args.prepare_only:
+        for case in cases:
+            if case["instruction"] in config["native_apis"]:
+                materialize_case(case, run, args.profile)
+        report(run)
+        print(f"Prepared {args.profile} / CANN 9.2.0 cases, binary inputs and CPU goldens: {run}; no hardware measurements")
+        return 0
     meta = json.loads((run / "manifest.json").read_text())
     meta.update(environment)
-    meta.update(measurement="single-block cold kernel AIV_VEC cycles; total_cycles * vec_ratio",
+    meta.update(measurement="single-block cold kernel per-pipe cycles; total_cycles * pipe_ratio; see per-API measurement_note",
                 input_mode="materialized case binary files; verified against host golden",
                 model_validation="frozen baseline, not calibrated on CANN 9.2.0 measurements")
     meta["runner_files"] = {str(f.relative_to(ROOT)): hashlib.sha256(f.read_bytes()).hexdigest()
-                            for f in [ROOT / "model.py", ROOT / "profiler.py", Path(__file__).resolve(),
-                                      *sorted((ROOT / "native").rglob("*.asc"))]}
+                            for f in [ROOT / "model.py", ROOT / "profiler.py", ROOT / "reference.py",
+                                      ROOT / "native_cases.py", Path(__file__).resolve(),
+                                      *sorted((ROOT / "native").rglob("*.asc")),
+                                      *sorted((ROOT / "native").rglob("*.h"))]}
     (run / "device.txt").write_text(meta.pop("device_info"))
     predictions, measurements, details = [], [], []
     for case in cases:
         predicted = predict(case, args.profile)
-        base = dict(case_id=case["case_id"], unit="cycles", scope="AIV_VEC", target=meta["target"],
+        base = dict(case_id=case["case_id"], unit="cycles", scope=scope_for(case["instruction"]), target=meta["target"],
                     source_commit=meta["source_commit"])
         predictions.append(dict(base, status=predicted["status"],
                                 value=predicted["value"] if predicted["value"] is not None else "",
                                 evidence="prediction_details.json", repetition=""))
-        details.append(dict(case_id=case["case_id"], **predicted))
+        details.append(dict(case_id=case["case_id"], measurement_note=measurement_note(case["instruction"], args.profile), **predicted))
         status = "pending" if case["instruction"] in config["native_apis"] else "unsupported"
         measurements.extend(dict(base, status=status, value="", evidence="support.csv" if status == "unsupported" else "",
                                  repetition=i) for i in range(5))
@@ -116,39 +123,52 @@ def main(argv=None):
     meta["prediction_details_sha256"] = hashlib.sha256((run / "prediction_details.json").read_bytes()).hexdigest()
     (run / "manifest.json").write_text(json.dumps(meta, indent=2) + "\n")
     executables, build_errors = {}, {}
-    kinds = {"isinf" if c["instruction"] == "IsInf" else "basic"
-             for c in cases if c["instruction"] in config["native_apis"]}
+    kinds = {(c["instruction"], *types_for(c)) for c in cases if c["instruction"] in config["native_apis"]}
     for kind in sorted(kinds):
+        print(f'Compiling {"/".join(kind)} for {args.profile}', flush=True)
         try:
             executables[kind] = compile_bench(kind, run, config)
         except RuntimeError as exc:
             build_errors[kind] = str(exc)
-    (run / "build_errors.json").write_text(json.dumps(build_errors, indent=2) + "\n")
+    (run / "build_errors.json").write_text(json.dumps({"/".join(k):v for k,v in build_errors.items()}, indent=2) + "\n")
+    (run / "build_status.json").write_text(json.dumps({"/".join(k):
+        dict(status="failed" if k in build_errors else "compiled", error=build_errors.get(k))
+        for k in sorted(kinds)}, indent=2) + "\n")
+    if args.build_only:
+        excluded = sorted({c["instruction"] for c in cases if c["instruction"] not in config["native_apis"]})
+        print(f"Compiled {len(executables)}/{len(kinds)} API/dtype variants; architecture exclusions={excluded}; {run / 'build_status.json'}")
+        return 1 if build_errors else (2 if excluded else 0)
     for index, case in enumerate(cases):
         if case["instruction"] not in config["native_apis"]:
             continue
-        kind = "isinf" if case["instruction"] == "IsInf" else "basic"
+        kind = (case["instruction"], *types_for(case))
         if kind in build_errors:
             for row in measurements[index * 5:index * 5 + 5]:
                 row.update(status="failed", evidence="build_errors.json")
             continue
-        input_folder = materialize_case(case, run)
-        command, expected, kernel = case_command(case, executables[kind], args.device, input_folder)
+        input_folder = materialize_case(case, run, args.profile)
+        repeated = repeated_stage_input(input_folder) if case["instruction"] in CUBE else None
         for rep in range(5):
             folder = run / "profiling" / case["case_id"] / str(rep)
             folder.mkdir(parents=True)
             row = measurements[index * 5 + rep]
             row["evidence"] = str(folder.relative_to(run))
-            invocation = [meta["tools"]["msprof"], "--parse=on", "--aic-metrics=PipeUtilization",
-                          "--ai-core=on", f"--output={folder}", "--application=" + shlex.join(command)]
-            (folder / "command.json").write_text(json.dumps(invocation, indent=2) + "\n")
             try:
-                output = call(invocation, folder / "execution.log")
-                if re.search(r"^" + re.escape(expected) + r"\s*$", output, re.M) is None:
-                    raise ValueError("missing exact VERIFY,PASS record")
-                if "VERIFY,FAILED" in output:
-                    raise ValueError("correctness check failed")
-                value, evidence = profile_value(folder, kernel)
+                if repeated:
+                    control, control_path = collect_once(case, executables[kind], args.device, input_folder,
+                                                         folder / "control", meta["tools"]["msprof"])
+                    sample, sample_path = collect_once(case, executables[kind], args.device, repeated,
+                                                       folder / "sample", meta["tools"]["msprof"])
+                    value = (sample - control) / 8
+                    if value <= 0:
+                        raise ValueError("nonpositive paired stage difference; timing noise or unsupported counters")
+                    evidence = folder / "difference.json"
+                    evidence.write_text(json.dumps(dict(control=control, sample=sample, extra_repeats=8,
+                        cycles_per_stage=value, control_profile=str(control_path.relative_to(run)),
+                        sample_profile=str(sample_path.relative_to(run))), indent=2) + "\n")
+                else:
+                    value, evidence = collect_once(case, executables[kind], args.device, input_folder,
+                                                    folder, meta["tools"]["msprof"])
                 row.update(value=value, status="ok", evidence=str(evidence.relative_to(run)))
             except (ValueError, KeyError, RuntimeError, OSError) as exc:
                 row.update(status="failed", value="")

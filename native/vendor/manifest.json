@@ -1,0 +1,122 @@
+{
+  "license": "../../LICENSE",
+  "source_commit": "1280f79e696805cf470afe407e796d5ee9265009",
+  "files": {
+    "native/vendor/v1/utils.h": {
+      "source": "autofuse/ascendc/api/utils.h",
+      "sha256": "95d443e44612e923bce9ba793298af9e48ece957b7d6dc5b3377e45c08638fa5"
+    },
+    "native/vendor/v1/argmax.h": {
+      "source": "autofuse/ascendc/api/argmax.h",
+      "sha256": "946ba84d7760e084bc903131706479d1240090c30275ee1bb6a186a8dc80e1b8"
+    },
+    "native/vendor/v1/argmax_with_value.h": {
+      "source": "autofuse/ascendc/api/argmax_with_value.h",
+      "sha256": "ea33291f9a617de0265303ca6166c623468d1ded4cb97a163b80f4f81dc100e6"
+    },
+    "native/vendor/v1/cast.h": {
+      "source": "autofuse/ascendc/api/cast.h",
+      "sha256": "f6dd118f5c040cf7cd41a033f2b888feda6fe56d0d7bc8da6f040c41adf0038b"
+    },
+    "native/vendor/v1/clipbyvalue.h": {
+      "source": "autofuse/ascendc/api/clipbyvalue.h",
+      "sha256": "302d32804be841125e4f2628bec8e6958111ab5435eb14369bba4e8ae74162e0"
+    },
+    "native/vendor/v1/compare.h": {
+      "source": "autofuse/ascendc/api/compare.h",
+      "sha256": "2bac26ab1139f1ff3a64da0f28ca74abce0fd41b6672274f30814a8cbff1fb70"
+    },
+    "native/vendor/v1/compare_v2.h": {
+      "source": "autofuse/ascendc/api/compare_v2.h",
+      "sha256": "8a4d165fa464deba8693f4d3ad651ed0f0052a732bf517d918fd777b6951baab"
+    },
+    "native/vendor/v1/duplicate.h": {
+      "source": "autofuse/ascendc/api/duplicate.h",
+      "sha256": "e189e41bec9130a3528424aa4d668af7590e73278a6630d3a43e560277e6cace"
+    },
+    "native/vendor/v1/where.h": {
+      "source": "autofuse/ascendc/api/where.h",
+      "sha256": "3ad498d1130a0aa3a92c1f93d602c4fd37d8ca4b12d30b0938bf2d990808fec3"
+    },
+    "native/vendor/v1/isnan.h": {
+      "source": "autofuse/ascendc/api/isnan.h",
+      "sha256": "9cb7248fe3ba66f5d8273be42b1217bc2d3d64743c77a34ec21028eba6990818"
+    },
+    "native/vendor/v1/isfinite.h": {
+      "source": "autofuse/ascendc/api/isfinite.h",
+      "sha256": "d2ac6ad4d8ba122cc6278e8ceab616b943662f6743da36c549a0adb3a1576cb0"
+    },
+    "native/vendor/v1/is_inf.h": {
+      "source": "autofuse/ascendc/api/is_inf.h",
+      "sha256": "46d71f2491163a63cada485ba2039a705ea153f7923478a4e4227d17a61f5bf9"
+    },
+    "native/vendor/v1/logical.h": {
+      "source": "autofuse/ascendc/api/logical.h",
+      "sha256": "1d8764c1f90065a4d86a0777f16f0a54ba3706e0258e1e5422caa4588fadecbe"
+    },
+    "native/vendor/v1/logical_not.h": {
+      "source": "autofuse/ascendc/api/logical_not.h",
+      "sha256": "9ff04b6cb540df9f58caed33c1e06bb63ee90bf84bc35d078b507c6269ddd5e1"
+    },
+    "native/vendor/v1/floor_div.h": {
+      "source": "autofuse/ascendc/api/floor_div.h",
+      "sha256": "d643e9a6b958a599b203ad9150a565fdb64f3738328c21f27c16b347a9f771cf"
+    },
+    "native/vendor/v1/pow.h": {
+      "source": "autofuse/ascendc/api/pow.h",
+      "sha256": "aee1b09cd46379fa969471d5cdc6f5a96d64b58d2e58d7adcabee65585021cc3"
+    },
+    "native/vendor/v1/removepad.h": {
+      "source": "autofuse/ascendc/api/removepad.h",
+      "sha256": "6c152abe5523cff3506c219d75a6e88f4c00ba5a5cb201931376262a9951fa80"
+    },
+    "native/vendor/v1/bitwise_and.h": {
+      "source": "autofuse/ascendc/api/bitwise_and.h",
+      "sha256": "1029fbc26852a5039d48d757afcd57fd6e78e0e6c85ab4ac4b29083393e532fd"
+    },
+    "native/vendor/v35/utils.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/utils.h",
+      "sha256": "3a0053465a295505ef301673b08abada91a9ae3a29d8878e6fbbb310f3059190"
+    },
+    "native/vendor/v35/argmax.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/argmax.h",
+      "sha256": "2cf5c4f5e535083a0f3f4328c7a7f394278c022184db34c99ddd4901a9b6340c"
+    },
+    "native/vendor/v35/cast.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/cast.h",
+      "sha256": "fcf90eb4ec88c1b184bd33e8d370a749fe2efa029c0a4c59436c9a4e3d72a334"
+    },
+    "native/vendor/v35/clipbyvalue.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/clipbyvalue.h",
+      "sha256": "8b1326c0d97e47ddcfcbdb847a243b91cd824f743819a9b85bf026a5302b76b4"
+    },
+    "native/vendor/v35/compare.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/compare.h",
+      "sha256": "080b9efd41feeb1ca5e3e2e4ffc2b0ac8c645d051d3082efeb79d337bcf2b260"
+    },
+    "native/vendor/v35/where.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/where.h",
+      "sha256": "a7c6e57de7a861c0075028f5d5668b73b7f04f50545899e75e1c4137361bf8c9"
+    },
+    "native/vendor/v35/logical.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/logical.h",
+      "sha256": "0f349bd4c7b736e8ac127517976ad325c5664a97b03372129191abd43de7b9ce"
+    },
+    "native/vendor/v35/logical_not.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/logical_not.h",
+      "sha256": "29d200ce3c1693d1e200072a47ec7ea063ac3aa728c725f79d09101175571318"
+    },
+    "native/vendor/v35/floor_div.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/floor_div.h",
+      "sha256": "b64ef74f1cfbdebd4bceb588bd45ff9ee273a9df590276cb3261d55ea9236936"
+    },
+    "native/vendor/v35/transpose.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/transpose.h",
+      "sha256": "75449442f99999d1783b32711c51d577523e956f82e17cdadf1c70f48ac74a5c"
+    },
+    "native/vendor/v35/bitwise_and.h": {
+      "source": "autofuse/v35/ascendc/api_regbase/bitwise_and.h",
+      "sha256": "c4411eeec7a7143cf3db673fe28eaa138a3f074d93d79b0e2b4494f687018cad"
+    }
+  }
+}

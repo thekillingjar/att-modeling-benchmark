@@ -138,10 +138,10 @@ class WorkflowTests(unittest.TestCase):
         case = next(c for c in cases if c["instruction"] == "IsInf")
         with tempfile.TemporaryDirectory() as tmp:
             folder = materialize_case(case, Path(tmp))
-            command, expected, kernel = case_command(case, Path("/bin/bench"), 3, folder)
-            self.assertEqual(command[-2:], ["3", str(folder)])
+            command, expected, kernel = case_command(case, Path("/bin/bench"), 3, folder, folder / "outputs")
+            self.assertEqual(command, ["/bin/bench", str(folder), str(folder / "outputs"), "3"])
             self.assertTrue((folder / "input_0.bin").is_file())
-            self.assertEqual(kernel, "isinf_perf_kernel")
+            self.assertEqual(kernel, "att_api_kernel")
 
     def test_clean_copy_runs_without_upstream_or_cann(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -170,7 +170,9 @@ class WorkflowTests(unittest.TestCase):
             def fake_call(command, log, timeout=600):
                 log.write_text("unit-test only")
                 args = __import__("shlex").split(command[-1].split("=", 1)[1])
-                return f"VERIFY,PASS,{args[1]},{args[2]},{args[3]}\n"
+                source, destination = Path(args[1]), Path(args[2])
+                shutil.copy2(source / "golden_0.bin", destination / "output_0.bin")
+                return "RESULT,Add,EXECUTED\n"
             with patch("tools.run_device.preflight", return_value=env), \
                  patch("tools.run_device.compile_bench", return_value=Path("/test/bench")), \
                  patch("tools.run_device.call", side_effect=fake_call), \

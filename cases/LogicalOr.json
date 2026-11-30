@@ -27,12 +27,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.002",
@@ -62,12 +71,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.003",
@@ -97,12 +115,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.004",
@@ -132,12 +159,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.005",
@@ -167,12 +203,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.006",
@@ -202,12 +247,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.007",
@@ -237,12 +291,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.008",
@@ -272,12 +335,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.009",
@@ -307,12 +379,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.010",
@@ -342,12 +423,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.011",
@@ -377,12 +467,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.012",
@@ -412,12 +511,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.013",
@@ -447,12 +555,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.014",
@@ -482,12 +599,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.015",
@@ -517,12 +643,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.016",
@@ -552,12 +687,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.017",
@@ -587,12 +731,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.018",
@@ -622,12 +775,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.019",
@@ -657,12 +819,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.020",
@@ -692,12 +863,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.021",
@@ -727,12 +907,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.022",
@@ -762,12 +951,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.023",
@@ -797,12 +995,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.024",
@@ -832,12 +1039,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.025",
@@ -867,12 +1083,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.026",
@@ -902,12 +1127,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8193
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8193,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.027",
@@ -937,12 +1171,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8199
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8199,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.028",
@@ -972,12 +1215,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8200
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8200,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.029",
@@ -1007,12 +1259,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8207
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8207,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.030",
@@ -1042,12 +1303,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8208
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8208,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.031",
@@ -1077,12 +1347,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8223
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8223,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.032",
@@ -1112,12 +1391,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8224
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8224,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.033",
@@ -1147,12 +1435,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8225
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8225,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.034",
@@ -1182,12 +1479,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.035",
@@ -1217,12 +1523,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.036",
@@ -1252,12 +1567,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.037",
@@ -1287,12 +1611,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8319
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8319,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.038",
@@ -1322,12 +1655,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8320
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8320,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.039",
@@ -1357,12 +1699,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8321
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8321,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.040",
@@ -1392,12 +1743,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8447
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8447,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.041",
@@ -1427,12 +1787,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8448
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8448,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.042",
@@ -1462,12 +1831,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8449
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8449,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.043",
@@ -1497,12 +1875,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8703
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8703,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.044",
@@ -1532,12 +1919,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8704
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8704,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.045",
@@ -1567,12 +1963,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          8705
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 8705,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.046",
@@ -1602,12 +2007,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          9215
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 9215,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.047",
@@ -1637,12 +2051,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          9216
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 9216,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.048",
@@ -1672,12 +2095,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          10240
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 10240,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.049",
@@ -1707,12 +2139,21 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          12288
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 12288,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.LogicalOr.050",
@@ -1742,11 +2183,20 @@
       "dtype": "bool",
       "pattern": "alternating_bool"
     },
+    "outputs": [
+      {
+        "shape": [
+          16384
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
     "params": {
       "count": 16384,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

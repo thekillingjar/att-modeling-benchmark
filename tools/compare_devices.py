@@ -21,7 +21,7 @@ def compare(first, second, output):
             raise ValueError("both runs must use CANN 9.2.0")
         cases = json.loads((folder / "cases.json").read_text())
         definitions[profile] = {c["case_id"].split(".", 1)[1]:
-                                {k: c[k] for k in ("instruction", "seed", "inputs", "output", "params")}
+                                {k: c[k] for k in ("instruction", "seed", "inputs", "output", "outputs", "params") if k in c}
                                for c in cases}
         runs[profile] = {r["instruction"]: r for r in report(folder)}
     if definitions["910b"] != definitions["950"]:

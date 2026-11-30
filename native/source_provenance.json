@@ -1,0 +1,27 @@
+{
+  "cann_tag": "v9.2.0",
+  "cann_source_commit": "a63d5261c7c8077a0081e867f43a0e884fec066b",
+  "source_repository": "https://gitcode.com/cann/asc-devkit",
+  "source_files": {
+    "include/basic_api/kernel_operator_data_copy_intf.h": "02ec8b8ea60148f2d335ec640d31fcf9b2588fe80a5482a11ef84630f50599c1",
+    "include/adv_api/reduce/reduce.h": "158128db5e4ac76f4a479e48e3646947abbb4d8eed0df2f15733c5ea601e1c0d",
+    "include/adv_api/filter/dropout.h": "706e5dc7250908438927fa0fdb0fb8e5a0d7b13ed6aef45ce3f2755ab7cb9e45",
+    "include/adv_api/activation/softmaxflashv2.h": "fda7853c3b0a52c9c21760392db441f7eb4e17aeb0e5f53183a8dfcc1630146c",
+    "include/adv_api/math/is_inf.h": "9f899e6d40aa0adf9da6c0beed80b36cc6a3334942f102322d481a6486dfe603",
+    "include/adv_api/math/is_nan.h": "0543815b9a5a643c319f301242348c4fc2f93dca06882fbbc079b1f6eedf7f16",
+    "include/adv_api/math/is_finite.h": "64b2164d4a9696d16be347c916097566aa687d38a849bcd787796e85eb6d2f76",
+    "examples/01_simd_cpp_api/01_utilities/09_log/log.asc": "757d7831f5cbf580baff60bba764b2842bd21087a51333c423b6c525d51365d1"
+  },
+  "native_compile_status": "not_run_no_CANN_compiler_on_development_host",
+  "hardware_status": "not_run",
+  "runtime_dependencies": [
+    "CANN 9.2.0 Toolkit",
+    "Ascend driver",
+    "Python standard library",
+    "CMake"
+  ],
+  "profile_source_counts": {
+    "910b": 74,
+    "950": 75
+  }
+}

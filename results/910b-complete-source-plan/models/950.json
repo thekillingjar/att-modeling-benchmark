@@ -1,0 +1,99 @@
+{
+  "kind": "repeat_linear",
+  "unit": "cycles",
+  "pipe": "AIV_VEC",
+  "formula": "head + latency + throughput * ceil(count / (256 / sizeof(dtype)))",
+  "head": 20,
+  "apis": {
+    "Abs": {
+      "float16": {
+        "latency": 2,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 2,
+        "throughput": 1
+      }
+    },
+    "Add": {
+      "float16": {
+        "latency": 4,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 4,
+        "throughput": 1
+      }
+    },
+    "Sub": {
+      "float16": {
+        "latency": 4,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 4,
+        "throughput": 1
+      }
+    },
+    "Mul": {
+      "float16": {
+        "latency": 5,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 5,
+        "throughput": 1
+      }
+    },
+    "Relu": {
+      "float16": {
+        "latency": 2,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 2,
+        "throughput": 1
+      }
+    },
+    "Neg": {
+      "float16": {
+        "latency": 5,
+        "throughput": 1
+      },
+      "float32": {
+        "latency": 5,
+        "throughput": 1
+      }
+    },
+    "Exp": {
+      "float16": {
+        "latency": 18,
+        "throughput": 8
+      },
+      "float32": {
+        "latency": 13,
+        "throughput": 4
+      }
+    },
+    "Sqrt": {
+      "float16": {
+        "latency": 19,
+        "throughput": 8
+      },
+      "float32": {
+        "latency": 14,
+        "throughput": 4
+      }
+    },
+    "IsInf": {
+      "float16": {
+        "latency": 28,
+        "throughput": 5
+      },
+      "float32": {
+        "latency": 28,
+        "throughput": 7
+      }
+    }
+  }
+}

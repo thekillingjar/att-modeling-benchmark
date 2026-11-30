@@ -21,7 +21,7 @@
       "line": 1235,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/DropOut.asc"
     },
     {
       "instruction": "MatMul",
@@ -33,7 +33,7 @@
       "line": 1236,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MatMul.asc"
     },
     {
       "instruction": "ArgMax",
@@ -45,7 +45,7 @@
       "line": 1756,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ArgMax.asc"
     },
     {
       "instruction": "ArgMaxMultiRPhase1",
@@ -57,7 +57,7 @@
       "line": 1757,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ArgMaxMultiRPhase1.asc"
     },
     {
       "instruction": "ArgMaxMultiRPhase2",
@@ -69,7 +69,7 @@
       "line": 1758,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ArgMaxMultiRPhase2.asc"
     },
     {
       "instruction": "FlashSoftmax",
@@ -81,7 +81,7 @@
       "line": 1779,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/FlashSoftmax.asc"
     },
     {
       "instruction": "MoveGmToL1",
@@ -93,7 +93,7 @@
       "line": 1729,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveGmToL1.asc"
     },
     {
       "instruction": "MoveL0cToGm",
@@ -105,7 +105,7 @@
       "line": 1734,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveL0cToGm.asc"
     },
     {
       "instruction": "MoveL0cToL2",
@@ -117,7 +117,7 @@
       "line": 1733,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveL0cToL2.asc"
     },
     {
       "instruction": "MoveL1ToL0a",
@@ -129,7 +129,7 @@
       "line": 1731,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveL1ToL0a.asc"
     },
     {
       "instruction": "MoveL1ToL0b",
@@ -141,7 +141,7 @@
       "line": 1732,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveL1ToL0b.asc"
     },
     {
       "instruction": "MoveL2ToL1",
@@ -153,7 +153,7 @@
       "line": 1730,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/MoveL2ToL1.asc"
     },
     {
       "instruction": "ZerosLike",
@@ -165,7 +165,7 @@
       "line": 1777,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ZerosLike.asc"
     },
     {
       "instruction": "Abs",
@@ -177,7 +177,7 @@
       "line": 650,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Abs.asc"
     },
     {
       "instruction": "Add",
@@ -189,7 +189,7 @@
       "line": 673,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Add.asc"
     },
     {
       "instruction": "All",
@@ -201,7 +201,7 @@
       "line": 663,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/All.asc"
     },
     {
       "instruction": "Any",
@@ -213,7 +213,7 @@
       "line": 662,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Any.asc"
     },
     {
       "instruction": "BitwiseAnd",
@@ -225,7 +225,7 @@
       "line": 694,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/BitwiseAnd.asc"
     },
     {
       "instruction": "Broadcast",
@@ -237,7 +237,7 @@
       "line": 683,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Broadcast.asc"
     },
     {
       "instruction": "Cast",
@@ -249,7 +249,7 @@
       "line": 678,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Cast.asc"
     },
     {
       "instruction": "Ceil2Int",
@@ -261,7 +261,7 @@
       "line": 679,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Ceil2Int.asc"
     },
     {
       "instruction": "ClipByValue",
@@ -273,7 +273,7 @@
       "line": 693,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ClipByValue.asc"
     },
     {
       "instruction": "Div",
@@ -285,7 +285,7 @@
       "line": 655,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Div.asc"
     },
     {
       "instruction": "Eq",
@@ -297,7 +297,7 @@
       "line": 645,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Eq.asc"
     },
     {
       "instruction": "Erf",
@@ -309,7 +309,7 @@
       "line": 685,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Erf.asc"
     },
     {
       "instruction": "Exp",
@@ -321,7 +321,7 @@
       "line": 651,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Exp.asc"
     },
     {
       "instruction": "FloorDiv",
@@ -333,7 +333,7 @@
       "line": 695,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/FloorDiv.asc"
     },
     {
       "instruction": "Gather",
@@ -345,7 +345,7 @@
       "line": 1745,
       "model_kind": "reused_v1_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Gather.asc"
     },
     {
       "instruction": "Ge",
@@ -357,7 +357,7 @@
       "line": 644,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Ge.asc"
     },
     {
       "instruction": "Gelu",
@@ -369,7 +369,7 @@
       "line": 688,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Gelu.asc"
     },
     {
       "instruction": "Gt",
@@ -381,7 +381,7 @@
       "line": 647,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Gt.asc"
     },
     {
       "instruction": "IsFinite",
@@ -393,7 +393,7 @@
       "line": 697,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/IsFinite.asc"
     },
     {
       "instruction": "IsInf",
@@ -405,7 +405,7 @@
       "line": 698,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "isinf"
+      "native_source": "native/api/IsInf.asc"
     },
     {
       "instruction": "Isnan",
@@ -417,7 +417,7 @@
       "line": 696,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Isnan.asc"
     },
     {
       "instruction": "Le",
@@ -429,7 +429,7 @@
       "line": 648,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Le.asc"
     },
     {
       "instruction": "LeakyRelu",
@@ -441,7 +441,7 @@
       "line": 677,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/LeakyRelu.asc"
     },
     {
       "instruction": "Ln",
@@ -453,7 +453,7 @@
       "line": 652,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Ln.asc"
     },
     {
       "instruction": "Load",
@@ -465,7 +465,7 @@
       "line": 642,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Load.asc"
     },
     {
       "instruction": "LogicalAnd",
@@ -477,7 +477,7 @@
       "line": 692,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/LogicalAnd.asc"
     },
     {
       "instruction": "LogicalNot",
@@ -489,7 +489,7 @@
       "line": 690,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/LogicalNot.asc"
     },
     {
       "instruction": "LogicalOr",
@@ -501,7 +501,7 @@
       "line": 691,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/LogicalOr.asc"
     },
     {
       "instruction": "Lt",
@@ -513,7 +513,7 @@
       "line": 649,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Lt.asc"
     },
     {
       "instruction": "Max",
@@ -525,7 +525,7 @@
       "line": 658,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Max.asc"
     },
     {
       "instruction": "Maximum",
@@ -537,7 +537,7 @@
       "line": 660,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Maximum.asc"
     },
     {
       "instruction": "Mean",
@@ -549,7 +549,7 @@
       "line": 672,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Mean.asc"
     },
     {
       "instruction": "Min",
@@ -561,7 +561,7 @@
       "line": 659,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Min.asc"
     },
     {
       "instruction": "Minimum",
@@ -573,7 +573,7 @@
       "line": 661,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Minimum.asc"
     },
     {
       "instruction": "Mul",
@@ -585,7 +585,7 @@
       "line": 675,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Mul.asc"
     },
     {
       "instruction": "Nddma",
@@ -597,7 +597,7 @@
       "line": 643,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Nddma.asc"
     },
     {
       "instruction": "Ne",
@@ -609,7 +609,7 @@
       "line": 646,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Ne.asc"
     },
     {
       "instruction": "Neg",
@@ -621,7 +621,7 @@
       "line": 671,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Neg.asc"
     },
     {
       "instruction": "Pow",
@@ -633,7 +633,7 @@
       "line": 684,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Pow.asc"
     },
     {
       "instruction": "Prod",
@@ -645,7 +645,7 @@
       "line": 676,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Prod.asc"
     },
     {
       "instruction": "Reciprocal",
@@ -657,7 +657,7 @@
       "line": 656,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Reciprocal.asc"
     },
     {
       "instruction": "ReduceAll",
@@ -669,7 +669,7 @@
       "line": 667,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceAll.asc"
     },
     {
       "instruction": "ReduceAny",
@@ -681,7 +681,7 @@
       "line": 666,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceAny.asc"
     },
     {
       "instruction": "ReduceMax",
@@ -693,7 +693,7 @@
       "line": 664,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceMax.asc"
     },
     {
       "instruction": "ReduceMean",
@@ -705,7 +705,7 @@
       "line": 669,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceMean.asc"
     },
     {
       "instruction": "ReduceMin",
@@ -717,7 +717,7 @@
       "line": 665,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceMin.asc"
     },
     {
       "instruction": "ReduceProd",
@@ -729,7 +729,7 @@
       "line": 670,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceProd.asc"
     },
     {
       "instruction": "ReduceSum",
@@ -741,7 +741,7 @@
       "line": 668,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/ReduceSum.asc"
     },
     {
       "instruction": "Relu",
@@ -753,7 +753,7 @@
       "line": 657,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Relu.asc"
     },
     {
       "instruction": "RemovePad",
@@ -765,7 +765,7 @@
       "line": 681,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/RemovePad.asc"
     },
     {
       "instruction": "Rsqrt",
@@ -777,7 +777,7 @@
       "line": 654,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Rsqrt.asc"
     },
     {
       "instruction": "Select",
@@ -789,7 +789,7 @@
       "line": 682,
       "model_kind": "alias_of_Where",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Select.asc"
     },
     {
       "instruction": "Sigmoid",
@@ -801,7 +801,7 @@
       "line": 687,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Sigmoid.asc"
     },
     {
       "instruction": "Sign",
@@ -813,7 +813,7 @@
       "line": 689,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Sign.asc"
     },
     {
       "instruction": "Sqrt",
@@ -825,7 +825,7 @@
       "line": 653,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Sqrt.asc"
     },
     {
       "instruction": "Store",
@@ -837,7 +837,7 @@
       "line": 641,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Store.asc"
     },
     {
       "instruction": "Sub",
@@ -849,7 +849,7 @@
       "line": 674,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Sub.asc"
     },
     {
       "instruction": "Sum",
@@ -861,7 +861,7 @@
       "line": 680,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Sum.asc"
     },
     {
       "instruction": "Tanh",
@@ -873,7 +873,7 @@
       "line": 686,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Tanh.asc"
     },
     {
       "instruction": "Transpose",
@@ -885,7 +885,7 @@
       "line": 699,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Transpose.asc"
     },
     {
       "instruction": "Ub2ub",
@@ -897,7 +897,7 @@
       "line": 1741,
       "model_kind": "reused_v1_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Ub2ub.asc"
     },
     {
       "instruction": "Where",
@@ -909,8 +909,9 @@
       "line": 682,
       "model_kind": "explicit_evaluator",
       "cases": 50,
-      "adapter": "not_implemented"
+      "native_source": "native/api/Where.asc"
     }
   ],
-  "scope": "Explicit v35 evaluators, earlier listed v1/common evaluators and Select alias; generic UnitVector excluded."
+  "scope": "Explicit v35 evaluators, earlier listed v1/common evaluators and Select alias; generic UnitVector excluded.",
+  "native_source_version": "2: full API source coverage, hardware compilation pending"
 }

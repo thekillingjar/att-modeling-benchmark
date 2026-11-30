@@ -10,17 +10,26 @@
           1,
           1
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
@@ -28,7 +37,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.002",
@@ -41,17 +50,26 @@
           2,
           7
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
@@ -59,7 +77,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.003",
@@ -72,17 +90,26 @@
           3,
           8
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
@@ -90,7 +117,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.004",
@@ -103,17 +130,26 @@
           4,
           15
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
@@ -121,7 +157,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.005",
@@ -134,17 +170,26 @@
           1,
           16
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
@@ -152,7 +197,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.006",
@@ -165,17 +210,26 @@
           2,
           31
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
@@ -183,7 +237,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.007",
@@ -196,17 +250,26 @@
           3,
           32
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
@@ -214,7 +277,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.008",
@@ -227,17 +290,26 @@
           4,
           33
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
@@ -245,7 +317,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.009",
@@ -258,17 +330,26 @@
           1,
           63
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
@@ -276,7 +357,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.010",
@@ -289,17 +370,26 @@
           2,
           64
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
@@ -307,7 +397,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.011",
@@ -320,17 +410,26 @@
           3,
           65
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
@@ -338,7 +437,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.012",
@@ -351,17 +450,26 @@
           4,
           127
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
@@ -369,7 +477,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.013",
@@ -382,17 +490,26 @@
           1,
           128
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
@@ -400,7 +517,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.014",
@@ -413,17 +530,26 @@
           2,
           129
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
@@ -431,7 +557,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.015",
@@ -444,17 +570,26 @@
           3,
           255
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
@@ -462,7 +597,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.016",
@@ -475,17 +610,26 @@
           4,
           256
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
@@ -493,7 +637,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.017",
@@ -506,17 +650,26 @@
           1,
           257
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
@@ -524,7 +677,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.018",
@@ -537,17 +690,26 @@
           2,
           511
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
@@ -555,7 +717,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.019",
@@ -568,17 +730,26 @@
           3,
           512
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
@@ -586,7 +757,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.020",
@@ -599,17 +770,26 @@
           4,
           513
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
@@ -617,7 +797,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.021",
@@ -630,17 +810,26 @@
           1,
           1023
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
@@ -648,7 +837,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.022",
@@ -661,17 +850,26 @@
           2,
           1024
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
@@ -679,7 +877,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.023",
@@ -692,17 +890,26 @@
           3,
           2048
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
@@ -710,7 +917,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.024",
@@ -723,17 +930,26 @@
           4,
           4096
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
@@ -741,7 +957,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.025",
@@ -752,27 +968,36 @@
       {
         "shape": [
           1,
-          8192
+          4097
         ],
-        "dtype": "float16",
-        "pattern": "bounded_positive"
+        "dtype": "float32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.026",
@@ -785,17 +1010,26 @@
           2,
           1
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
@@ -803,7 +1037,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.027",
@@ -816,17 +1050,26 @@
           3,
           7
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
@@ -834,7 +1077,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.028",
@@ -847,17 +1090,26 @@
           4,
           8
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
@@ -865,7 +1117,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.029",
@@ -878,17 +1130,26 @@
           1,
           15
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
@@ -896,7 +1157,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.030",
@@ -909,17 +1170,26 @@
           2,
           16
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
@@ -927,7 +1197,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.031",
@@ -940,17 +1210,26 @@
           3,
           31
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
@@ -958,7 +1237,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.032",
@@ -971,17 +1250,26 @@
           4,
           32
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
@@ -989,7 +1277,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.033",
@@ -1002,17 +1290,26 @@
           1,
           33
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
@@ -1020,7 +1317,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.034",
@@ -1033,17 +1330,26 @@
           2,
           63
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
@@ -1051,7 +1357,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.035",
@@ -1064,17 +1370,26 @@
           3,
           64
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
@@ -1082,7 +1397,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.036",
@@ -1095,17 +1410,26 @@
           4,
           65
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
@@ -1113,7 +1437,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.037",
@@ -1126,17 +1450,26 @@
           1,
           127
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
@@ -1144,7 +1477,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.038",
@@ -1157,17 +1490,26 @@
           2,
           128
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
@@ -1175,7 +1517,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.039",
@@ -1188,17 +1530,26 @@
           3,
           129
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
@@ -1206,7 +1557,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.040",
@@ -1219,17 +1570,26 @@
           4,
           255
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
@@ -1237,7 +1597,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.041",
@@ -1250,17 +1610,26 @@
           1,
           256
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
@@ -1268,7 +1637,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.042",
@@ -1281,17 +1650,26 @@
           2,
           257
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
@@ -1299,7 +1677,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.043",
@@ -1312,17 +1690,26 @@
           3,
           511
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
@@ -1330,7 +1717,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.044",
@@ -1343,17 +1730,26 @@
           4,
           512
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
@@ -1361,7 +1757,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.045",
@@ -1374,17 +1770,26 @@
           1,
           513
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
@@ -1392,7 +1797,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.046",
@@ -1405,17 +1810,26 @@
           2,
           1023
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
@@ -1423,7 +1837,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.047",
@@ -1436,17 +1850,26 @@
           3,
           1024
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         3
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
@@ -1454,7 +1877,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.048",
@@ -1467,17 +1890,26 @@
           4,
           2048
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         4
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
@@ -1485,7 +1917,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.049",
@@ -1498,17 +1930,26 @@
           1,
           4096
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         1
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
@@ -1516,7 +1957,7 @@
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v1.ArgMax.050",
@@ -1527,26 +1968,35 @@
       {
         "shape": [
           2,
-          8192
+          4097
         ],
-        "dtype": "float32",
-        "pattern": "bounded_positive"
+        "dtype": "int32",
+        "pattern": "argmax_ties"
       }
     ],
     "output": {
       "shape": [
         2
       ],
-      "dtype": "int32",
+      "dtype": "int64",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "axis": 1,
       "keepdims": false
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

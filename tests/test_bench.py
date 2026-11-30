@@ -23,7 +23,7 @@ class SuiteTests(unittest.TestCase):
 
     def test_all_inputs_have_expected_byte_lengths(self):
         _, cases = bench.read_cases()
-        widths = dict(float16=2, float32=4, int16=2, int32=4, bool=1)
+        widths = dict(float16=2, float32=4, int16=2, int32=4, int64=8, bool=1)
         for case in cases:
             for spec in case["inputs"]:
                 payload = bench.input_bytes(spec, case["seed"], case["params"].get("index_limit"))

@@ -1,0 +1,20 @@
+{
+  "source_commit": "1280f79e696805cf470afe407e796d5ee9265009",
+  "source_files": {
+    "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp": "485138511b0779c81deac88cde1e5f2dcb9b81f3fed7f8dc8cd02357175ccc0c",
+    "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp": "6358dbbdb13a1dce74df4abcc2ecf1c3ecd16fa1e18cda2272f0efde1e51bffa",
+    "autofuse/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp": "22d737ed7e02ff26126d897500e1f44998d74c29e9b3fa4e9aa8d2dcd21c44c5",
+    "autofuse/v35/att/api_perf_register/ascendc_regbase_perf.cpp": "42d82473807db0acbeb059f4ef642e870ab3f96968a1f0488b7d8704d220e953",
+    "autofuse/v35/att/api_perf_register/perf_param_v2.cpp": "641c64fab76c9e109f30874f1e209e6960628a33b8ccfec691094dcfb3be0ff0",
+    "autofuse/v35/att/api_perf_register/perf_param_v2.h": "53707d568fc2f79f7a49d69f3472308e197ef260f0e13ed34a0143ebd8f00f73",
+    "autofuse/att/gen_model_info/api_perf_register/soc_perf_config_data.cpp": "202ec581eeb52c9aa969460a2cfb8c806a5568e10f7d6b3f8729df158419fa76"
+  },
+  "cases_sha256": "566459254933c10165ab1fc94cd7f0ad9e09cf1b50609e959e87d468005ba083",
+  "runs_per_case": 5,
+  "note": "Predictions must be frozen before measuring; no fitting on evaluation cases.",
+  "profile": "910b",
+  "architecture": "dav-2201",
+  "cann_version": "9.2.0",
+  "model_family": "v1",
+  "model_bundle_sha256": "da88d53e5ba9fc69b1c1c640c112754141e3865873b682fd3fd6fe842331a4a9"
+}

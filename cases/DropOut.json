@@ -27,13 +27,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.002",
@@ -63,13 +72,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.003",
@@ -99,13 +117,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.004",
@@ -135,13 +162,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.005",
@@ -171,13 +207,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.006",
@@ -207,13 +252,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.007",
@@ -243,13 +297,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.008",
@@ -279,13 +342,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.009",
@@ -315,13 +387,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.010",
@@ -351,13 +432,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.011",
@@ -387,13 +477,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.012",
@@ -423,13 +522,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.013",
@@ -459,13 +567,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.014",
@@ -495,13 +612,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.015",
@@ -531,13 +657,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.016",
@@ -567,13 +702,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.017",
@@ -603,13 +747,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.018",
@@ -639,13 +792,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.019",
@@ -675,13 +837,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.020",
@@ -711,13 +882,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.021",
@@ -747,13 +927,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.022",
@@ -783,13 +972,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.023",
@@ -819,13 +1017,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.024",
@@ -855,13 +1062,22 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.025",
@@ -871,14 +1087,14 @@
     "inputs": [
       {
         "shape": [
-          8192
+          4097
         ],
         "dtype": "float16",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          8192
+          4097
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -886,18 +1102,27 @@
     ],
     "output": {
       "shape": [
-        8192
+        4097
       ],
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4097
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.026",
@@ -927,13 +1152,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.027",
@@ -963,13 +1197,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.028",
@@ -999,13 +1242,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.029",
@@ -1035,13 +1287,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.030",
@@ -1071,13 +1332,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.031",
@@ -1107,13 +1377,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.032",
@@ -1143,13 +1422,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.033",
@@ -1179,13 +1467,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.034",
@@ -1215,13 +1512,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.035",
@@ -1251,13 +1557,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.036",
@@ -1287,13 +1602,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.037",
@@ -1323,13 +1647,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.038",
@@ -1359,13 +1692,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.039",
@@ -1395,13 +1737,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.040",
@@ -1431,13 +1782,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.041",
@@ -1467,13 +1827,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.042",
@@ -1503,13 +1872,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.043",
@@ -1539,13 +1917,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.044",
@@ -1575,13 +1962,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.045",
@@ -1611,13 +2007,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.046",
@@ -1647,13 +2052,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.047",
@@ -1683,13 +2097,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.048",
@@ -1719,13 +2142,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.049",
@@ -1755,13 +2187,22 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "common.DropOut.050",
@@ -1771,14 +2212,14 @@
     "inputs": [
       {
         "shape": [
-          8192
+          4097
         ],
         "dtype": "float32",
         "pattern": "bounded_positive"
       },
       {
         "shape": [
-          8192
+          4097
         ],
         "dtype": "bool",
         "pattern": "alternating_bool"
@@ -1786,17 +2227,26 @@
     ],
     "output": {
       "shape": [
-        8192
+        4097
       ],
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4097
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
-      "count": 8192,
+      "count": 4097,
       "call_count": 1,
       "block_dim": 1,
       "keep_probability": 0.5
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

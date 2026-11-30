@@ -1,0 +1,109 @@
+#pragma once
+#include "acl/acl.h"
+#include <cstdio>
+#include <cstring>
+#include <fstream>
+#include <stdexcept>
+#include <string>
+#include <vector>
+
+inline void CheckAcl(aclError result, const char *op)
+{
+    if (result != ACL_SUCCESS) { throw std::runtime_error(std::string(op) + ": " + std::to_string(result)); }
+}
+
+struct BenchRuntime {
+    int device;
+    bool initialized = false, selected = false;
+    aclrtStream stream = nullptr;
+    void *buffers[6] = {};
+    explicit BenchRuntime(int id) : device(id) {}
+    void Init()
+    {
+        CheckAcl(aclInit(nullptr), "aclInit");
+        initialized = true;
+        CheckAcl(aclrtSetDevice(device), "aclrtSetDevice");
+        selected = true;
+        CheckAcl(aclrtCreateStream(&stream), "aclrtCreateStream");
+    }
+    ~BenchRuntime()
+    {
+        if (stream) { (void)aclrtSynchronizeStream(stream); }
+        for (auto buffer : buffers) { if (buffer) { (void)aclrtFree(buffer); } }
+        if (stream) { (void)aclrtDestroyStream(stream); }
+        if (selected) { (void)aclrtResetDevice(device); }
+        if (initialized) { (void)aclFinalize(); }
+    }
+};
+
+inline std::vector<uint8_t> ReadBytes(const std::string &path, uint32_t expected)
+{
+    std::ifstream file(path, std::ios::binary | std::ios::ate);
+    if (!file || file.tellg() != static_cast<std::streamoff>(expected)) {
+        throw std::runtime_error("input size mismatch: " + path);
+    }
+    std::vector<uint8_t> bytes(AlignBytes(expected), 0);
+    file.seekg(0);
+    file.read(reinterpret_cast<char *>(bytes.data()), expected);
+    if (!file) { throw std::runtime_error("read failed: " + path); }
+    return bytes;
+}
+
+int main(int argc, char **argv)
+{
+    try {
+        if (argc != 4) { throw std::runtime_error("usage: att_api_bench input_directory output_directory device"); }
+        const std::string input(argv[1]), output(argv[2]);
+        const int device = std::stoi(argv[3]);
+        if (device < 0) { throw std::runtime_error("invalid device"); }
+        auto raw = ReadBytes(input + "/request.bin", sizeof(BenchRequest));
+        BenchRequest request;
+        std::memcpy(&request, raw.data(), sizeof(request));
+        uint64_t total = request.params[6];
+        for (uint32_t i = 0; i < 3; ++i) {
+            if (request.inputBytes[i] > 1024 * 1024 || request.outputBytes[i] > 1024 * 1024) {
+                throw std::runtime_error("tensor exceeds benchmark bound");
+            }
+#ifndef BENCH_INPUTS_IN_GM
+            total += AlignBytes(request.inputBytes[i]);
+#endif
+            total += AlignBytes(request.outputBytes[i]);
+        }
+#ifndef BENCH_CUBE
+        if (total > 160 * 1024) { throw std::runtime_error("UB budget exceeded (32 KiB reserved for runtime)"); }
+#endif
+        BenchRuntime runtime(device);
+        runtime.Init();
+        for (uint32_t i = 0; i < 6; ++i) {
+            uint32_t size = i < 3 ? request.inputBytes[i] : request.outputBytes[i - 3];
+            if (!size) { continue; }
+            uint32_t padded = AlignBytes(size);
+            CheckAcl(aclrtMalloc(&runtime.buffers[i], padded, ACL_MEM_MALLOC_NORMAL_ONLY), "allocate");
+            if (i < 3) {
+                auto bytes = ReadBytes(input + "/input_" + std::to_string(i) + ".bin", size);
+                CheckAcl(aclrtMemcpy(runtime.buffers[i], padded, bytes.data(), padded, ACL_MEMCPY_HOST_TO_DEVICE), "upload");
+            } else {
+                CheckAcl(aclrtMemset(runtime.buffers[i], padded, 0xFF, padded), "poison output");
+            }
+        }
+        att_api_kernel<<<1, 0, runtime.stream>>>(
+            static_cast<GM_ADDR>(runtime.buffers[0]), static_cast<GM_ADDR>(runtime.buffers[1]),
+            static_cast<GM_ADDR>(runtime.buffers[2]), static_cast<GM_ADDR>(runtime.buffers[3]),
+            static_cast<GM_ADDR>(runtime.buffers[4]), static_cast<GM_ADDR>(runtime.buffers[5]), request);
+        CheckAcl(aclrtSynchronizeStream(runtime.stream), "kernel synchronize");
+        for (uint32_t i = 0; i < 3; ++i) {
+            uint32_t size = request.outputBytes[i];
+            if (!size) { continue; }
+            std::vector<uint8_t> bytes(size);
+            CheckAcl(aclrtMemcpy(bytes.data(), size, runtime.buffers[i + 3], size, ACL_MEMCPY_DEVICE_TO_HOST), "download");
+            std::ofstream file(output + "/output_" + std::to_string(i) + ".bin", std::ios::binary);
+            file.write(reinterpret_cast<char *>(bytes.data()), size);
+            if (!file) { throw std::runtime_error("write output failed"); }
+        }
+        std::printf("RESULT,%s,EXECUTED\n", BENCH_API_NAME);
+        return 0; // Python independently verifies every output before accepting profiling.
+    } catch (const std::exception &e) {
+        std::fprintf(stderr, "ERROR: %s\n", e.what());
+        return 1;
+    }
+}

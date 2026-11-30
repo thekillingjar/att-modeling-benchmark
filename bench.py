@@ -81,7 +81,7 @@ def input_bytes(spec, seed, index_limit=None):
     rng = random.Random(seed)
     count = math.prod(spec["shape"])
     dtype, pattern = spec["dtype"], spec["pattern"]
-    formats = {"float16": "e", "float32": "f", "int16": "h", "int32": "i", "bool": "?"}
+    formats = {"float16": "e", "float32": "f", "int16": "h", "int32": "i", "int64": "q", "bool": "?"}
     out = bytearray()
     for i in range(count):
         if pattern == "special_values":
@@ -92,6 +92,12 @@ def input_bytes(spec, seed, index_limit=None):
             value = i % index_limit
         elif pattern == "small_integer":
             value = rng.randrange(0, 64)
+        elif pattern == "argmax_ties":
+            value = (i % 13) - 6
+        elif pattern == "original_indices":
+            value = i * 3 + 7
+        elif pattern == "signed_finite":
+            value = 0.0 if i % 8 == 0 else (rng.random() * 3.5 - 1.75)
         else:
             # Positive, finite and nonzero: valid domain for ln/sqrt/div/pow.
             value = 0.25 + rng.random() * (0.5 if pattern.endswith("shifted") else 0.75)

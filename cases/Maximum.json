@@ -10,7 +10,7 @@
           1
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -27,12 +27,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.002",
@@ -45,7 +54,7 @@
           7
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -62,12 +71,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.003",
@@ -80,7 +98,7 @@
           8
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -97,12 +115,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.004",
@@ -115,7 +142,7 @@
           15
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -132,12 +159,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.005",
@@ -150,7 +186,7 @@
           16
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -167,12 +203,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.006",
@@ -185,7 +230,7 @@
           31
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -202,12 +247,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.007",
@@ -220,7 +274,7 @@
           32
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -237,12 +291,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.008",
@@ -255,7 +318,7 @@
           33
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -272,12 +335,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.009",
@@ -290,7 +362,7 @@
           63
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -307,12 +379,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.010",
@@ -325,7 +406,7 @@
           64
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -342,12 +423,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.011",
@@ -360,7 +450,7 @@
           65
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -377,12 +467,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.012",
@@ -395,7 +494,7 @@
           127
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -412,12 +511,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.013",
@@ -430,7 +538,7 @@
           128
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -447,12 +555,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.014",
@@ -465,7 +582,7 @@
           129
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -482,12 +599,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.015",
@@ -500,7 +626,7 @@
           255
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -517,12 +643,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.016",
@@ -535,7 +670,7 @@
           256
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -552,12 +687,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.017",
@@ -570,7 +714,7 @@
           257
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -587,12 +731,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.018",
@@ -605,7 +758,7 @@
           511
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -622,12 +775,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.019",
@@ -640,7 +802,7 @@
           512
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -657,12 +819,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.020",
@@ -675,7 +846,7 @@
           513
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -692,12 +863,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.021",
@@ -710,7 +890,7 @@
           1023
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -727,12 +907,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.022",
@@ -745,7 +934,7 @@
           1024
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -762,12 +951,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.023",
@@ -780,7 +978,7 @@
           2048
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -797,12 +995,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.024",
@@ -815,7 +1022,7 @@
           4096
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -832,12 +1039,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.025",
@@ -850,7 +1066,7 @@
           8192
         ],
         "dtype": "float16",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -867,12 +1083,21 @@
       "dtype": "float16",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.026",
@@ -885,7 +1110,7 @@
           1
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -902,12 +1127,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.027",
@@ -920,7 +1154,7 @@
           7
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -937,12 +1171,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 7,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.028",
@@ -955,7 +1198,7 @@
           8
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -972,12 +1215,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.029",
@@ -990,7 +1242,7 @@
           15
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1007,12 +1259,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 15,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.030",
@@ -1025,7 +1286,7 @@
           16
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1042,12 +1303,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 16,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.031",
@@ -1060,7 +1330,7 @@
           31
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1077,12 +1347,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 31,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.032",
@@ -1095,7 +1374,7 @@
           32
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1112,12 +1391,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 32,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.033",
@@ -1130,7 +1418,7 @@
           33
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1147,12 +1435,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 33,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.034",
@@ -1165,7 +1462,7 @@
           63
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1182,12 +1479,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 63,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.035",
@@ -1200,7 +1506,7 @@
           64
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1217,12 +1523,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 64,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.036",
@@ -1235,7 +1550,7 @@
           65
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1252,12 +1567,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 65,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.037",
@@ -1270,7 +1594,7 @@
           127
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1287,12 +1611,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 127,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.038",
@@ -1305,7 +1638,7 @@
           128
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1322,12 +1655,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 128,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.039",
@@ -1340,7 +1682,7 @@
           129
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1357,12 +1699,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 129,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.040",
@@ -1375,7 +1726,7 @@
           255
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1392,12 +1743,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 255,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.041",
@@ -1410,7 +1770,7 @@
           256
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1427,12 +1787,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 256,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.042",
@@ -1445,7 +1814,7 @@
           257
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1462,12 +1831,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 257,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.043",
@@ -1480,7 +1858,7 @@
           511
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1497,12 +1875,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 511,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.044",
@@ -1515,7 +1902,7 @@
           512
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1532,12 +1919,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 512,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.045",
@@ -1550,7 +1946,7 @@
           513
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1567,12 +1963,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 513,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.046",
@@ -1585,7 +1990,7 @@
           1023
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1602,12 +2007,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1023,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.047",
@@ -1620,7 +2034,7 @@
           1024
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1637,12 +2051,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 1024,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.048",
@@ -1655,7 +2078,7 @@
           2048
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1672,12 +2095,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 2048,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.049",
@@ -1690,7 +2122,7 @@
           4096
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1707,12 +2139,21 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 4096,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   },
   {
     "case_id": "v35.Maximum.050",
@@ -1725,7 +2166,7 @@
           8192
         ],
         "dtype": "float32",
-        "pattern": "bounded_positive"
+        "pattern": "signed_finite"
       },
       {
         "shape": [
@@ -1742,11 +2183,20 @@
       "dtype": "float32",
       "pattern": "bounded_positive"
     },
+    "outputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
     "params": {
       "count": 8192,
       "call_count": 1,
       "block_dim": 1
     },
-    "validation": "adapter_validation_required"
+    "validation": "hardware_validation_pending"
   }
 ]

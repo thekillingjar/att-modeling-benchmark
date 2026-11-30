@@ -1,147 +1,132 @@
 # ATT 模型误差基准
 
-独立仓库，用于在 **Ascend 910B / Ascend 950、CANN 9.2.0** 上比较预测性能与实测性能。
-每条指令 50 个不同输入配置，共 75 个 API × 50 = 3,750 例；两台设备共 7,500 个待测点。
-MAE/MSE 衡量性能周期/耗时误差，数值输出正确性单独检查。
+面向 **Ascend 910B / 950、CANN 9.2.0** 的独立 API 基准仓库。
+**75 个 API 现在均有具名 `.asc` 源文件**，位于 [`native/api/`](native/api/)，完整清单见
+[`native/COVERAGE.md`](native/COVERAGE.md)。每个 API 50 个不同输入配置，共 3,750 例。
 
-**运行、编译、生成用例和出报告均不依赖 Graph-autofusion checkout、Python 模块、共享库或构建产物。**
-模型参数、公式实现、测试输入生成器、原生 bench 均保存在本仓库。
-`catalog.json` 和 `models/provenance.json` 中的上游路径、commit、哈希只用于来源追溯，不在运行时访问。
+运行、编译、生成用例、golden 与报告均不依赖 Graph-autofusion checkout、模块或库。
+必要的独立扩展头保存在 `native/vendor/`，只在开发时提取；运行时不下载或访问上游。
+官方接口按 AscendC `v9.2.0` 标签核对，证据见 `native/source_provenance.json`。
 
-## 两台设备如何运行
+## 当前完成范围
 
-依赖：Linux、设备驱动、**CANN Toolkit 9.2.0**（含 ASC 编译工具链）、msprof、npu-smi、CMake、Python 3.9+。
-Python 部分只用标准库。两台设备都复制这个仓库，加载各自 CANN 9.2.0 的 `set_env.sh`。
+| 项目 | 状态 |
+|---|---|
+| 75 个 API 的 `.asc`、host 生命周期和输出导出 | 已实现并接线 |
+| 全部 API 的 50 例、物理布局、CPU golden、多输出校验 | 已实现并完成本地验证 |
+| 950 原生入口 | 75 个 |
+| 910B 原生入口 | 74 个；NDDMA 的 MultiCopyParams 接口在 CANN 9.2.0 仅向 3510 开放 |
+| ASC 编译、真实设备执行 | **尚未验证**；开发机无 CANN 编译器/NPU |
+| 独立预测器 | 仍为 950 的 9 个 API；910B 的 8 个旧模型参数物理单位待确认 |
+| 全部 75 个 API 的 MAE/MSE | **尚未完成**；新增执行入口不代表预测模型也已全部移植 |
+
+本次补齐的是全部 API 的原生执行和正确性验证。不能将“源码齐备”理解为“已在两台设备编译/运行通过”，
+也不能将“已采集性能”理解为“已经有对应的可信预测”。没有预测的点仍保存实测，MAE/MSE 留空。
+
+## 设备上编译与运行
+
+设备端需要 Linux、Ascend 驱动、CANN Toolkit **9.2.0**、ASC CMake 工具链、msprof、npu-smi、CMake、
+Python 3.9+。Python 只用标准库。复制本仓库到两台机器，先加载对应 Toolkit 的 `set_env.sh`。
 
 ```bash
-# 在 910B 机器上执行；--device 是逻辑 ACL 设备编号
+# 分别在两台机器上先检查全量编译，每个 API/dtype 独立构建，限制 -j 8
+python3 tools/run_device.py results/910b-build --profile 910b --device 0 --build-only
+python3 tools/run_device.py results/950-build --profile 950 --device 0 --build-only
+
+# 编译 + 50 例/API + 每例 5 次采集 + golden 校验 + 报告
 python3 tools/run_device.py results/910b-run --profile 910b --device 0
-
-# 在 950 机器上执行
 python3 tools/run_device.py results/950-run --profile 950 --device 0
+
+# 也可先跑指定 API
+python3 tools/run_device.py results/950-reduce --profile 950 --device 0 \
+  --instructions ReduceSum ArgMaxMultiRPhase1 FlashSoftmax
 ```
 
-建议先验证一个 API 的完整 50 例：
+检查 CANN 版本和实际 `aclrtGetSocName()`，`--device` 同时传给设备探测和执行程序。
+910B 配置 `dav-2201`，950 配置 `dav-3510`；新批次必须使用新目录。
+`build_status.json` 记录每个 API/dtype 的真实编译结果，失败不阻止其他 API 的编译。
+编译成功后才进入该 API 的执行。全部批次退出码：0=完整，2=有不支持项/缺失预测/未完成测量，1=环境或输入错误。
+`--build-only` 返回 1 表示有编译失败；910B 全量编译返回 2 时先查看是否仅为已注明的 NDDMA 排除。
+
+手动编译单个 `.asc`（示例：950 的 float32 Add）：
 
 ```bash
-python3 tools/run_device.py results/910b-add --profile 910b --device 0 --instructions Add
-python3 tools/run_device.py results/950-add --profile 950 --device 0 --instructions Add
+cmake -S native -B build/950-Add-f32 \
+  -DCMAKE_ASC_RUN_MODE=npu -DCMAKE_ASC_ARCHITECTURES=dav-3510 \
+  -DBENCH_API=Add -DBENCH_INPUT_TYPE=float -DBENCH_OUTPUT_TYPE=float
+cmake --build build/950-Add-f32 -j 8
 ```
 
-入口会依次检查实际设备及 CANN 版本、准备输入、冻结预测、以 `-j 8` 编译原生 bench、校验输出、
-采集每例 5 次 profiling、输出 MAE/MSE 报告。每批次目录必须不存在，避免覆盖历史证据。
-会检查 `aclrtGetSocName()` 的实际返回值，不接受用参数把 910B 标成 950，也不把 910/910_93 泛化为 910B。
-`--device` 同时传给探测程序和被测程序；记录 `ASCEND_RT_VISIBLE_DEVICES`。
+产物为 `build/950-Add-f32/att_api_bench`，参数是 `input_directory output_directory device`。
+输入目录中的 `request.bin`、`.bin` 输入与 golden 由 `--prepare-only` 生成。建议使用统一 runner，
+它会按实际 dtype 自动选择编译参数、创建输出目录并执行输出校验。
 
-| Profile | 目标架构 | 模型来源 | 必须版本 |
-|---|---|---|---|
-| `910b` | `dav-2201` | 仓内冻结 v1 参数 | CANN 9.2.0 |
-| `950` | `dav-3510` | 仓内冻结 v35 公式及参数 | CANN 9.2.0 |
-
-ASC CMake 架构参数见 [CANN 9.2 构建文档](https://www.hiascend.com/en-sg/document/detail/en/CANNCommunityEdition/920/programug/Ascendcopdevg/docs/en/guide/programming_guide/compilation_and_execution/operator_compilation/ai_core_operator_compilation.md)。
-Profile 是本基准的目标配置，不代表已通过对应硬件验证。
-
-## 当前覆盖边界
-
-**尚未完成全部 75 条指令的设备适配，也没有本次双设备实测结果。**
-
-| 内容 | 910B | 950 |
-|---|---|---|
-| 输入清单 | 75 × 50 | 同一组 75 × 50 |
-| 原生基础 API 入口 | Abs/Add/Sub/Mul/Exp/Sqrt/Relu/Neg | 同左 |
-| IsInf 原生入口 | 未接入 | 已接入 |
-| 独立预测实现 | 上述 8 个 API 的 v1 线性参数，物理单位待确认 | 上述 8 个 API + IsInf，单位 cycles |
-| 自动 MAE/MSE | 单位未确认，暂不计算 | 9 个 API 的有效实测点可计算 |
-| 其余 API | 显式记录未接入 | 显式记录未接入 |
-| 编译/上板实证 | 待设备验证 | 待设备验证 |
-
-本地已验证 Python 流程、模型数值参考点、统计逻辑及独立性；开发机为 macOS，无 ASC/NPU，
-原生 C++/ASC 编译和设备运行尚未验证。编译失败会保存日志并标记失败，不当作成功测量。
-全量命令仍保留 3,750 行计划，未接入 API 标为 unsupported，因此在覆盖完成前最终退出码是 2。
-`support.csv` 区分原生入口、预测器、单位确认及硬件验证状态。
-
-**910B 的单位问题**：冻结 v1 表只定义 `k * 元素数 + b`，没有可追溯的 ns/cycles 单位声明。
-其原始数值保存到 `prediction_details.json.raw_value`，不能借用 950 的周期单位，
-也不能用猜测的 NPU 频率换算。当前仍可采集 8 × 50 个基础 API 的实测周期；报告会展示已测点数，
-但 MAE/MSE 留空。需要补充该 v1 表的标定单位及 node/pipe 固定开销口径，才能启用可信比较。
-模型文件中 `pipe_head=37.37` 单独记录，当前未擅自叠加到 node 预测。
-
-冻结模型来自旧 ATT 实现，**没有宣称已针对 CANN 9.2.0 重新标定**；测试目的正是评估偏差。
-不根据这 50 个评估样例重新拟合后再报告验证误差。
-
-## 无设备时准备数据
+## 无设备准备与本地验证
 
 ```bash
 python3 bench.py check
-python3 tools/build_suite.py                  # 只读本仓库 catalog，重建 75 × 50 用例
+python3 tools/build_suite.py       # 从仓内 catalog 重建全部样例
+python3 tools/generate_native.py   # 重生成 65 个 vector API 源码；10 个 memory/cube 源码显式维护
 python3 -m unittest discover -s tests -v
 
 python3 tools/run_device.py results/910b-plan --profile 910b --prepare-only
 python3 tools/run_device.py results/950-plan --profile 950 --prepare-only
-python3 bench.py materialize inputs/all      # little-endian 二进制输入和 SHA256
 ```
 
-`results/planned/` 是最初的通用清单；`results/910b-planned/` 和 `results/950-planned/` 是双设备待测清单。
-这些目录没有实测值，不能作为实测报告使用。
+离线准备会生成真实二进制输入和 CPU golden，不生成伪造性能值。
+已准备的最新批次为 `results/910b-complete-source-plan/` 和 `results/950-complete-source-plan/`。
+历史 `planned` 目录保留其原始 case 快照；新增输入契约以仓内 `cases/` 和新批次为准。
 
-基础 API 和 IsInf 的原生 runner 都读取由 case 定义生成的 `.bin`，运行前固定 seed/shape/dtype/参数，
-输出与 host golden 比较。输入覆盖小尺寸、向量宽度边界、尾块和更大规模。
-其他 API 的逻辑配置还需适配器核实 dtype、对齐、临时缓冲和布局；多阶段 ArgMax、FlashSoftmax、
-Cube 搬运尚不能把这些配置直接当作完整 ABI。Nddma 紧凑逻辑输入需按 stride 装填物理缓冲。
+## 输入与校验契约
 
-## 报告与两机对比
+- fp16/fp32、整数、bool 分开处理，覆盖小尺寸、向量边界、尾块、不同规模；需要符号分支的 API 含负数和零。
+- `ArgMax` 使用 float32/int32 输入及 int64 索引；Phase1 校验索引和值，Phase2 校验从候选索引映射回原始索引。
+- `FlashSoftmax` 校验 `exp(x-rowmax)`、行和、行最大值三个输出，不能用归一化 Softmax 的 golden 替代。
+- `DropOut` 的 bool 输入转换为 bit-packed mask，并固定调用 bit-mask 模式；Gather 索引转为字节 offset。
+- NDDMA 按 GM stride 装填物理输入；RemovePad、Broadcast、Transpose 使用各自的布局参数。
+- 910B Transpose 使用按二维 permutation 生成的 Gather offsets；950 使用独立保存的 TransposeExtend。
+- 原生 host 检查文件长度、ACL 错误、缓冲区预算，输出先写入非零哨兵，GPU 输出落盘后由 Python 独立比较 golden。
+- 所有输出都必须通过：整数/bool 精确比较；浮点使用明确的容差并拒绝不符合预期的 NaN/Inf。
+- 向量缓冲区总预算 160 KiB，为运行时预留空间；每例 request 明确记录真实输入/输出字节数和 scratch 大小。
+
+## 性能采集口径
+
+Vector/Load/Store/NDDMA 运行单 block、一次被测操作，按对应的 VEC/MTE2/MTE3 计数读取周期。
+均包含其 wrapper 在同一流水上的开销，没有把 kernel 总耗时替换成单条指令周期。
+
+MatMul 与六种 Cube 搬运使用 **成对运行**：控制组目标阶段 1 次，样本组目标阶段 9 次，
+其他准备、伴随搬运和验证步骤相同，按 `(sample_cycles - control_cycles) / 8` 估计目标阶段平均成本。
+目标阶段分别为 DataCopy、LoadData(A)、LoadData(B)、Mmad、Fixpipe；循环内含必要同步。
+每对运行都检查完整矩阵输出，差值非正时标记失败。
+这是重复执行下的差分成本，不能直接当作冷启动单次延迟；相应预测模型接入前不自动比较。
+
+`MoveL2ToL1` / `MoveL0cToL2` 使用 normal cache hint，GM 版本使用 cache bypass。
+**cache hint 不能证明实际 L2 命中**，报告保留此限制；需要目标设备的 cache counter 才能进一步判定。
+
+每例取 5 次有效测量的中位数。任意一次校验失败、必需 counter 缺失、多条目标 kernel 记录或非正周期，
+该例均视为未完成。原始 profiling、命令、输出和校验记录全部保留；不跨历史批次读取数据。
+910B/950 的实际 profiler 字段仍需上板确认，字段不符会明确报错，不通过猜测频率转换或字段替换掩盖。
+
+## MAE/MSE 与两机对比
 
 ```bash
 python3 bench.py report results/910b-run
 python3 bench.py report results/950-run
-
-# 把两台机器的结果目录复制到同一台机器后执行
 python3 tools/compare_devices.py results/910b-run results/950-run \
   --output results/device-comparison.csv
 ```
 
-逐设备生成 `summary.csv`、`points.csv`、`report.json`、`report.md`。
-对比工具验证两份结果均声明 CANN 9.2.0，且包含完全相同的输入定义；分别展示两设备的 MAE/MSE，
-不把两代硬件的数据混成一个总体误差。空值表示尚不能计算，不表示零误差。
+两份结果必须使用相同逻辑输入和 CANN 9.2.0，按设备分别统计，不合并两代硬件。
+`summary.csv`、`points.csv`、`report.json`、`report.md` 显示“可比较 / 已测 / 计划”。
+MAE=`mean(abs(predicted-measured))`；MSE=`mean((predicted-measured)^2)`；另输出 RMSE/Bias。
+MAE 单位为 cycles 或 us，MSE 为其平方；空值不是零误差。
 
-每个 case 取 **5 次有效测量的中位数**。任一次失败使该 case 不完整。
+预测在实测前冻结，报告拒绝中途修改的预测文件。910B 旧表未明确物理单位，原始数值保存在
+`prediction_details.json.raw_value`；在单位及 node/pipe 头开销口径确认前不计算误差。
+其余未移植模型也显式记录 `model_not_ported`。本仓库没有针对 CANN 9.2.0 的新拟合结果。
 
-```text
-error_i = prediction_i - median(measurement_i[0..4])
-MAE  = mean(abs(error_i))
-MSE  = mean(error_i ** 2)
-RMSE = sqrt(MSE)
-Bias = mean(error_i)
-```
+## 来源
 
-MAE 单位为 cycles 或 us，MSE 为 cycles² 或 us²，不是百分比。
-报告显示“可比较 / 已测 / 计划”三个数量；部分完成时仍可输出有效子集误差，但标记 incomplete。
-返回码：0=完整；2=报告已生成但有未完成点；1=环境、输入或数据口径错误。
-
-当前设备采集使用单 block、冷启动、单次 API 调用的 `AIV_VEC` 口径：
-`aiv_total_cycles * aiv_vec_ratio`（要求 Block Num=1），显式启用 `PipeUtilization`。
-包含原生 wrapper 的向量侧开销；不以 kernel 总时长代替 pipe 周期。
-Profiler 没有必需字段、没有唯一目标 kernel 行、正确性校验失败或计数非正时标记失败。
-所有 profiling、命令与日志保留在批次目录。两种架构在 CANN 9.2.0 上的实际 profiler 字段仍需上板核验。
-
-## 文件与数据契约
-
-- `profiles/`：设备架构、SoC 匹配规则、CANN 版本、入口覆盖。
-- `models/`：冻结模型参数及来源；`model.py`：独立预测公式，无外部依赖。
-- `native/basic/`、`native/isinf/`：仅依赖 CANN 的原生程序。
-- `cases/`：每 API 50 例；`tools/build_suite.py`：从本地目录重生成。
-- 每批次保存一份模型快照、profile、实际 SoC/CANN 版本证据、设备编号、runner/输入文件哈希。
-- 预测在测量前保存哈希；报告阶段拒绝已被修改的预测文件。
-
-`predictions.csv` / `measurements.csv` 使用相同列：
-`case_id,status,value,unit,scope,target,source_commit,evidence,repetition`。
-`status` 为 pending/failed/unsupported/ok；非 ok 的 value 必须为空。
-每个实测 case 的 repetition 为 0..4，预测 repetition 为空。
-成功点必须有证据索引，target 必须与批次实际 SoC 一致；同一指令不混用单位、scope 或设备。
-`source_commit` 是模型来源标识，不要求对应仓库存在。
-
-## 来源与许可证
-
-原 IsInf bench 保留版权声明，适用仓内 LICENSE。
-新增代码提供统一设备选择、二进制输入和错误检查；模型参数按同一许可证保存，来源见 `NOTICE.md`。
-本仓库无自动拉取原仓库、Git 子模块、网络安装或运行时源码解析流程。
+`native/vendor/manifest.json` 保留独立扩展头的来源及哈希；`native/source_provenance.json` 保留官方 9.2.0
+接口证据；`models/provenance.json` 保留模型来源。只需本仓库和 CANN，原仓库和 asc-devkit checkout
+都不是运行依赖。许可证与派生代码声明见 `LICENSE` 和 `NOTICE.md`。

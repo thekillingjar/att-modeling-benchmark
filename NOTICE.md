@@ -1,16 +1,20 @@
-# 来源
+# 来源与许可证
 
-`native/isinf/isinf_perf_bench.asc` 和 `native/isinf/CMakeLists.txt` 复制自 Graph-autofusion
-`autofuse/att/modeling/vector/elewise/isinf/tools/`，保留原始版权声明，适用仓库 LICENSE 中的
-CANN Open Software License Agreement Version 2.0。
+`native/vendor/` 中的独立扩展头来自 Graph-autofusion commit
+`1280f79e696805cf470afe407e796d5ee9265009`，保留原版权声明，适用仓内
+CANN Open Software License Agreement Version 2.0。逐文件来源及 SHA256 见该目录的 manifest.json。
+这些头随仓分发，不需要原仓库存在。
 
-模型注册名称、源码位置与基线公式来源于 `catalog.json` 记录的 Graph-autofusion 版本。
-本仓库中的结果模板不包含虚构实测数据。
+`native/common/cube_context.h` 的矩阵 primitive 顺序参考 CANN asc-devkit `v9.2.0`
+commit `a63d5261c7c8077a0081e867f43a0e884fec066b` 的
+`examples/01_simd_cpp_api/01_utilities/09_log/log.asc`，按同一许可证保留来源，
+Copyright (c) 2025 Huawei Technologies Co., Ltd.；本基准增加目标阶段重复、cache hint 和独立 host。
+官方头文件的接口证据见 `native/source_provenance.json`，不把整个 asc-devkit 作为依赖或子模块。
 
-`models/910b.json` 的参数来自该版本的 `perf_param_v1.cpp`；`models/950.json` 的参数和
-`model.py` 的公式转写来自 `perf_param_v2.cpp`、`ascendc_regbase_perf.cpp` 和性能计算 helper。
-这些模型派生数据按同一 CANN Open Software License Agreement Version 2.0 保存，
-Copyright (c) 2025–2026 Huawei Technologies Co., Ltd.；上游文件哈希见 `models/provenance.json`。
-它们是仓内快照，运行时不读取上游源码。
+`models/910b.json` 的参数来自同版本 Graph-autofusion 的 perf_param_v1.cpp；
+`models/950.json` 和 model.py 的公式来自 perf_param_v2.cpp、ascendc_regbase_perf.cpp 及相关 helper。
+这些派生模型按同一许可证保存，Copyright (c) 2025–2026 Huawei Technologies Co., Ltd.。
+模型注册名称、路径、commit 和哈希仅为历史来源标识，运行时不读取原仓库源码。
 
-相对原始副本，IsInf bench 新增设备编号、二进制输入读取和 ACL 失败检查，CMake 去除未使用的库依赖。
+旧的 native/basic 和 native/isinf 两个样例入口已被 native/api 中的具名 API 入口及统一 host 替代。
+仓内 planned 结果只包含待测记录与 CPU golden，不含虚构的设备测量。
