@@ -1,3 +1,4 @@
+import copy
 import contextlib
 import csv
 import hashlib
@@ -65,8 +66,13 @@ class ModelTests(unittest.TestCase):
         _, cls.cases = bench.read_cases()
 
     def case(self, name, count, dtype):
-        return next(c for c in self.cases if c["instruction"] == name and c["params"]["count"] == count
-                    and c["inputs"][0]["dtype"] == dtype)
+        case = copy.deepcopy(next(c for c in self.cases if c["instruction"] == name
+                                  and c["inputs"][0]["dtype"] == dtype))
+        case["params"]["count"] = count
+        for tensor in case["inputs"] + [case["output"]]:
+            tensor["shape"] = [count]
+        return case
+
 
     def test_frozen_formula_reference_values(self):
         for name, count, dtype, expected in [
@@ -79,12 +85,13 @@ class ModelTests(unittest.TestCase):
                 self.assertEqual(result["value"], expected)
                 self.assertEqual(result["unit"], "cycles")
 
-    def test_910b_never_uses_v35_or_guesses_unit(self):
+    def test_910b_uses_v1_formula_and_explains_absent_IsInf_model(self):
         result = model.predict(self.case("Add", 64, "float32"), "910b")
-        self.assertEqual(result["reason"], "v1_physical_unit_unconfirmed")
-        self.assertIsNone(result["value"])
-        self.assertAlmostEqual(result["raw_value"], 0.0206 * 64 + 23.2225, places=4)
-        self.assertEqual(model.predict(self.case("IsInf", 64, "float32"), "910b")["reason"], "model_not_ported")
+        self.assertEqual(result["status"], "ok")
+        self.assertEqual(result["unit"], "cycles")
+        self.assertAlmostEqual(result["value"], 0.0206 * 64 + 23.2225, places=4)
+        self.assertEqual(model.predict(self.case("IsInf",64,"float32"),"910b")["reason"],
+                         "no_IsInf_evaluator_registered_in_original_v1")
 
     def test_bundle_tampering_detected(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -114,8 +121,8 @@ class WorkflowTests(unittest.TestCase):
                 self.assertFalse(manifest["cann_version_checked"])
                 self.assertTrue((root / name / "models" / (name + ".json")).is_file())
             rows = compare(root / "910b", root / "950", root / "comparison.csv")
-            self.assertEqual(rows[0]["910b_expected"], 50)
-            self.assertEqual(rows[0]["950_expected"], 50)
+            self.assertEqual(rows[0]["910b_expected"], 10)
+            self.assertEqual(rows[0]["950_expected"], 10)
             self.assertIsNone(rows[0]["910b_mae"])
             self.assertIsNone(rows[0]["950_mae"])
 
@@ -177,9 +184,9 @@ class WorkflowTests(unittest.TestCase):
             for cmd in commands:
                 proc = subprocess.run(cmd, cwd=root, env=env, capture_output=True, text=True, timeout=30)
                 self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
-            self.assertEqual(len(json.loads((root / "run/cases.json").read_text())), 50)
+            self.assertEqual(len(json.loads((root / "run/cases.json").read_text())), 10)
 
-    def test_910b_collects_without_fabricating_comparable_predictions(self):
+    def test_910b_collects_with_standalone_comparable_predictions(self):
         # Mock hardware only within a temporary unit test; never archive fake profiling as real evidence.
         with tempfile.TemporaryDirectory() as tmp:
             run = Path(tmp) / "run"
@@ -197,11 +204,11 @@ class WorkflowTests(unittest.TestCase):
                  patch("tools.run_device.profile_value", return_value=(100, run.resolve() / "unit-test-evidence")), \
                  contextlib.redirect_stdout(io.StringIO()):
                 code = run_device([str(run), "--profile", "910b", "--device", "2", "--instructions", "Add"])
-            self.assertEqual(code, 2)
+            self.assertEqual(code, 0)
             summary = json.loads((run / "report.json").read_text())["summary"][0]
-            self.assertEqual(summary["measured_valid"], 50)
-            self.assertEqual(summary["valid"], 0)
-            self.assertIsNone(summary["mae"])
+            self.assertEqual(summary["measured_valid"], 10)
+            self.assertEqual(summary["valid"], 10)
+            self.assertGreater(summary["mae"], 0)
 
 
 if __name__ == "__main__":

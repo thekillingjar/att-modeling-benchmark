@@ -2,7 +2,7 @@
 
 面向 **Ascend 910B / 950、CANN 9.2.0** 的独立 API 基准仓库。
 **75 个 API 现在均有具名 `.asc` 源文件**，位于 [`native/api/`](native/api/)，完整清单见
-[`native/COVERAGE.md`](native/COVERAGE.md)。每个 API 50 个不同输入配置，共 3,750 例。
+[`native/COVERAGE.md`](native/COVERAGE.md)。每个 API **10 个**不同输入配置，共 **750 例**。
 
 运行、编译、生成用例、golden 与报告均不依赖 Graph-autofusion checkout、模块或库。
 必要的独立扩展头保存在 `native/vendor/`，只在开发时提取；运行时不下载或访问上游。
@@ -13,15 +13,25 @@
 | 项目 | 状态 |
 |---|---|
 | 75 个 API 的 `.asc`、host 生命周期和输出导出 | 已实现并接线 |
-| 全部 API 的 50 例、物理布局、CPU golden、多输出校验 | 已实现并完成本地验证 |
+| 全部 API 的 10 例、物理布局、CPU golden、多输出校验 | 已实现并完成本地验证 |
 | 950 原生入口 | 75 个 |
 | 910B 原生入口 | 74 个；NDDMA 的 MultiCopyParams 接口在 CANN 9.2.0 仅向 3510 开放 |
 | ASC 编译、真实设备执行 | **尚未验证**；开发机无 CANN 编译器/NPU |
-| 独立预测器 | 仍为 950 的 9 个 API；910B 的 8 个旧模型参数物理单位待确认 |
-| 全部 75 个 API 的 MAE/MSE | **尚未完成**；新增执行入口不代表预测模型也已全部移植 |
+| 独立预测器 | 覆盖全部 API 的公式或明确排除判定；910B 580/750，950 610/750 个可比较预测 |
+| 全部 75 个 API 的 MAE/MSE | 实测通过的可比较点自动计算；不匹配范围/缺少原始模型的点保留排除理由 |
 
-本次补齐的是全部 API 的原生执行和正确性验证。不能将“源码齐备”理解为“已在两台设备编译/运行通过”，
-也不能将“已采集性能”理解为“已经有对应的可信预测”。没有预测的点仍保存实测，MAE/MSE 留空。
+每个 API 的 10 例从原来的 50 例中选取，保留 case ID、seed 和参数；每例仍实测 5 次取中位数。
+典型 fp16 覆盖 1/127/128/129/1024，fp32 覆盖 1/63/64/65/1024；专用 API 沿用相应布局和类型。
+原有结果目录保持原样，不会把 50 例结果覆盖成 10 例。
+
+预测器是仓内原始参数表与公式的数值移植，不依赖 CANN 或 Graph-autofusion 库。
+**910B 的 580 点中有 160 点是原 ATT 明确注册的 kUnitVector 常数占位模型**，已在报告中单列；
+其余 420 点来自专用或基础 API 模型。950 的 610 点无这类常数占位预测。
+没有用实测数据拟合或调整这些预测。
+
+不能强行让全部 750 点都产生误差：原模型缺失、类型不支持、AR/RA 不同、MTE2/MAC 不同、
+单次成本与差分成本不同都会排除。逐项原因见新批次的 `prediction_coverage.md`，不是笼统的 model_not_ported。
+这也意味着全量运行可能以退出码 2 结束，但报告中的有效点仍可用于分析。
 
 ## 设备上编译与运行
 
@@ -33,7 +43,7 @@ Python 3.9+。Python 只用标准库。复制本仓库到两台机器，先加�
 python3 tools/run_device.py results/910b-build --profile 910b --device 0 --build-only
 python3 tools/run_device.py results/950-build --profile 950 --device 0 --build-only
 
-# 编译 + 50 例/API + 每例 5 次采集 + golden 校验 + 报告
+# 编译 + 10 例/API + 每例 5 次采集 + golden 校验 + 报告
 python3 tools/run_device.py results/910b-run --profile 910b --device 0
 python3 tools/run_device.py results/950-run --profile 950 --device 0
 
@@ -75,7 +85,7 @@ python3 tools/run_device.py results/950-plan --profile 950 --prepare-only
 ```
 
 离线准备会生成真实二进制输入和 CPU golden，不生成伪造性能值。
-已准备的最新批次为 `results/910b-complete-source-plan/` 和 `results/950-complete-source-plan/`。
+最新 10 例预测清单位于 `results/910b-predictions-10/` 和 `results/950-predictions-10/`；旧的 complete-source-plan 仍保留原来 50 例。
 历史 `planned` 目录保留其原始 case 快照；新增输入契约以仓内 `cases/` 和新批次为准。
 
 ## 输入与校验契约
@@ -122,9 +132,37 @@ python3 tools/compare_devices.py results/910b-run results/950-run \
 MAE=`mean(abs(predicted-measured))`；MSE=`mean((predicted-measured)^2)`；另输出 RMSE/Bias。
 MAE 单位为 cycles 或 us，MSE 为其平方；空值不是零误差。
 
-预测在实测前冻结，报告拒绝中途修改的预测文件。910B 旧表未明确物理单位，原始数值保存在
-`prediction_details.json.raw_value`；在单位及 node/pipe 头开销口径确认前不计算误差。
-其余未移植模型也显式记录 `model_not_ported`。本仓库没有针对 CANN 9.2.0 的新拟合结果。
+预测在实测前冻结，报告拒绝中途修改的预测 CSV 和预测明细。公式单位按原 ATT 的 pipe-cycle
+契约解释：V1 的 CopyPerf、SoftmaxFlashV2、DropoutCompute 等明确计算 cycles，基础线性表的结果直接进入
+同一 pipe 累加链，没有额外的 ns/us 转换。V1 标定环境及频率的原始元数据仍缺失，**不代表已核验历史标定环境**。
+V2 的 MicroAPI 表明确使用 latency/throughput cycles；不进行猜测频率的换算。
+图级 pipe startup 不擅自添加到单节点/单 API 预测；原公式中的近似、dtype fallback、缺项零贡献和占位模型
+全部保留，并通过 model_kind/source/note 说明。本仓库没有新拟合结果。
+
+## 离线预测检查与复用已有实测
+
+无需设备、CANN 或 npu-smi 即可看到上板前的预测覆盖：
+
+```bash
+python3 tools/predict.py results/910b-predictions --profile 910b
+python3 tools/predict.py results/950-predictions --profile 950
+```
+
+会生成 predictions.csv、prediction_details.json、prediction_summary.json、prediction_coverage.md。
+离线预测的 target 为 offline:<profile>，不当作真实设备身份。
+run_device.py 也会在编译前打印预测数量，运行结束时分别打印可比较、已测、已预测数量。
+
+已有的 50 样例实测无需重跑，可在**新目录**用当前模型重新分析：
+
+```bash
+python3 tools/predict.py results/910b-reevaluated --profile 910b \
+  --from-run results/910b-run
+```
+
+此命令使用原运行的 case 快照（可能仍是 50 例/API），不拿新 10 例配置替换旧输入。
+保留原 manifest、预测文件和原始结果；新结果明确标记 retrospective_no_refitting，不能冒称预测在实测前冻结。
+原始 profiling 证据继续保存在原目录，新结果通过绝对路径索引它。转移分析结果时需要一起保留原运行目录。
+对于超出已移植静态分支范围的旧用例会给出明确排除，而不是使用新样例的预测。
 
 ## 来源
 

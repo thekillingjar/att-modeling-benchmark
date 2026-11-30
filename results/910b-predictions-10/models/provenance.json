@@ -1,0 +1,40 @@
+{
+  "source_commit": "1280f79e696805cf470afe407e796d5ee9265009",
+  "license": "CANN Open Software License Agreement Version 2.0",
+  "description": "Frozen data and formula transcriptions. No upstream checkout, Python module, shared library or build is required. Not calibrated for CANN 9.2.0 by this project.",
+  "upstream_sources": {
+    "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp": "485138511b0779c81deac88cde1e5f2dcb9b81f3fed7f8dc8cd02357175ccc0c",
+    "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp": "6358dbbdb13a1dce74df4abcc2ecf1c3ecd16fa1e18cda2272f0efde1e51bffa",
+    "autofuse/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp": "22d737ed7e02ff26126d897500e1f44998d74c29e9b3fa4e9aa8d2dcd21c44c5",
+    "autofuse/v35/att/api_perf_register/ascendc_regbase_perf.cpp": "42d82473807db0acbeb059f4ef642e870ab3f96968a1f0488b7d8704d220e953",
+    "autofuse/v35/att/api_perf_register/perf_param_v2.cpp": "641c64fab76c9e109f30874f1e209e6960628a33b8ccfec691094dcfb3be0ff0",
+    "autofuse/v35/att/api_perf_register/perf_param_v2.h": "53707d568fc2f79f7a49d69f3472308e197ef260f0e13ed34a0143ebd8f00f73",
+    "autofuse/att/gen_model_info/api_perf_register/soc_perf_config_data.cpp": "202ec581eeb52c9aa969460a2cfb8c806a5568e10f7d6b3f8729df158419fa76",
+    "autofuse/att/gen_model_info/api_perf_register/v1/perf_param_v1.cpp": "0992d08630a64a32574ddc62612cfbebd90bf9691dd20459b43f1477ee733f46"
+  },
+  "bundled_files": {
+    "910b.json": "65c39e40dbf3044291539c9182d283df3e3594940d786af353bdcdf907cedfbf",
+    "950.json": "7281af594d2e66ffea4dd8ba263c12573f2d3929f86c5c2fccfeaaba57532513",
+    "nddma_params.json": "7e5033c75836220db2f68aea3ad84fe5a7dc71d011bf89b632bc2a4688c6c137",
+    "source/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp": "22d737ed7e02ff26126d897500e1f44998d74c29e9b3fa4e9aa8d2dcd21c44c5",
+    "source/att/gen_model_info/api_perf_register/utils/api_perf_utils.cpp": "471ee15ad76619810cbecab1c5494e5cd2bb92e4b8e94c3a68916c3a43681b32",
+    "source/att/gen_model_info/api_perf_register/v1/ascendc_api_perf_v1.cpp": "0ca4918249622c5afbd3070d20c3a39dcba3880077701128717dd814e4000a7c",
+    "source/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp": "6358dbbdb13a1dce74df4abcc2ecf1c3ecd16fa1e18cda2272f0efde1e51bffa",
+    "source/att/gen_model_info/api_perf_register/v1/perf_param_v1.cpp": "0992d08630a64a32574ddc62612cfbebd90bf9691dd20459b43f1477ee733f46",
+    "source/v35/att/api_perf_register/ascendc_api_perf/broadcast_api_perf_v2.cpp": "862d15971f7c55955d09cad7fe646c12607f1c81144d980bfa801e9c4386bb12",
+    "source/v35/att/api_perf_register/ascendc_api_perf/broadcast_last_axis_perf_v2.cpp": "fe023cd10d5846f6220d7a6d1a32e7ac6234e2b7874835c1f13d7bb461406aca",
+    "source/v35/att/api_perf_register/ascendc_api_perf/broadcast_nlast_axis_perf_v2.cpp": "71e832ff21ba4c96e1985fc5fbc8bd89b2539f22d0ab6e406c0fa0398b5a1da1",
+    "source/v35/att/api_perf_register/ascendc_api_perf/broadcast_perf_utils_v2.cpp": "4bfe0acf8efe50e958e331b706490dcb1d8d69661ca74eb68118f44ec21fe725",
+    "source/v35/att/api_perf_register/ascendc_api_perf/reduce_api_perf_v2.cpp": "576365fe6c97db9539a50e438547c28d91e9c675df6b54f94c30a966584d744d",
+    "source/v35/att/api_perf_register/ascendc_regbase_perf.cpp": "42d82473807db0acbeb059f4ef642e870ab3f96968a1f0488b7d8704d220e953",
+    "source/v35/att/api_perf_register/ascir_api_perf_v2.cpp": "485138511b0779c81deac88cde1e5f2dcb9b81f3fed7f8dc8cd02357175ccc0c",
+    "source/v35/att/api_perf_register/ascir_reduce_api_perf_v2.cpp": "cf82c28045d3f58cfd6b9b3279e7424a0863745e80f064db760edde5145dd04d",
+    "source/v35/att/api_perf_register/nddma_model.cpp": "c2b2207870340f044a37d240e30c7ea1982e4a5ddf1998295207570696fbaabc",
+    "source/v35/att/api_perf_register/perf_param_v2.cpp": "641c64fab76c9e109f30874f1e209e6960628a33b8ccfec691094dcfb3be0ff0",
+    "v1_table.json": "4a83f89aee89cafab2430bc3baa2655b3909de44fb94568bb9fa1d82d4e13ba1",
+    "v2_micro.json": "192810f8c7f829a21daae9084ba7ea1bb3dfac15fd8b095d246e13e7447f5a74",
+    "v2_recipes.json": "a48786e2b8b7ef1dd90e47cc5dddbd08040f7bee43fe164e296c022f1c826e5e",
+    "v2_table.json": "702ac555f8bd0060e563b82aa7ceef47575dea977a917a4566767881db61010d"
+  },
+  "formula_engine_sha256": "71a1e26c15fd5c34cab561b6a49ec6b604479e9a28201a83fdd4ba92dd1d6976"
+}

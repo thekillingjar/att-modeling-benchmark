@@ -12,8 +12,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from bench import ROOT, FIELDS, prepare, report, write_csv
 from environment import preflight
-from model import load_profile, predict
+from model import load_profile
 from profiler import profile_value
+from prediction_io import populate_predictions
 from native_cases import prepare_case, types_for, scope_for, verify_outputs, measurement_note, repeated_stage_input, CUBE
 
 
@@ -90,7 +91,9 @@ def main(argv=None):
         for case in cases:
             if case["instruction"] in config["native_apis"]:
                 materialize_case(case, run, args.profile)
+        counts = populate_predictions(run, args.profile, "offline:" + args.profile)
         report(run)
+        print(f"Predictions: {counts['comparable']}/{counts['total']}; placeholders: {counts['placeholder']}")
         print(f"Prepared {args.profile} / CANN 9.2.0 cases, binary inputs and CPU goldens: {run}; no hardware measurements")
         return 0
     meta = json.loads((run / "manifest.json").read_text())
@@ -104,24 +107,17 @@ def main(argv=None):
                                       *sorted((ROOT / "native").rglob("*.asc")),
                                       *sorted((ROOT / "native").rglob("*.h"))]}
     (run / "device.txt").write_text(f'{meta["target"]}\ndevice={meta["device"]}\n')
-    predictions, measurements, details = [], [], []
+    measurements = []
     for case in cases:
-        predicted = predict(case, args.profile)
         base = dict(case_id=case["case_id"], unit="cycles", scope=scope_for(case["instruction"]), target=meta["target"],
                     source_commit=meta["source_commit"])
-        predictions.append(dict(base, status=predicted["status"],
-                                value=predicted["value"] if predicted["value"] is not None else "",
-                                evidence="prediction_details.json", repetition=""))
-        details.append(dict(case_id=case["case_id"], measurement_note=measurement_note(case["instruction"], args.profile), **predicted))
         status = "pending" if case["instruction"] in config["native_apis"] else "unsupported"
         measurements.extend(dict(base, status=status, value="", evidence="support.csv" if status == "unsupported" else "",
                                  repetition=i) for i in range(5))
-    (run / "prediction_details.json").write_text(json.dumps(details, indent=2) + "\n")
-    write_csv(run / "predictions.csv", predictions, FIELDS)
     write_csv(run / "measurements.csv", measurements, FIELDS)
-    meta["predictions_sha256_before_measurement"] = hashlib.sha256((run / "predictions.csv").read_bytes()).hexdigest()
-    meta["prediction_details_sha256"] = hashlib.sha256((run / "prediction_details.json").read_bytes()).hexdigest()
     (run / "manifest.json").write_text(json.dumps(meta, indent=2) + "\n")
+    counts = populate_predictions(run, args.profile, meta["target"])
+    print(f"Predictions before device work: {counts['comparable']}/{counts['total']}; upstream placeholders={counts['placeholder']}", flush=True)
     executables, build_errors = {}, {}
     kinds = {(c["instruction"], *types_for(c)) for c in cases if c["instruction"] in config["native_apis"]}
     for kind in sorted(kinds):
@@ -177,7 +173,7 @@ def main(argv=None):
         print(f'{index + 1}/{len(cases)} {case["case_id"]}', flush=True)
     write_csv(run / "measurements.csv", measurements, FIELDS)
     summary = report(run)
-    print(f'{sum(g["valid"] for g in summary)}/{len(cases)} comparable points; {run / "report.md"}')
+    print(f'{sum(g["valid"] for g in summary)}/{len(cases)} comparable points; measured={sum(g["measured_valid"] for g in summary)}, predicted={sum(g["prediction_valid"] for g in summary)}; {run / "report.md"}')
     return 0 if all(g["status"] == "complete" for g in summary) else 2
 
 

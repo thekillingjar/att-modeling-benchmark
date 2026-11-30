@@ -1,0 +1,830 @@
+{
+  "Abs": {
+    "source_function": "AbsPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kAbs",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Add": {
+    "source_function": "AddPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kAdd",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Sub": {
+    "source_function": "SubPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kSub",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Mul": {
+    "source_function": "MulPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kMul",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Div": {
+    "source_function": "DivPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Exp": {
+    "source_function": "ExpPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kExp",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Ln": {
+    "source_function": "LnPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kLn",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Sqrt": {
+    "source_function": "SqrtPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kSqrt",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Rsqrt": {
+    "source_function": "RsqrtPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kSqrt",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kSelect",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Reciprocal": {
+    "source_function": "ReciprocalPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Relu": {
+    "source_function": "ReluPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kRelu",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Neg": {
+    "source_function": "NegPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "LeakyRelu": {
+    "source_function": "LeakyReluPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kLeakyRelu",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Erf": {
+    "source_function": "ErfPerf",
+    "repeat_elements": 64,
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kMins",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMaxs",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMul",
+        "dtype": "input",
+        "count": "repeat_time * 11",
+        "only_half": false
+      },
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kAdds",
+        "dtype": "input",
+        "count": "repeat_time * 10",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "kFloat32",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Tanh": {
+    "source_function": "TanhPerf",
+    "repeat_elements": 64,
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kMins",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMaxs",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kExp",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kAdds",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "kFloat32",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Sigmoid": {
+    "source_function": "SigmoidPerf",
+    "repeat_elements": 64,
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kExp",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kAdds",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "kFloat32",
+        "count": "repeat_time",
+        "only_half": true
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Gelu": {
+    "source_function": "GeluPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMul",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kAdd",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMins",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kExp",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kAbs",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kAdds",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Sign": {
+    "source_function": "SignPerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "3",
+        "only_half": false
+      },
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarLT",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarGT",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kSelect",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "ClipByValue": {
+    "source_function": "ClipByValuePerf",
+    "repeat_elements": "256/sizeof(input)",
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kMax",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMin",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "FloorDiv": {
+    "source_function": "FloorDivPerf",
+    "repeat_elements": 64,
+    "ops": [
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "2",
+        "only_half": false
+      },
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "2",
+        "only_half": false
+      },
+      {
+        "op": "kLoad",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kTruncate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kEq",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMul",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMulAddDst",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kGt",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kAdd",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kSelect",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  },
+  "Pow": {
+    "source_function": "ProcessFloatPow",
+    "repeat_elements": 64,
+    "ops": [
+      {
+        "op": "kCast",
+        "dtype": "input",
+        "count": "2",
+        "only_half": true
+      },
+      {
+        "op": "kUpdateMask",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kAbs",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarLT",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kSelect",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kSub",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kAnd",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCast",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kPlaceholder",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kAdds",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kDiv",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kStore",
+        "dtype": "input",
+        "count": "repeat_time * 8",
+        "only_half": false
+      },
+      {
+        "op": "kMul",
+        "dtype": "input",
+        "count": "repeat_time * 5",
+        "only_half": false
+      },
+      {
+        "op": "kMuls",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kAdd",
+        "dtype": "input",
+        "count": "repeat_time * 7",
+        "only_half": false
+      },
+      {
+        "op": "kNeg",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kVmAdd",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kMulAddDst",
+        "dtype": "input",
+        "count": "repeat_time * 4",
+        "only_half": false
+      },
+      {
+        "op": "kExp",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarGE",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMaskOr",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarEQ",
+        "dtype": "input",
+        "count": "repeat_time * 7",
+        "only_half": false
+      },
+      {
+        "op": "kCompareNE",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kAnd",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kOr",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kNeg",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kMaskOr",
+        "dtype": "input",
+        "count": "repeat_time * 3",
+        "only_half": false
+      },
+      {
+        "op": "kPlaceholder",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kPlaceholder",
+        "dtype": "input",
+        "count": "repeat_time * 2",
+        "only_half": false
+      },
+      {
+        "op": "kSelect",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kTruncate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kDuplicate",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      },
+      {
+        "op": "kCompareScalarLT",
+        "dtype": "input",
+        "count": "repeat_time",
+        "only_half": false
+      }
+    ]
+  }
+}

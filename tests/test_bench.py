@@ -12,14 +12,14 @@ from tools.run_isinf import profile_value
 
 
 class SuiteTests(unittest.TestCase):
-    def test_every_api_has_fifty_distinct_configurations(self):
+    def test_every_api_has_ten_distinct_configurations(self):
         catalog, all_cases = bench.read_cases()
-        self.assertEqual(len(all_cases), len(catalog["inventory"]) * 50)
+        self.assertEqual(len(all_cases), len(catalog["inventory"]) * 10)
         for item in catalog["inventory"]:
             cases = cases_for(item)
             self.assertEqual(cases, [c for c in all_cases if c["instruction"] == item["instruction"]])
             signatures = {json.dumps([c["inputs"], c["output"], c["params"]], sort_keys=True) for c in cases}
-            self.assertEqual(len(signatures), 50, item["instruction"])
+            self.assertEqual(len(signatures), 10, item["instruction"])
 
     def test_all_inputs_have_expected_byte_lengths(self):
         _, cases = bench.read_cases()
@@ -70,13 +70,13 @@ class ReportTests(unittest.TestCase):
 
     def test_pending_not_zero(self):
         g = bench.report(self.run)[0]
-        self.assertEqual((g["valid"], g["missing"]), (0, 50))
+        self.assertEqual((g["valid"], g["missing"]), (0, 10))
         self.assertIsNone(g["mae"])
 
     def test_five_repeats_use_median_then_errors(self):
         self.fill()
         g = bench.report(self.run)[0]
-        self.assertEqual((g["mae"], g["mse"], g["valid"]), (2, 4, 50))
+        self.assertEqual((g["mae"], g["mse"], g["valid"]), (2, 4, 10))
 
     def test_failure_not_hidden_by_other_passes(self):
         self.fill()
@@ -84,7 +84,7 @@ class ReportTests(unittest.TestCase):
         rows[0].update(status="failed", value="")
         bench.write_csv(self.run / "measurements.csv", rows, bench.FIELDS)
         g = bench.report(self.run)[0]
-        self.assertEqual((g["valid"], g["missing"], g["status"]), (49, 1, "incomplete"))
+        self.assertEqual((g["valid"], g["missing"], g["status"]), (9, 1, "incomplete"))
 
     def test_duplicate_repetition_rejected(self):
         self.fill()

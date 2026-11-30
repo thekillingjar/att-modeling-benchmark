@@ -20,7 +20,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp",
       "line": 1235,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/DropOut.asc"
     },
     {
@@ -32,7 +32,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/ascendc_api_perf.cpp",
       "line": 1236,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MatMul.asc"
     },
     {
@@ -44,7 +44,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1756,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ArgMax.asc"
     },
     {
@@ -56,7 +56,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1757,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ArgMaxMultiRPhase1.asc"
     },
     {
@@ -68,7 +68,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1758,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ArgMaxMultiRPhase2.asc"
     },
     {
@@ -80,7 +80,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1779,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/FlashSoftmax.asc"
     },
     {
@@ -92,7 +92,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1729,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveGmToL1.asc"
     },
     {
@@ -104,7 +104,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1734,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveL0cToGm.asc"
     },
     {
@@ -116,7 +116,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1733,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveL0cToL2.asc"
     },
     {
@@ -128,7 +128,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1731,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveL1ToL0a.asc"
     },
     {
@@ -140,7 +140,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1732,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveL1ToL0b.asc"
     },
     {
@@ -152,7 +152,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1730,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/MoveL2ToL1.asc"
     },
     {
@@ -164,7 +164,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1777,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ZerosLike.asc"
     },
     {
@@ -176,7 +176,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 650,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Abs.asc"
     },
     {
@@ -188,7 +188,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 673,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Add.asc"
     },
     {
@@ -200,7 +200,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 663,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/All.asc"
     },
     {
@@ -212,7 +212,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 662,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Any.asc"
     },
     {
@@ -224,7 +224,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 694,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/BitwiseAnd.asc"
     },
     {
@@ -236,7 +236,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 683,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Broadcast.asc"
     },
     {
@@ -248,7 +248,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 678,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Cast.asc"
     },
     {
@@ -260,7 +260,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 679,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Ceil2Int.asc"
     },
     {
@@ -272,7 +272,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 693,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ClipByValue.asc"
     },
     {
@@ -284,7 +284,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 655,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Div.asc"
     },
     {
@@ -296,7 +296,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 645,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Eq.asc"
     },
     {
@@ -308,7 +308,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 685,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Erf.asc"
     },
     {
@@ -320,7 +320,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 651,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Exp.asc"
     },
     {
@@ -332,7 +332,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 695,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/FloorDiv.asc"
     },
     {
@@ -344,7 +344,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1745,
       "model_kind": "reused_v1_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Gather.asc"
     },
     {
@@ -356,7 +356,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 644,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Ge.asc"
     },
     {
@@ -368,7 +368,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 688,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Gelu.asc"
     },
     {
@@ -380,7 +380,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 647,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Gt.asc"
     },
     {
@@ -392,7 +392,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 697,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/IsFinite.asc"
     },
     {
@@ -404,7 +404,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 698,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/IsInf.asc"
     },
     {
@@ -416,7 +416,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 696,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Isnan.asc"
     },
     {
@@ -428,7 +428,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 648,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Le.asc"
     },
     {
@@ -440,7 +440,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 677,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/LeakyRelu.asc"
     },
     {
@@ -452,7 +452,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 652,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Ln.asc"
     },
     {
@@ -464,7 +464,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 642,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Load.asc"
     },
     {
@@ -476,7 +476,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 692,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/LogicalAnd.asc"
     },
     {
@@ -488,7 +488,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 690,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/LogicalNot.asc"
     },
     {
@@ -500,7 +500,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 691,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/LogicalOr.asc"
     },
     {
@@ -512,7 +512,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 649,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Lt.asc"
     },
     {
@@ -524,7 +524,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 658,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Max.asc"
     },
     {
@@ -536,7 +536,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 660,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Maximum.asc"
     },
     {
@@ -548,7 +548,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 672,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Mean.asc"
     },
     {
@@ -560,7 +560,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 659,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Min.asc"
     },
     {
@@ -572,7 +572,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 661,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Minimum.asc"
     },
     {
@@ -584,7 +584,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 675,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Mul.asc"
     },
     {
@@ -596,7 +596,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 643,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Nddma.asc"
     },
     {
@@ -608,7 +608,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 646,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Ne.asc"
     },
     {
@@ -620,7 +620,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 671,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Neg.asc"
     },
     {
@@ -632,7 +632,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 684,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Pow.asc"
     },
     {
@@ -644,7 +644,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 676,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Prod.asc"
     },
     {
@@ -656,7 +656,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 656,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Reciprocal.asc"
     },
     {
@@ -668,7 +668,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 667,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceAll.asc"
     },
     {
@@ -680,7 +680,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 666,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceAny.asc"
     },
     {
@@ -692,7 +692,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 664,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceMax.asc"
     },
     {
@@ -704,7 +704,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 669,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceMean.asc"
     },
     {
@@ -716,7 +716,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 665,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceMin.asc"
     },
     {
@@ -728,7 +728,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 670,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceProd.asc"
     },
     {
@@ -740,7 +740,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 668,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/ReduceSum.asc"
     },
     {
@@ -752,7 +752,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 657,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Relu.asc"
     },
     {
@@ -764,7 +764,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 681,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/RemovePad.asc"
     },
     {
@@ -776,7 +776,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 654,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Rsqrt.asc"
     },
     {
@@ -788,7 +788,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 682,
       "model_kind": "alias_of_Where",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Select.asc"
     },
     {
@@ -800,7 +800,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 687,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Sigmoid.asc"
     },
     {
@@ -812,7 +812,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 689,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Sign.asc"
     },
     {
@@ -824,7 +824,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 653,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Sqrt.asc"
     },
     {
@@ -836,7 +836,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 641,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Store.asc"
     },
     {
@@ -848,7 +848,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 674,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Sub.asc"
     },
     {
@@ -860,7 +860,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 680,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Sum.asc"
     },
     {
@@ -872,7 +872,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 686,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Tanh.asc"
     },
     {
@@ -884,7 +884,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 699,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Transpose.asc"
     },
     {
@@ -896,7 +896,7 @@
       "source": "autofuse/att/gen_model_info/api_perf_register/v1/ascir_api_perf_v1.cpp",
       "line": 1741,
       "model_kind": "reused_v1_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Ub2ub.asc"
     },
     {
@@ -908,7 +908,7 @@
       "source": "autofuse/v35/att/api_perf_register/ascir_api_perf_v2.cpp",
       "line": 682,
       "model_kind": "explicit_evaluator",
-      "cases": 50,
+      "cases": 10,
       "native_source": "native/api/Where.asc"
     }
   ],

@@ -1,0 +1,1008 @@
+{
+  "kAdd": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat32",
+        "kFloat16",
+        "kBfloat16"
+      ],
+      "latency": 4,
+      "throughput": 1
+    }
+  ],
+  "kSub": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat32",
+        "kFloat16",
+        "kBfloat16"
+      ],
+      "latency": 4,
+      "throughput": 1
+    }
+  ],
+  "kMax": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kMin": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kReduceMax": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kReduceMin": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kAbs": [
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 2,
+      "throughput": 1
+    },
+    {
+      "dtypes": [
+        "kInt8",
+        "kInt16",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    }
+  ],
+  "kEq": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kNe": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kLt": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kGt": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kGe": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kLe": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kAdds": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 4,
+      "throughput": 2
+    }
+  ],
+  "kMaxs": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kMins": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kNot": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kFloat16",
+        "kBfloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kExp": [
+    {
+      "dtypes": [
+        "kFloat16"
+      ],
+      "latency": 18,
+      "throughput": 8
+    },
+    {
+      "dtypes": [
+        "kFloat32"
+      ],
+      "latency": 13,
+      "throughput": 4
+    }
+  ],
+  "kLn": [
+    {
+      "dtypes": [
+        "kFloat16"
+      ],
+      "latency": 20,
+      "throughput": 8
+    },
+    {
+      "dtypes": [
+        "kFloat32"
+      ],
+      "latency": 15,
+      "throughput": 4
+    }
+  ],
+  "kSqrt": [
+    {
+      "dtypes": [
+        "kFloat16"
+      ],
+      "latency": 19,
+      "throughput": 8
+    },
+    {
+      "dtypes": [
+        "kFloat32"
+      ],
+      "latency": 14,
+      "throughput": 4
+    }
+  ],
+  "kMul": [
+    {
+      "dtypes": [
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 5,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 5,
+      "throughput": 1
+    }
+  ],
+  "kMuls": [
+    {
+      "dtypes": [
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 5,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 5,
+      "throughput": 1
+    }
+  ],
+  "kRelu": [
+    {
+      "dtypes": [
+        "kInt32",
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 2,
+      "throughput": 1
+    }
+  ],
+  "kOr": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt16",
+        "kInt32",
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kNeg": [
+    {
+      "dtypes": [
+        "kInt8",
+        "kInt16",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 2,
+      "throughput": 1
+    }
+  ],
+  "kDiv": [
+    {
+      "dtypes": [
+        "kFloat16"
+      ],
+      "latency": 19,
+      "throughput": 8
+    },
+    {
+      "dtypes": [
+        "kFloat32"
+      ],
+      "latency": 14,
+      "throughput": 4
+    }
+  ],
+  "kLeakyRelu": [
+    {
+      "dtypes": [
+        "kInt32",
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 2,
+      "throughput": 1
+    }
+  ],
+  "kCast": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 5,
+      "throughput": 2
+    }
+  ],
+  "kMaskSel": [
+    {
+      "dtypes": [
+        "kUInt8"
+      ],
+      "latency": 4,
+      "throughput": 2
+    }
+  ],
+  "kVcadd": [
+    {
+      "dtypes": [
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 13,
+      "throughput": 1
+    },
+    {
+      "dtypes": [
+        "kFloat16"
+      ],
+      "latency": 21,
+      "throughput": 1
+    },
+    {
+      "dtypes": [
+        "kFloat32"
+      ],
+      "latency": 19,
+      "throughput": 1
+    }
+  ],
+  "kVsqz": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 15,
+      "throughput": 5
+    }
+  ],
+  "kDuplicate": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kArange": [
+    {
+      "dtypes": [
+        "kInt8",
+        "kInt16",
+        "kInt32"
+      ],
+      "latency": 4,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 4,
+      "throughput": 1
+    }
+  ],
+  "kCompareScalarNE": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kCompareScalarEQ": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kCompareScalarLT": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kCompareScalarGE": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kCompareScalarGT": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kAnd": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kSelect": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kXor": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kVshrs": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kTruncate": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 5,
+      "throughput": 2
+    }
+  ],
+  "kMulAddDst": [
+    {
+      "dtypes": [
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32"
+      ],
+      "latency": 6,
+      "throughput": 2
+    },
+    {
+      "dtypes": [
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 6,
+      "throughput": 1
+    }
+  ],
+  "kUpdateMask": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 3,
+      "throughput": 1
+    }
+  ],
+  "kPack": [
+    {
+      "dtypes": [
+        "kUInt16",
+        "kInt16",
+        "kFloat16",
+        "kBfloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kUnPack": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kFloat16",
+        "kBfloat16"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kInterleave": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kFloat16",
+        "kBfloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kDeInterleave": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kFloat16",
+        "kBfloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kMaskPack": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kMaskUnPack": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8"
+      ],
+      "latency": 8,
+      "throughput": 1
+    }
+  ],
+  "kMaskAnd": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 4,
+      "throughput": 2
+    }
+  ],
+  "kMaskOr": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kUInt32",
+        "kInt32",
+        "kFloat16",
+        "kFloat32",
+        "kBfloat16"
+      ],
+      "latency": 4,
+      "throughput": 2
+    }
+  ],
+  "kLoad": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kBfloat16",
+        "kFloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 0,
+      "throughput": 0
+    }
+  ],
+  "kStore": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kBfloat16",
+        "kFloat16"
+      ],
+      "latency": 0,
+      "throughput": 5
+    },
+    {
+      "dtypes": [
+        "kUInt32",
+        "kInt32",
+        "kFloat32",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 0,
+      "throughput": 1
+    }
+  ],
+  "kVmAdd": [
+    {
+      "dtypes": [
+        "kBfloat16",
+        "kFloat16",
+        "kFloat32"
+      ],
+      "latency": 6,
+      "throughput": 1
+    }
+  ],
+  "kGather2": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kBfloat16",
+        "kFloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 0,
+      "throughput": 1
+    }
+  ],
+  "kPlaceholder": [
+    {
+      "dtypes": [
+        "kUInt8",
+        "kInt8",
+        "kUInt16",
+        "kInt16",
+        "kBfloat16",
+        "kFloat16",
+        "kUInt32",
+        "kInt32",
+        "kFloat32",
+        "kUInt64",
+        "kInt64"
+      ],
+      "latency": 0,
+      "throughput": 0
+    }
+  ]
+}

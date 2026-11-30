@@ -20,8 +20,8 @@ def read_cases(root=ROOT):
     cases = []
     for item in catalog["inventory"]:
         rows = json.loads((root / "cases" / (item["instruction"] + ".json")).read_text())
-        if len(rows) != 50 or any(c["instruction"] != item["instruction"] for c in rows):
-            raise ValueError(f'{item["instruction"]}: expected exactly 50 matching cases')
+        if len(rows) != item["cases"] or any(c["instruction"] != item["instruction"] for c in rows):
+            raise ValueError(f'{item["instruction"]}: expected exactly {item["cases"]} matching cases')
         cases.extend(rows)
     if len({c["case_id"] for c in cases}) != len(cases):
         raise ValueError("duplicate case IDs")
@@ -179,10 +179,18 @@ def report(run):
     manifest = json.loads((run / "manifest.json").read_text())
     if digest_cases(cases) != manifest["cases_sha256"]:
         raise ValueError("case content changed after prepare")
-    if "predictions_sha256_before_measurement" in manifest:
+    for frozen_key in ("predictions_sha256_before_measurement", "predictions_sha256_at_reevaluation"):
+        if frozen_key not in manifest:
+            continue
         actual = hashlib.sha256((run / "predictions.csv").read_bytes()).hexdigest()
-        if actual != manifest["predictions_sha256_before_measurement"]:
+        if actual != manifest[frozen_key]:
             raise ValueError("predictions changed after measurement started")
+    kinds = {}
+    if "prediction_details_sha256" in manifest:
+        details_path = run / "prediction_details.json"
+        if hashlib.sha256(details_path.read_bytes()).hexdigest() != manifest["prediction_details_sha256"]:
+            raise ValueError("prediction details changed after freezing")
+        kinds = {r["case_id"]: r.get("model_kind", "unspecified") for r in json.loads(details_path.read_text())}
     pred = load_values(run / "predictions.csv", cases, manifest["source_commit"], False, manifest.get("target"))
     measured = load_values(run / "measurements.csv", cases, manifest["source_commit"], True, manifest.get("target"))
     groups, points = {}, []
@@ -190,13 +198,16 @@ def report(run):
         cid, name = c["case_id"], c["instruction"]
         g = groups.setdefault(name, dict(instruction=name, expected=0, valid=0, missing=0,
                                         measured_valid=0, prediction_valid=0,
+                                        placeholder_predictions=0,
                                         errors=[], unit=None, scope=None, target=None))
         g["expected"] += 1
         pv, mv = pred.get(cid, []), measured.get(cid, [])
         point = dict(case_id=cid, instruction=name, predicted=None, measured=None, error=None,
+                     prediction_kind=kinds.get(cid, "unspecified"),
                      status="missing_prediction" if not pv else "incomplete_measurement")
         if pv:
             g["prediction_valid"] += 1
+            g["placeholder_predictions"] += kinds.get(cid) == "upstream_placeholder"
             point["predicted"] = pv[0][0]
         if len(mv) == manifest["runs_per_case"]:
             reference = mv[0][1]
@@ -235,10 +246,10 @@ def report(run):
     write_csv(run / "points.csv", points, list(points[0]))
     lines = ["# ATT 预测误差报告", "", "每个样例取 5 次有效实测的中位数，再计算逐指令 MAE/MSE。",
              "MAE 单位与输入相同；MSE 单位为输入单位的平方。空值不参与误差计算。", "",
-             "| 指令 | 可比较/已测/计划 | MAE | MSE | 单位 | 状态 |", "|---|---:|---:|---:|---|---|"]
+             "| 指令 | 可比较/已测/计划 | MAE | MSE | 单位 | 占位预测数 | 状态 |", "|---|---:|---:|---:|---|---:|---|"]
     for g in summary:
         fmt = lambda v: "—" if v is None else f"{v:.6g}"
-        lines.append(f'| {g["instruction"]} | {g["valid"]}/{g["measured_valid"]}/{g["expected"]} | {fmt(g["mae"])} | {fmt(g["mse"])} | {g["unit"] or "—"} | {g["status"]} |')
+        lines.append(f'| {g["instruction"]} | {g["valid"]}/{g["measured_valid"]}/{g["expected"]} | {fmt(g["mae"])} | {fmt(g["mse"])} | {g["unit"] or "—"} | {g["placeholder_predictions"]} | {g["status"]} |')
     (run / "report.md").write_text("\n".join(lines) + "\n")
     return summary
 
@@ -258,7 +269,7 @@ def main():
     args = parser.parse_args()
     if args.command == "check":
         catalog, cases = read_cases()
-        print(f'{len(catalog["inventory"])} instructions, {len(cases)} cases; 50 each')
+        print(f'{len(catalog["inventory"])} instructions, {len(cases)} cases; counts verified against catalog')
     elif args.command == "prepare":
         prepare(args.output, args.instructions, args.profile)
     elif args.command == "materialize":

@@ -16,5 +16,9 @@ Copyright (c) 2025 Huawei Technologies Co., Ltd.；本基准增加目标阶段�
 这些派生模型按同一许可证保存，Copyright (c) 2025–2026 Huawei Technologies Co., Ltd.。
 模型注册名称、路径、commit 和哈希仅为历史来源标识，运行时不读取原仓库源码。
 
+`models/v1_table.json`、`v2_table.json`、`v2_micro.json`、`v2_recipes.json`、`nddma_params.json`
+保存同版本 ATT 参数与公式项；`att_predictions.py` 是对应数值公式的派生实现，适用同一许可证。
+`models/source/` 保留核对过的原始 C++ 证据副本，原版权声明不变；这些文件不编译也不在运行时解析。
+
 旧的 native/basic 和 native/isinf 两个样例入口已被 native/api 中的具名 API 入口及统一 host 替代。
 仓内 planned 结果只包含待测记录与 CPU golden，不含虚构的设备测量。

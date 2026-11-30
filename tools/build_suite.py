@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate 50 input configurations per API from the local frozen catalog."""
+"""Regenerate ten representative configurations per API, preserving original case IDs."""
 import argparse
 import json
 from pathlib import Path
@@ -120,18 +120,25 @@ def cases_for(item):
                            model_version=item["model_version"], seed=20261130 + i,
                            inputs=inputs, output=output, outputs=outputs, params=params,
                            validation="hardware_validation_pending"))
-    return result
+    # Preserve original IDs/seeds so old measurements can be matched without relabelling inputs.
+    # fp16: 1/127/128/129/1024; fp32: 1/63/64/65/1024; specialized APIs retain their own parameters.
+    selected = [0, 11, 12, 13, 21, 25, 33, 34, 35, 46]
+    return [result[i] for i in selected]
 
 
 def main():
     p = argparse.ArgumentParser(description="Regenerate cases from this repository's frozen catalog; no upstream dependency")
     p.parse_args()
-    inventory = json.loads((ROOT / "catalog.json").read_text())["inventory"]
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    inventory = catalog["inventory"]
+    for item in inventory:
+        item["cases"] = 10
+    (ROOT / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n")
     (ROOT / "cases").mkdir(exist_ok=True)
     for item in inventory:
         (ROOT / "cases" / f'{item["instruction"]}.json').write_text(
             json.dumps(cases_for(item), indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(inventory)} APIs, {len(inventory) * 50} cases")
+    print(f"{len(inventory)} APIs, {len(inventory) * 10} cases")
 
 
 if __name__ == "__main__":

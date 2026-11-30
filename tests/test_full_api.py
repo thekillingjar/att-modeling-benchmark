@@ -1,3 +1,4 @@
+import copy
 import json
 import math
 import shutil
@@ -92,7 +93,12 @@ class NativeCoverageTests(unittest.TestCase):
     def test_gather_offsets_and_dropout_packing(self):
         with tempfile.TemporaryDirectory() as tmp:
             for name in ('Gather','DropOut'):
-                case = next(c for c in self.cases if c['instruction']==name and c['params']['count']==8)
+                case = copy.deepcopy(next(c for c in self.cases if c['instruction']==name))
+                case['params']['count']=8
+                for spec in case['inputs'] + case['outputs']:
+                    spec['shape']=[8]
+                case['output']=case['outputs'][0]
+                if name=='Gather':case['params']['index_limit']=8
                 folder = prepare_case(case,Path(tmp),'950')
                 b = (folder/'input_1.bin').read_bytes()
                 if name=='Gather':self.assertEqual(list(struct.unpack('<8I',b)),[i*2 for i in range(8)])
