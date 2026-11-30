@@ -1,4 +1,5 @@
 #pragma once
+#include "kernel_operator.h"
 #include <cstdint>
 
 struct BenchRequest {
@@ -10,4 +11,7 @@ struct BenchRequest {
 };
 static_assert(sizeof(BenchRequest) == 96, "request wire ABI must be 96 bytes");
 
-constexpr uint32_t AlignBytes(uint32_t bytes) { return (bytes + 255U) / 256U * 256U; }
+ASCENDC_HOST_AICORE inline constexpr uint32_t AlignBytes(uint32_t bytes)
+{
+    return (bytes + 255U) / 256U * 256U;
+}

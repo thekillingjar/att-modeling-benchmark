@@ -124,9 +124,9 @@ int main(int argc, char **argv)
             }
         }
         att_api_kernel<<<1, 0, runtime.stream>>>(
-            static_cast<GM_ADDR>(runtime.buffers[0]), static_cast<GM_ADDR>(runtime.buffers[1]),
-            static_cast<GM_ADDR>(runtime.buffers[2]), static_cast<GM_ADDR>(runtime.buffers[3]),
-            static_cast<GM_ADDR>(runtime.buffers[4]), static_cast<GM_ADDR>(runtime.buffers[5]), request);
+            static_cast<uint8_t *>(runtime.buffers[0]), static_cast<uint8_t *>(runtime.buffers[1]),
+            static_cast<uint8_t *>(runtime.buffers[2]), static_cast<uint8_t *>(runtime.buffers[3]),
+            static_cast<uint8_t *>(runtime.buffers[4]), static_cast<uint8_t *>(runtime.buffers[5]), request);
         RuntimeStage("kernel_synchronize");
         CheckAcl(aclrtSynchronizeStream(runtime.stream), "kernel synchronize");
         for (uint32_t i = 0; i < 3; ++i) {

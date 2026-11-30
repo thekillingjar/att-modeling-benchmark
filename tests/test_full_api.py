@@ -141,6 +141,19 @@ class NativeCoverageTests(unittest.TestCase):
                      'MoveL1ToL0b', 'MoveL0cToGm', 'MoveL0cToL2'):
             self.assertIn('#include "cube_context.h"', (bench.ROOT / 'native/api' / (name + '.asc')).read_text())
 
+    def test_shared_alignment_is_callable_on_host_and_device(self):
+        # ASC source contract, not a substitute for an A5 compiler run.
+        source = (bench.ROOT / 'native/common/request.h').read_text()
+        self.assertIn('ASCENDC_HOST_AICORE inline constexpr uint32_t AlignBytes', source)
+        self.assertIn('#include "kernel_operator.h"', source)
+
+    def test_launch_uses_host_pointers_not_explicit_gm_casts(self):
+        source = (bench.ROOT / 'native/common/host_main.h').read_text()
+        self.assertNotIn('static_cast<GM_ADDR>', source)
+        launch = source.split('att_api_kernel<<<', 1)[1].split('RuntimeStage', 1)[0]
+        for index in range(6):
+            self.assertIn(f'static_cast<uint8_t *>(runtime.buffers[{index}])', launch)
+
     def test_repeated_cube_only_changes_target_repeat_count(self):
         with tempfile.TemporaryDirectory() as tmp:
             case=next(c for c in self.cases if c['instruction']=='MoveL1ToL0a')
