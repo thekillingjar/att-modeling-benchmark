@@ -25,7 +25,7 @@
 
 ## 设备上编译与运行
 
-设备端需要 Linux、Ascend 驱动、CANN Toolkit **9.2.0**、ASC CMake 工具链、msprof、npu-smi、CMake、
+设备端需要 Linux、Ascend 驱动、CANN Toolkit **9.2.0**、ASC CMake 工具链、msprof、CMake、
 Python 3.9+。Python 只用标准库。复制本仓库到两台机器，先加载对应 Toolkit 的 `set_env.sh`。
 
 ```bash
@@ -42,7 +42,8 @@ python3 tools/run_device.py results/950-reduce --profile 950 --device 0 \
   --instructions ReduceSum ArgMaxMultiRPhase1 FlashSoftmax
 ```
 
-检查 CANN 版本和实际 `aclrtGetSocName()`，`--device` 同时传给设备探测和执行程序。
+不检查 CANN 版本，也不查找或调用 `npu-smi`。9.2.0 是代码的目标版本，不会被记录为已探测的实际版本。
+仍检查实际 `aclrtGetSocName()`，`--device` 同时传给设备探测和执行程序。
 910B 配置 `dav-2201`，950 配置 `dav-3510`；新批次必须使用新目录。
 `build_status.json` 记录每个 API/dtype 的真实编译结果，失败不阻止其他 API 的编译。
 编译成功后才进入该 API 的执行。全部批次退出码：0=完整，2=有不支持项/缺失预测/未完成测量，1=环境或输入错误。
@@ -116,7 +117,7 @@ python3 tools/compare_devices.py results/910b-run results/950-run \
   --output results/device-comparison.csv
 ```
 
-两份结果必须使用相同逻辑输入和 CANN 9.2.0，按设备分别统计，不合并两代硬件。
+两份结果必须使用相同逻辑输入；不检查或限制 CANN 版本，按设备分别统计，不合并两代硬件。
 `summary.csv`、`points.csv`、`report.json`、`report.md` 显示“可比较 / 已测 / 计划”。
 MAE=`mean(abs(predicted-measured))`；MSE=`mean((predicted-measured)^2)`；另输出 RMSE/Bias。
 MAE 单位为 cycles 或 us，MSE 为其平方；空值不是零误差。

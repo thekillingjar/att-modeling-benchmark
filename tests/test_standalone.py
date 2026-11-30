@@ -14,7 +14,7 @@ from unittest.mock import patch
 
 import bench
 import model
-from environment import cann_version, preflight
+from environment import preflight
 from profiler import profile_value
 from tools.compare_devices import compare
 from tools.run_device import main as run_device, case_command, materialize_case
@@ -30,24 +30,28 @@ class PlatformTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             model.validate_soc(model.load_profile("950"), "Ascend910B3")
 
-    def test_cann_exact_release(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            f = root / "version.info"
-            for version in ("9.1.0", "9.2.0-beta.1", "9.2.1", "9.2.0.1"):
-                f.write_text(f"Version={version}\n")
-                with self.assertRaises(ValueError):
-                    cann_version(root)
-            f.write_text("Version=9.2.0\n")
-            self.assertEqual(cann_version(root)[0]["version"], "9.2.0")
-            (root / "ascend_toolkit_install.info").write_text("version=9.1.0\n")
-            with self.assertRaises(ValueError):
-                cann_version(root)
-
-    def test_missing_version_does_not_default(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            with self.assertRaisesRegex(ValueError, "cannot verify"):
-                cann_version(Path(tmp))
+    def test_preflight_ignores_version_files_and_does_not_require_npu_smi(self):
+        for version in (None, "9.1.0", "invalid-version-file"):
+            with self.subTest(version=version), tempfile.TemporaryDirectory() as tmp:
+                home = Path(tmp).resolve()
+                if version:
+                    (home / "version.info").write_text("Version=" + version)
+                probe = subprocess.CompletedProcess([], 0,
+                    'ATT_DEVICE={"soc":"Ascend910B3","library":"libascendcl.so"}\n', "")
+                paths = {"msprof": str(home / "bin/msprof"), "cmake": "/usr/bin/cmake"}
+                with patch.dict(os.environ, {"ASCEND_HOME_PATH": str(home)}), \
+                     patch("environment.platform.system", return_value="Linux"), \
+                     patch("environment.platform.platform", return_value="Linux-test"), \
+                     patch("environment.shutil.which", side_effect=paths.get) as which, \
+                     patch("environment.subprocess.run", return_value=probe) as run:
+                    result = preflight("910b", 0)
+                self.assertEqual([c.args[0] for c in which.call_args_list], ["msprof", "cmake"])
+                run.assert_called_once()
+                self.assertIn("probe_device.py", run.call_args.args[0][1])
+                self.assertIsNone(result["cann_version"])
+                self.assertFalse(result["cann_version_checked"])
+                self.assertNotIn("cann_version_evidence", result)
+                self.assertNotIn("device_info", result)
 
     def test_mac_preflight_never_touches_device(self):
         with patch("environment.platform.system", return_value="Darwin"):
@@ -105,7 +109,9 @@ class WorkflowTests(unittest.TestCase):
             for name in ("910b", "950"):
                 bench.prepare(root / name, ["Add"], profile=name)
                 manifest = json.loads((root / name / "manifest.json").read_text())
-                self.assertEqual(manifest["cann_version"], "9.2.0")
+                self.assertIsNone(manifest["cann_version"])
+                self.assertEqual(manifest["expected_cann_version"], "9.2.0")
+                self.assertFalse(manifest["cann_version_checked"])
                 self.assertTrue((root / name / "models" / (name + ".json")).is_file())
             rows = compare(root / "910b", root / "950", root / "comparison.csv")
             self.assertEqual(rows[0]["910b_expected"], 50)
@@ -120,6 +126,18 @@ class WorkflowTests(unittest.TestCase):
             bench.prepare(root / "b", ["Abs"], profile="950")
             with self.assertRaisesRegex(ValueError, "identical input"):
                 compare(root / "a", root / "b", root / "comparison.csv")
+
+    def test_comparison_does_not_check_cann_versions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name, version in (("910b", "9.1.0"), ("950", "9.2.0")):
+                bench.prepare(root / name, ["Add"], profile=name)
+                path = root / name / "manifest.json"
+                manifest = json.loads(path.read_text())
+                manifest["cann_version"] = version
+                path.write_text(json.dumps(manifest))
+            rows = compare(root / "910b", root / "950", root / "comparison.csv")
+            self.assertEqual(len(rows), 1)
 
     def test_prediction_freeze_enforced(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -165,8 +183,8 @@ class WorkflowTests(unittest.TestCase):
         # Mock hardware only within a temporary unit test; never archive fake profiling as real evidence.
         with tempfile.TemporaryDirectory() as tmp:
             run = Path(tmp) / "run"
-            env = dict(target="Ascend910B3", device=2, profile="910b", cann_version="9.2.0",
-                       tools={"msprof": "/test/msprof"}, device_info="synthetic-test-only")
+            env = dict(target="Ascend910B3", device=2, profile="910b", cann_version=None, cann_version_checked=False,
+                       tools={"msprof": "/test/msprof"})
             def fake_call(command, log, timeout=600):
                 log.write_text("unit-test only")
                 args = __import__("shlex").split(command[-1].split("=", 1)[1])

@@ -51,7 +51,8 @@ def prepare(output, instructions=None, profile=None):
     if profile:
         from model import load_profile, bundle_hash, support_matrix
         config = load_profile(profile)
-        metadata = dict(profile=profile, architecture=config["architecture"], cann_version=config["cann_version"],
+        metadata = dict(profile=profile, architecture=config["architecture"], cann_version=None,
+                        expected_cann_version=config["cann_version"], cann_version_checked=False,
                         model_family=config["model_family"], model_bundle_sha256=bundle_hash())
         # IDs identify the device profile, not the upstream version that first registered an API.
         cases = [dict(c, case_id=profile + "." + c["case_id"].split(".", 1)[1],

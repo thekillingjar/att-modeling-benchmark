@@ -103,7 +103,7 @@ def main(argv=None):
                                       ROOT / "native_cases.py", Path(__file__).resolve(),
                                       *sorted((ROOT / "native").rglob("*.asc")),
                                       *sorted((ROOT / "native").rglob("*.h"))]}
-    (run / "device.txt").write_text(meta.pop("device_info"))
+    (run / "device.txt").write_text(f'{meta["target"]}\ndevice={meta["device"]}\n')
     predictions, measurements, details = [], [], []
     for case in cases:
         predicted = predict(case, args.profile)

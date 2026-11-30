@@ -17,8 +17,6 @@ def compare(first, second, output):
         profile = manifest.get("profile")
         if profile not in {"910b", "950"} or profile in runs:
             raise ValueError("one 910b run and one 950 run are required")
-        if manifest.get("cann_version") != "9.2.0":
-            raise ValueError("both runs must use CANN 9.2.0")
         cases = json.loads((folder / "cases.json").read_text())
         definitions[profile] = {c["case_id"].split(".", 1)[1]:
                                 {k: c[k] for k in ("instruction", "seed", "inputs", "output", "outputs", "params") if k in c}
