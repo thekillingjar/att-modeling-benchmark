@@ -1,0 +1,1602 @@
+[
+  {
+    "case_id": "v35.RemovePad.001",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.002",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        7
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 7,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.003",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        8
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 8,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.004",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        15
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 15,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.005",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        16
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 16,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.006",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          48
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        31
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 31,
+      "padded_width": 48
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.007",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          48
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        32
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 32,
+      "padded_width": 48
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.008",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        33
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 33,
+      "padded_width": 64
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.009",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          80
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        63
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 63,
+      "padded_width": 80
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.010",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          80
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        64
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 64,
+      "padded_width": 80
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.011",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          96
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        65
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 65,
+      "padded_width": 96
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.012",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          144
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        127
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 127,
+      "padded_width": 144
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.013",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          144
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        128
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 128,
+      "padded_width": 144
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.014",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          160
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        129
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 129,
+      "padded_width": 160
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.015",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          272
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        255
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 255,
+      "padded_width": 272
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.016",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          272
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        256
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 256,
+      "padded_width": 272
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.017",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          288
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        257
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 257,
+      "padded_width": 288
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.018",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          528
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        511
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 511,
+      "padded_width": 528
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.019",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          528
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        512
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 512,
+      "padded_width": 528
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.020",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          544
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        513
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 513,
+      "padded_width": 544
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.021",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          1040
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1023
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1023,
+      "padded_width": 1040
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.022",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          1040
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1024
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1024,
+      "padded_width": 1040
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.023",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          2064
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        2048
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 2048,
+      "padded_width": 2064
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.024",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          4112
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        4096
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 4096,
+      "padded_width": 4112
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.025",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8208
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        8192
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 8192,
+      "padded_width": 8208
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.026",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.027",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        7
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 7,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.028",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 8,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.029",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        15
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 15,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.030",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        16
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 16,
+      "padded_width": 32
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.031",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          48
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        31
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 31,
+      "padded_width": 48
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.032",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          48
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        32
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 32,
+      "padded_width": 48
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.033",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        33
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 33,
+      "padded_width": 64
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.034",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        63
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 63,
+      "padded_width": 80
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.035",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          80
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 64,
+      "padded_width": 80
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.036",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          96
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        65
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 65,
+      "padded_width": 96
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.037",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          144
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        127
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 127,
+      "padded_width": 144
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.038",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          144
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        128
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 128,
+      "padded_width": 144
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.039",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          160
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        129
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 129,
+      "padded_width": 160
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.040",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          272
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        255
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 255,
+      "padded_width": 272
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.041",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          272
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        256
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 256,
+      "padded_width": 272
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.042",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          288
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        257
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 257,
+      "padded_width": 288
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.043",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          528
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        511
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 511,
+      "padded_width": 528
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.044",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          528
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        512
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 512,
+      "padded_width": 528
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.045",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          544
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        513
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 513,
+      "padded_width": 544
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.046",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          1040
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1023
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1023,
+      "padded_width": 1040
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.047",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          1040
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 1024,
+      "padded_width": 1040
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.048",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          2064
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        2048
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 2048,
+      "padded_width": 2064
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.049",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          4112
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        4096
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 4096,
+      "padded_width": 4112
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.RemovePad.050",
+    "instruction": "RemovePad",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8208
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4,
+        8192
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "valid_width": 8192,
+      "padded_width": 8208
+    },
+    "validation": "adapter_validation_required"
+  }
+]

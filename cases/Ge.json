@@ -1,0 +1,1752 @@
+[
+  {
+    "case_id": "v35.Ge.001",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.002",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.003",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.004",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.005",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.006",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.007",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.008",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.009",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.010",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.011",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.012",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.013",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.014",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.015",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.016",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.017",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.018",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.019",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.020",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.021",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.022",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.023",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.024",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.025",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.026",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.027",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.028",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.029",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.030",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.031",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.032",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.033",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.034",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.035",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.036",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.037",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.038",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.039",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.040",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.041",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.042",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.043",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.044",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.045",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.046",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.047",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.048",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.049",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Ge.050",
+    "instruction": "Ge",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  }
+]

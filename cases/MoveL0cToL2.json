@@ -1,0 +1,1402 @@
+[
+  {
+    "case_id": "v1.MoveL0cToL2.001",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.002",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.003",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.004",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.005",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.006",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.007",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.008",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.009",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.010",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.011",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.012",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.013",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.014",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.015",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.016",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.017",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.018",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.019",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.020",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.021",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.022",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.023",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.024",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.025",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.026",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.027",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.028",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.029",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.030",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.031",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.032",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.033",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.034",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.035",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.036",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.037",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.038",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.039",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.040",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.041",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.042",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.043",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.044",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.045",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.046",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.047",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.048",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.049",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v1.MoveL0cToL2.050",
+    "instruction": "MoveL0cToL2",
+    "model_version": "v1",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  }
+]

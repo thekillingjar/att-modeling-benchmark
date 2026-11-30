@@ -1,0 +1,1552 @@
+[
+  {
+    "case_id": "v35.ReduceAll.001",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.002",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          7
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.003",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.004",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          15
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.005",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          16
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.006",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          31
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.007",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          32
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.008",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          33
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.009",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          63
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.010",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          64
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.011",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          65
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.012",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          127
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.013",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.014",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          129
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.015",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.016",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.017",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.018",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          511
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.019",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          512
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.020",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          513
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.021",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1023
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.022",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          1024
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.023",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          2048
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.024",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          4096
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.025",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8192
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.026",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8193
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8193,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.027",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8199
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8199,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.028",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8200
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8200,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.029",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8207
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8207,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.030",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8208
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8208,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.031",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8223
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8223,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.032",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8224
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8224,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.033",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8225
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8225,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.034",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.035",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.036",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.037",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8319
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8319,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.038",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8320
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8320,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.039",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8321
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8321,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.040",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8447
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8447,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.041",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8448
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8448,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.042",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8449
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8449,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.043",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8703
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8703,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.044",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8704
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8704,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.045",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8705
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8705,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.046",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          9215
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 9215,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.047",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          9216
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 9216,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.048",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          10240
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 10240,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.049",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          12288
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 12288,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceAll.050",
+    "instruction": "ReduceAll",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          16384
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16384,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  }
+]

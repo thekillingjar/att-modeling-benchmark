@@ -1,0 +1,1552 @@
+[
+  {
+    "case_id": "v35.ReduceMax.001",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.002",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.003",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.004",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.005",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.006",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.007",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.008",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.009",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.010",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.011",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.012",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.013",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.014",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.015",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.016",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.017",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.018",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.019",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.020",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.021",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.022",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.023",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.024",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.025",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float16",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.026",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.027",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.028",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.029",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.030",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.031",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.032",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.033",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.034",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.035",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.036",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.037",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.038",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.039",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.040",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.041",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.042",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.043",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.044",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.045",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.046",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.047",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.048",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.049",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.ReduceMax.050",
+    "instruction": "ReduceMax",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  }
+]

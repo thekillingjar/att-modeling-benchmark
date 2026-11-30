@@ -1,0 +1,1402 @@
+[
+  {
+    "case_id": "v35.IsInf.001",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.002",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.003",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.004",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.005",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.006",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.007",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.008",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.009",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.010",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.011",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.012",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.013",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.014",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.015",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.016",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.017",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.018",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.019",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.020",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.021",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.022",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.023",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.024",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.025",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.026",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.027",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.028",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.029",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.030",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.031",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.032",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.033",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.034",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.035",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.036",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.037",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.038",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.039",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.040",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.041",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.042",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.043",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.044",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.045",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.046",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.047",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.048",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.049",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  },
+  {
+    "case_id": "v35.IsInf.050",
+    "instruction": "IsInf",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "special_values"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "ready"
+  }
+]

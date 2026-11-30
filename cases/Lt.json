@@ -1,0 +1,1752 @@
+[
+  {
+    "case_id": "v35.Lt.001",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.002",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.003",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.004",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.005",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.006",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.007",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.008",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.009",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.010",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.011",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.012",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.013",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.014",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.015",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.016",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.017",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.018",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.019",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.020",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.021",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.022",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.023",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.024",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.025",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float16",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.026",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.027",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        7
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.028",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.029",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          15
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        15
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.030",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          16
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        16
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.031",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          31
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        31
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.032",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          32
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        32
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.033",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          33
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        33
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.034",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          63
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        63
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.035",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        64
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.036",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          65
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        65
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.037",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          127
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        127
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.038",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          128
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        128
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.039",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          129
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        129
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.040",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          255
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        255
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.041",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          256
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        256
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.042",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          257
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        257
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.043",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          511
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        511
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.044",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          512
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.045",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          513
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        513
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.046",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1023
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1023
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.047",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        1024
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.048",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        2048
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.049",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          4096
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.Lt.050",
+    "instruction": "Lt",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive"
+      },
+      {
+        "shape": [
+          8192
+        ],
+        "dtype": "float32",
+        "pattern": "bounded_positive_shifted"
+      }
+    ],
+    "output": {
+      "shape": [
+        8192
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1
+    },
+    "validation": "adapter_validation_required"
+  }
+]

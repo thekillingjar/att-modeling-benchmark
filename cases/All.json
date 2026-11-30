@@ -1,0 +1,1552 @@
+[
+  {
+    "case_id": "v35.All.001",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261130,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.002",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261131,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          7
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 7,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.003",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261132,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.004",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261133,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          15
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 15,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.005",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261134,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          16
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.006",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261135,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          31
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 31,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.007",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261136,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          32
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 32,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.008",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261137,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          33
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 33,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.009",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261138,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          63
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 63,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.010",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261139,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          64
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 64,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.011",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261140,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          65
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 65,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.012",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261141,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          127
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 127,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.013",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261142,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 128,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.014",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261143,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          129
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 129,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.015",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261144,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.016",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261145,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.017",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261146,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.018",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261147,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          511
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 511,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.019",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261148,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          512
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 512,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.020",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261149,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          513
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 513,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.021",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261150,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          1023
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1023,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.022",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261151,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          1024
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 1024,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.023",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261152,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          2048
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 2048,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.024",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261153,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          4096
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 4096,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.025",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261154,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8192
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8192,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.026",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261155,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8193
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8193,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.027",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261156,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8199
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8199,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.028",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261157,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8200
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8200,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.029",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261158,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8207
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8207,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.030",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261159,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8208
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8208,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.031",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261160,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8223
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8223,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.032",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261161,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8224
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8224,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.033",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261162,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8225
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8225,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.034",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261163,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8255
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8255,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.035",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261164,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8256
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8256,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.036",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261165,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8257
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8257,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.037",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261166,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8319
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8319,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.038",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261167,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8320
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8320,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.039",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261168,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8321
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8321,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.040",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261169,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8447
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8447,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.041",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261170,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8448
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8448,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.042",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261171,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          8449
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8449,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.043",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261172,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          8703
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8703,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.044",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261173,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          8704
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8704,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.045",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261174,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          8705
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 8705,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.046",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261175,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          9215
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 9215,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.047",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261176,
+    "inputs": [
+      {
+        "shape": [
+          3,
+          9216
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        3
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 9216,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.048",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261177,
+    "inputs": [
+      {
+        "shape": [
+          4,
+          10240
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 10240,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.049",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261178,
+    "inputs": [
+      {
+        "shape": [
+          1,
+          12288
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        1
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 12288,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  },
+  {
+    "case_id": "v35.All.050",
+    "instruction": "All",
+    "model_version": "v35",
+    "seed": 20261179,
+    "inputs": [
+      {
+        "shape": [
+          2,
+          16384
+        ],
+        "dtype": "bool",
+        "pattern": "alternating_bool"
+      }
+    ],
+    "output": {
+      "shape": [
+        2
+      ],
+      "dtype": "bool",
+      "pattern": "bounded_positive"
+    },
+    "params": {
+      "count": 16384,
+      "call_count": 1,
+      "block_dim": 1,
+      "axis": 1,
+      "keepdims": false
+    },
+    "validation": "adapter_validation_required"
+  }
+]
