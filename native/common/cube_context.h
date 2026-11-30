@@ -10,9 +10,10 @@
 using namespace AscendC;
 #define BENCH_CUBE 1
 
-__global__ __aicore__ void att_api_kernel(GM_ADDR a, GM_ADDR b, GM_ADDR unused, GM_ADDR y, GM_ADDR out1, GM_ADDR out2,
+__global__ __cube__ void att_api_kernel(GM_ADDR a, GM_ADDR b, GM_ADDR unused, GM_ADDR y, GM_ADDR out1, GM_ADDR out2,
                                         BenchRequest r)
 {
+    InitSocState();
     const uint16_t m = r.m, n = r.n, k = r.k;
     GlobalTensor<half> ag, bg;
     GlobalTensor<float> cg;
@@ -80,12 +81,8 @@ __global__ __aicore__ void att_api_kernel(GM_ADDR a, GM_ADDR b, GM_ADDR unused, 
     }
     SetFlag<HardEvent::M_FIX>(EVENT_ID0);
     WaitFlag<HardEvent::M_FIX>(EVENT_ID0);
-    FixpipeParamsV220 fix;
-    fix.nSize=n;
-    fix.mSize=m;
-    fix.srcStride=m;
-    fix.dstStride=n;
-    fix.ndNum=1;
+    // FP32 accumulator -> FP32 GM output. Initialize deqScalar as well as all control fields.
+    FixpipeParamsV220 fix{n, m, m, n, false, QuantMode_t::NoQuant, 0, 1, 0, 0, 0};
     for (uint32_t rep=0; rep<(BENCH_TARGET_STAGE == 5 ? r.params[5] : 1U); ++rep) {
         Fixpipe(cg,acc,fix);
         PipeBarrier<PIPE_FIX>();

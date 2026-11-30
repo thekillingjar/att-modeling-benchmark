@@ -131,6 +131,16 @@ class NativeCoverageTests(unittest.TestCase):
         self.assertEqual(scope_for('MatMul'),'AIC_MAC')
         self.assertEqual(scope_for('MoveL1ToL0a'),'AIC_MTE1')
 
+    def test_cube_entry_has_cube_execution_mode_and_initializes_soc(self):
+        # Source contract only: this does not claim ASC compilation or hardware execution.
+        source = (bench.ROOT / 'native/common/cube_context.h').read_text()
+        self.assertIn('__global__ __cube__ void att_api_kernel', source)
+        self.assertLess(source.index('InitSocState();'), source.index('GlobalTensor<half>'))
+        self.assertNotIn('FixpipeParamsV220 fix;', source)
+        for name in ('MatMul', 'MoveGmToL1', 'MoveL2ToL1', 'MoveL1ToL0a',
+                     'MoveL1ToL0b', 'MoveL0cToGm', 'MoveL0cToL2'):
+            self.assertIn('#include "cube_context.h"', (bench.ROOT / 'native/api' / (name + '.asc')).read_text())
+
     def test_repeated_cube_only_changes_target_repeat_count(self):
         with tempfile.TemporaryDirectory() as tmp:
             case=next(c for c in self.cases if c['instruction']=='MoveL1ToL0a')

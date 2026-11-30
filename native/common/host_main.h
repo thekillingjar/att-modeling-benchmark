@@ -9,7 +9,11 @@
 
 inline void CheckAcl(aclError result, const char *op)
 {
-    if (result != ACL_SUCCESS) { throw std::runtime_error(std::string(op) + ": " + std::to_string(result)); }
+    if (result != ACL_SUCCESS) {
+        const char *detail = aclGetRecentErrMsg();
+        const std::string message = std::string(op) + ": " + std::to_string(result);
+        throw std::runtime_error(detail == nullptr ? message : message + "\n" + detail);
+    }
 }
 
 inline void RuntimeStage(const char *stage)
@@ -78,6 +82,20 @@ int main(int argc, char **argv)
         auto raw = ReadBytes(input + "/request.bin", sizeof(BenchRequest));
         BenchRequest request;
         std::memcpy(&request, raw.data(), sizeof(request));
+#ifdef BENCH_CUBE
+        const uint64_t m = request.m, n = request.n, k = request.k;
+        if (m == 0 || n == 0 || k == 0 || m > 80 || n > 32 || k > 80 ||
+            m % 16 != 0 || n % 16 != 0 || k % 16 != 0 ||
+            request.inputBytes[0] != m * k * 2 || request.inputBytes[1] != k * n * 2 ||
+            request.outputBytes[0] != m * n * 4 || request.inputBytes[2] != 0 ||
+            request.outputBytes[1] != 0 || request.outputBytes[2] != 0 ||
+            (request.params[5] != 1 && request.params[5] != 9)) {
+            throw std::runtime_error("invalid Cube request: dimensions, tensor bytes or repetition count");
+        }
+        std::fprintf(stderr, "ATT_CUBE_REQUEST,api=%s,m=%u,n=%u,k=%u,target_repeats=%u\n",
+                     BENCH_API_NAME, request.m, request.n, request.k, request.params[5]);
+        std::fflush(stderr);
+#endif
         uint64_t total = request.params[6];
         for (uint32_t i = 0; i < 3; ++i) {
             if (request.inputBytes[i] > 1024 * 1024 || request.outputBytes[i] > 1024 * 1024) {
